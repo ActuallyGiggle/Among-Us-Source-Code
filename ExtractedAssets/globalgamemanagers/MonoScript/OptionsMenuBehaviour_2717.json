@@ -1,0 +1,25 @@
+{
+  "m_Name": "OptionsMenuBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 244,
+    "bytes[1]": 47,
+    "bytes[2]": 185,
+    "bytes[3]": 26,
+    "bytes[4]": 213,
+    "bytes[5]": 55,
+    "bytes[6]": 132,
+    "bytes[7]": 195,
+    "bytes[8]": 111,
+    "bytes[9]": 99,
+    "bytes[10]": 26,
+    "bytes[11]": 234,
+    "bytes[12]": 255,
+    "bytes[13]": 114,
+    "bytes[14]": 40,
+    "bytes[15]": 204
+  },
+  "m_ClassName": "OptionsMenuBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

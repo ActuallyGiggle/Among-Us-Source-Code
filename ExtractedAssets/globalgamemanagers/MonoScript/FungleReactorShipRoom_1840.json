@@ -1,0 +1,25 @@
+{
+  "m_Name": "FungleReactorShipRoom",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 209,
+    "bytes[1]": 45,
+    "bytes[2]": 136,
+    "bytes[3]": 92,
+    "bytes[4]": 86,
+    "bytes[5]": 60,
+    "bytes[6]": 58,
+    "bytes[7]": 91,
+    "bytes[8]": 74,
+    "bytes[9]": 167,
+    "bytes[10]": 97,
+    "bytes[11]": 245,
+    "bytes[12]": 183,
+    "bytes[13]": 248,
+    "bytes[14]": 149,
+    "bytes[15]": 205
+  },
+  "m_ClassName": "FungleReactorShipRoom",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

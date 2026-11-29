@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2949142452230879623
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1081997950007464997
+  },
+  "m_Name": "",
+  "Origin": {
+    "x": 1.3899999856948853,
+    "y": 0.7879999876022339
+  },
+  "PeriodX": 1.0,
+  "PeriodY": 0.6000000238418579,
+  "MagnitudeX": 0.25,
+  "MagnitudeY": 0.20000000298023224
+}

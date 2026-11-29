@@ -1,0 +1,56 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -404793080908884843
+  },
+  "m_Name": "Conductorskin",
+  "unlockOnSelectPlatforms": [],
+  "freeRedeemableCosmetic": 0,
+  "redeemPopUpColor": -1,
+  "epicId": "",
+  "BundleId": "",
+  "ProductId": "skin_Conductorskin",
+  "ChipOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "beanCost": 0,
+  "starCost": 0,
+  "paidOnMobile": 0,
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "displayOrder": 0,
+  "NotInStore": 1,
+  "Free": 0,
+  "PreviewData": {
+    "m_AssetGUID": "c65d7abc1d1abb940a6f416f4bcedca8",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "PreviewCrewmateColor": 0,
+  "ViewDataRef": {
+    "m_AssetGUID": "3fb075669341f304dad21bae892d12d5",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "StoreName": ""
+}

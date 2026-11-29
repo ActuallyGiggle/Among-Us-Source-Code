@@ -1,0 +1,147 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_Paws",
+  "StoreImageRef": {
+    "m_AssetGUID": "908b1281b4d2040239759168cf4da890",
+    "m_SubObjectName": "cosmicube_paws_free",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "65a1cd83ae45b42888bf8c5dbb87a6ee",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "9daca50ca923d4ad89a85522811dce42",
+    "m_SubObjectName": "UI_currency_2024_paws_Free",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "9/24/2024",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -58991733370918152
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4018663102095988057
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3644309796600437287
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8719865046597001915
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4778500008640788324
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7815324853607914085
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8410622130549536644
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8122208534407096029
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4185603541784105643
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5054356053558848212
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8855656239887375938
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7757473756778274776
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7121727555827727289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9204517201768712353
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -246993615253263199
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5129943159822860880
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7475439384522209952
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5056491007811914251
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4881273275489924063
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2067011949193004939
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7314638194693100670
+    }
+  ],
+  "starCost": 0,
+  "beanCost": 3000,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -0.25,
+    "max": 0.675000011920929
+  },
+  "YRange": {
+    "min": -0.5,
+    "max": 0.800000011920929
+  },
+  "podId": "paws",
+  "productId": "cube_paws",
+  "cosmicubeName": "Paws",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2024,
+      "limitedMonth": 11,
+      "limitedDay": 19,
+      "limitedHour": 18,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

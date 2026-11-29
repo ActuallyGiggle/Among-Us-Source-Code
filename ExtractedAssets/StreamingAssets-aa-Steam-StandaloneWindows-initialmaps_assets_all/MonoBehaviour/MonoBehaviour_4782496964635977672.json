@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -562730445852520826
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5980953950823981697
+  },
+  "m_Name": "",
+  "TargetText": 1002,
+  "defaultStr": "",
+  "ToUpper": 0,
+  "ResetOnlyWhenNoDefault": 0,
+  "OnTranslate": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  }
+}

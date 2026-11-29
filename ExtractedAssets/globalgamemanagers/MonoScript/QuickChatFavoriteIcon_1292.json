@@ -1,0 +1,25 @@
+{
+  "m_Name": "QuickChatFavoriteIcon",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 48,
+    "bytes[1]": 123,
+    "bytes[2]": 248,
+    "bytes[3]": 163,
+    "bytes[4]": 55,
+    "bytes[5]": 114,
+    "bytes[6]": 89,
+    "bytes[7]": 119,
+    "bytes[8]": 132,
+    "bytes[9]": 65,
+    "bytes[10]": 175,
+    "bytes[11]": 99,
+    "bytes[12]": 10,
+    "bytes[13]": 223,
+    "bytes[14]": 239,
+    "bytes[15]": 81
+  },
+  "m_ClassName": "QuickChatFavoriteIcon",
+  "m_Namespace": "AmongUs.QuickChat",
+  "m_AssemblyName": "Assembly-CSharp"
+}

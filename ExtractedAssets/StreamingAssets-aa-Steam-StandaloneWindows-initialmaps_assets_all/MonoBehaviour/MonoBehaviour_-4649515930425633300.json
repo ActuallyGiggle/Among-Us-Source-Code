@@ -1,0 +1,68 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1267392347239218625
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8712842404014614305
+  },
+  "m_Name": "",
+  "skinEmptyChance": 0.10000000149011612,
+  "hatEmptyChance": 0.10000000149011612,
+  "hatIds": [
+    "hat_pk04_beanie",
+    "hat_pk05_Cheese",
+    "hat_pk05_Cherry",
+    "hat_Chocolate",
+    "hat_Zipper",
+    "hat_pk02_Crown",
+    "hat_babybean",
+    "hat_Sorry",
+    "hat_mareLwyd",
+    "hat_fishingHat",
+    "hat_schnapp",
+    "hat_pk03_Traffic",
+    "hat_Pot",
+    "hat_AbominalHat",
+    "hat_tombstone",
+    "hat_pk04_MiniCrewmate",
+    "hat_pk05_Wizardhat",
+    "hat_pk05_Ellryhat",
+    "hat_pk05_EllieToppat"
+  ],
+  "visorEmptyChance": 0.25,
+  "visorIds": [
+    "visor_pk01_AngeryVisor",
+    "visor_pk01_DumStickerVisor",
+    "visor_vr_Vr-Black",
+    "visor_pk01_PaperMaskVisor",
+    "visor_wash"
+  ],
+  "petEmptyChance": 0.5,
+  "petIds": [
+    "pet_YuleGoatPet",
+    "pet_HamPet",
+    "pet_Lava",
+    "pet_Snow",
+    "pet_Bush"
+  ],
+  "secondsForAutoHeal": 10.0,
+  "screenTint": {
+    "m_FileID": 0,
+    "m_PathID": -4132754366756623154
+  },
+  "playerAnimationPrefab": {
+    "m_FileID": 0,
+    "m_PathID": 8520686433734086668
+  },
+  "activateSfx": {
+    "m_FileID": 0,
+    "m_PathID": 5715669295512140139
+  },
+  "deactivateSfx": {
+    "m_FileID": 0,
+    "m_PathID": 7937577582834671142
+  }
+}

@@ -1,0 +1,63 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4636570903856332553
+    },
+    "m_Name": "pk01_Wall Cap",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 0,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "hat_wallcap",
+    "ChipOffset": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "beanCost": 0,
+    "starCost": 0,
+    "paidOnMobile": 1,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 0,
+    "Free": 1,
+    "PreviewData": {
+        "m_AssetGUID": "896cc568e53f46f48b49f9acbb3fc26a",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 0,
+    "ViewDataRef": {
+        "m_AssetGUID": "bc0eb8d64f9674a3a99c9953dd43067d",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "InFront": 1,
+    "NoBounce": 0,
+    "BlocksVisors": 0,
+    "StoreName": "",
+    "RelatedSkin": {
+        "m_FileID": 0,
+        "m_PathID": 7323745400774694284
+    }
+}

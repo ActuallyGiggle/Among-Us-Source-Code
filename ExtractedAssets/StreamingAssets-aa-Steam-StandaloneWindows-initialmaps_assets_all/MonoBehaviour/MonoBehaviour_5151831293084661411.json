@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2944007577817274044
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6044031123115550778
+  },
+  "m_Name": "",
+  "BackLayer": {
+    "m_FileID": 0,
+    "m_PathID": 5050155767884621765
+  },
+  "FrontLayer": {
+    "m_FileID": 0,
+    "m_PathID": -8205816371076236185
+  },
+  "Parent": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "SpriteSyncNode": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

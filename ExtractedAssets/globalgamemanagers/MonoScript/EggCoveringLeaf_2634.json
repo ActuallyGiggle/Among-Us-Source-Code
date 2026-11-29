@@ -1,0 +1,25 @@
+{
+  "m_Name": "EggCoveringLeaf",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 53,
+    "bytes[1]": 157,
+    "bytes[2]": 198,
+    "bytes[3]": 57,
+    "bytes[4]": 136,
+    "bytes[5]": 245,
+    "bytes[6]": 63,
+    "bytes[7]": 78,
+    "bytes[8]": 71,
+    "bytes[9]": 108,
+    "bytes[10]": 66,
+    "bytes[11]": 249,
+    "bytes[12]": 69,
+    "bytes[13]": 238,
+    "bytes[14]": 172,
+    "bytes[15]": 80
+  },
+  "m_ClassName": "EggCoveringLeaf",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "SoundGroup",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 169,
+    "bytes[1]": 16,
+    "bytes[2]": 112,
+    "bytes[3]": 61,
+    "bytes[4]": 153,
+    "bytes[5]": 65,
+    "bytes[6]": 102,
+    "bytes[7]": 220,
+    "bytes[8]": 52,
+    "bytes[9]": 78,
+    "bytes[10]": 6,
+    "bytes[11]": 147,
+    "bytes[12]": 97,
+    "bytes[13]": 151,
+    "bytes[14]": 178,
+    "bytes[15]": 109
+  },
+  "m_ClassName": "SoundGroup",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

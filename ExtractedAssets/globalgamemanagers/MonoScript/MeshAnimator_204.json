@@ -1,0 +1,25 @@
+{
+  "m_Name": "MeshAnimator",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 240,
+    "bytes[1]": 134,
+    "bytes[2]": 140,
+    "bytes[3]": 227,
+    "bytes[4]": 225,
+    "bytes[5]": 16,
+    "bytes[6]": 131,
+    "bytes[7]": 163,
+    "bytes[8]": 161,
+    "bytes[9]": 54,
+    "bytes[10]": 116,
+    "bytes[11]": 251,
+    "bytes[12]": 159,
+    "bytes[13]": 163,
+    "bytes[14]": 79,
+    "bytes[15]": 236
+  },
+  "m_ClassName": "MeshAnimator",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

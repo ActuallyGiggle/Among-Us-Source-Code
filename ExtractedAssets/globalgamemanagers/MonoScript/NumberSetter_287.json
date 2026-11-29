@@ -1,0 +1,25 @@
+{
+  "m_Name": "NumberSetter",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 136,
+    "bytes[1]": 137,
+    "bytes[2]": 172,
+    "bytes[3]": 188,
+    "bytes[4]": 186,
+    "bytes[5]": 92,
+    "bytes[6]": 68,
+    "bytes[7]": 211,
+    "bytes[8]": 230,
+    "bytes[9]": 146,
+    "bytes[10]": 83,
+    "bytes[11]": 211,
+    "bytes[12]": 140,
+    "bytes[13]": 96,
+    "bytes[14]": 237,
+    "bytes[15]": 89
+  },
+  "m_ClassName": "NumberSetter",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

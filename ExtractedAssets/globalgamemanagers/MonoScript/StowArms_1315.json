@@ -1,0 +1,25 @@
+{
+  "m_Name": "StowArms",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 22,
+    "bytes[1]": 212,
+    "bytes[2]": 88,
+    "bytes[3]": 254,
+    "bytes[4]": 173,
+    "bytes[5]": 90,
+    "bytes[6]": 209,
+    "bytes[7]": 234,
+    "bytes[8]": 179,
+    "bytes[9]": 80,
+    "bytes[10]": 223,
+    "bytes[11]": 36,
+    "bytes[12]": 104,
+    "bytes[13]": 150,
+    "bytes[14]": 81,
+    "bytes[15]": 52
+  },
+  "m_ClassName": "StowArms",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

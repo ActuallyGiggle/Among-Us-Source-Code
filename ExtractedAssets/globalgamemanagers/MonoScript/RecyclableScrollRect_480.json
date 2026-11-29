@@ -1,0 +1,25 @@
+{
+  "m_Name": "RecyclableScrollRect",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 115,
+    "bytes[1]": 96,
+    "bytes[2]": 91,
+    "bytes[3]": 176,
+    "bytes[4]": 104,
+    "bytes[5]": 145,
+    "bytes[6]": 5,
+    "bytes[7]": 60,
+    "bytes[8]": 58,
+    "bytes[9]": 232,
+    "bytes[10]": 188,
+    "bytes[11]": 126,
+    "bytes[12]": 209,
+    "bytes[13]": 164,
+    "bytes[14]": 48,
+    "bytes[15]": 8
+  },
+  "m_ClassName": "RecyclableScrollRect",
+  "m_Namespace": "PolyAndCode.UI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

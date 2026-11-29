@@ -1,0 +1,42 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Pusheen Cube 2023",
+    "ids": [
+        "hat_pusheenGreyHat",
+        "hat_PusheenicornHat",
+        "hat_pusheenMintHat",
+        "hat_pusheenPinkHat",
+        "hat_pusheenPurpleHat",
+        "hat_pusheenSitHat",
+        "hat_pusheenSleepHat",
+        "hat_SlothHat",
+        "nameplate_pusheen_01",
+        "nameplate_pusheen_02",
+        "nameplate_pusheen_03",
+        "nameplate_pusheen_04",
+        "pet_Pip",
+        "pet_Pusheen",
+        "pet_Stormy",
+        "skin_PusheenGreyskin",
+        "skin_Pusheenicornskin",
+        "skin_PusheenMintskin",
+        "skin_PusheenPinkskin",
+        "skin_PusheenPurpleskin",
+        "skin_Slothskin",
+        "visor_pusheenGorgeousVisor",
+        "visor_pusheenKissyVisor",
+        "visor_pusheenKoolKatVisor",
+        "visor_pusheenOmNomNomVisor",
+        "visor_pusheenSmileVisor",
+        "visor_pusheenYaaaaaayVisor"
+    ],
+    "date": "2023-06-13"
+}

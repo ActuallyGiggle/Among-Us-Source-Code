@@ -1,0 +1,18 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3412347538346663098
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2969948151851113907
+  },
+  "m_Name": "",
+  "YMovement": {
+    "min": -0.03099999949336052,
+    "max": 0.16899999976158142
+  },
+  "Speed": 1.0,
+  "Shift": 1.0
+}

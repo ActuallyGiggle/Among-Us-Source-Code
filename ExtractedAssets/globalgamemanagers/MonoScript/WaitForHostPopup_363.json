@@ -1,0 +1,25 @@
+{
+  "m_Name": "WaitForHostPopup",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 63,
+    "bytes[1]": 8,
+    "bytes[2]": 152,
+    "bytes[3]": 77,
+    "bytes[4]": 117,
+    "bytes[5]": 229,
+    "bytes[6]": 243,
+    "bytes[7]": 242,
+    "bytes[8]": 208,
+    "bytes[9]": 98,
+    "bytes[10]": 164,
+    "bytes[11]": 156,
+    "bytes[12]": 83,
+    "bytes[13]": 11,
+    "bytes[14]": 210,
+    "bytes[15]": 38
+  },
+  "m_ClassName": "WaitForHostPopup",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

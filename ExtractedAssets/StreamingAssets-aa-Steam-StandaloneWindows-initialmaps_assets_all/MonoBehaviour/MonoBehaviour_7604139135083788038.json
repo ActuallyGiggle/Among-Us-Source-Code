@@ -1,0 +1,134 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2760047695256436617
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5221421507083379752
+  },
+  "m_Name": "",
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": 1163240008871925169
+  },
+  "zoomInGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -2641223510762232079
+  },
+  "zoomOutGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -8831352449928501020
+  },
+  "cubeTitle": {
+    "m_FileID": 0,
+    "m_PathID": 6339153618151743221
+  },
+  "percentCompletedText": {
+    "m_FileID": 0,
+    "m_PathID": -5968123565471556633
+  },
+  "selectedItemName": {
+    "m_FileID": 0,
+    "m_PathID": 1166643457015086857
+  },
+  "selectedItemCategory": {
+    "m_FileID": 0,
+    "m_PathID": 4573857905731161780
+  },
+  "selectedItemPrice": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5837924613819967050
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3598188823518491488
+    }
+  ],
+  "confirmPurchaseText": {
+    "m_FileID": 0,
+    "m_PathID": 1453897482261702647
+  },
+  "confirmWindow": {
+    "m_FileID": 0,
+    "m_PathID": 6804626665738384756
+  },
+  "equipButton": {
+    "m_FileID": 0,
+    "m_PathID": -2547637468422043883
+  },
+  "equippedText": {
+    "m_FileID": 0,
+    "m_PathID": -1878061880816476021
+  },
+  "loadingIndicator": {
+    "m_FileID": 0,
+    "m_PathID": 8316131661703544855
+  },
+  "podConfirmIcon": {
+    "m_FileID": 0,
+    "m_PathID": -894259874713052902
+  },
+  "purchaseButton": {
+    "m_FileID": 0,
+    "m_PathID": 6398949959476115330
+  },
+  "lockedButton": {
+    "m_FileID": 0,
+    "m_PathID": 3536132393668936909
+  },
+  "dressMeUp": {
+    "m_FileID": 0,
+    "m_PathID": -2883115757459440644
+  },
+  "nameplatePreview": {
+    "m_FileID": 0,
+    "m_PathID": -6649732204059764226
+  },
+  "storeMannequin": {
+    "m_FileID": 0,
+    "m_PathID": 5380862700975896675
+  },
+  "nameplateConfirmPreview": {
+    "m_FileID": 0,
+    "m_PathID": 5374986194690967146
+  },
+  "podIcon": {
+    "m_FileID": 0,
+    "m_PathID": -5076914204605194185
+  },
+  "podAmount": {
+    "m_FileID": 0,
+    "m_PathID": -1336033016171333824
+  },
+  "scroller": {
+    "m_FileID": 0,
+    "m_PathID": -7495811161966539052
+  },
+  "cubeHolder": {
+    "m_FileID": 0,
+    "m_PathID": 5418211604848567909
+  },
+  "zoomOutButton": {
+    "m_FileID": 0,
+    "m_PathID": 5379676823385375373
+  },
+  "zoomInButton": {
+    "m_FileID": 0,
+    "m_PathID": 7621176051534696705
+  },
+  "cubeCellUnlockSound": {
+    "m_FileID": 0,
+    "m_PathID": 4941594726507647921
+  },
+  "limitedTimeText": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "plsWaitModal": {
+    "m_FileID": 0,
+    "m_PathID": 8504398855563611635
+  }
+}

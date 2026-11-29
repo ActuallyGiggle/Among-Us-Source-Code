@@ -1,0 +1,25 @@
+{
+  "m_Name": "DiscussBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 64,
+    "bytes[1]": 51,
+    "bytes[2]": 186,
+    "bytes[3]": 122,
+    "bytes[4]": 203,
+    "bytes[5]": 228,
+    "bytes[6]": 223,
+    "bytes[7]": 124,
+    "bytes[8]": 246,
+    "bytes[9]": 204,
+    "bytes[10]": 128,
+    "bytes[11]": 159,
+    "bytes[12]": 160,
+    "bytes[13]": 66,
+    "bytes[14]": 95,
+    "bytes[15]": 115
+  },
+  "m_ClassName": "DiscussBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

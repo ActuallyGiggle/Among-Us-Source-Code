@@ -1,0 +1,119 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2236626418593541552
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4591727540894469877
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "powerBarSpeed": 1.2000000476837158,
+  "pikeaxeFirstAngle": -80.0,
+  "pikeaxeSecondAngle": 15.0,
+  "pikeaxeAnimTime": 0.11999999731779099,
+  "goodPercentage": 0.5,
+  "greatPercentage": 0.800000011920929,
+  "pickaxe": {
+    "m_FileID": 0,
+    "m_PathID": 3622450376048604379
+  },
+  "pickaxeSprite": {
+    "m_FileID": 0,
+    "m_PathID": 5103082579805598721
+  },
+  "pickControllerHelper": {
+    "m_FileID": 0,
+    "m_PathID": 2863686499805947116
+  },
+  "powerBarMining": {
+    "m_FileID": 0,
+    "m_PathID": -5228444478535357364
+  },
+  "ores": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1746274172503886565
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5314524295925630383
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1819656397731718154
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3039155922972655477
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2767470541602553002
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5488909392878725964
+    }
+  ],
+  "rockHitWeak": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4605601570310769787
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2846652541443163240
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4746015737667122291
+    }
+  ],
+  "rockHitStrong": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6492306006407152127
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5256053224083319014
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5099458094829849190
+    }
+  ],
+  "rockRelease": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7445525881340394052
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6681662746649149576
+    }
+  ],
+  "pickaxeSwing": {
+    "m_FileID": 0,
+    "m_PathID": 5462834345373564016
+  },
+  "powerBarLoop": {
+    "m_FileID": 0,
+    "m_PathID": -4344868294904932945
+  }
+}

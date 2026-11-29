@@ -1,0 +1,49 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7411105702556006123
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4797701234263037435
+  },
+  "m_Name": "",
+  "neckSprite": {
+    "m_FileID": 0,
+    "m_PathID": -562395551286423206
+  },
+  "foregroundNeckSprite": {
+    "m_FileID": 0,
+    "m_PathID": -8836682800764440093
+  },
+  "headSprite": {
+    "m_FileID": 0,
+    "m_PathID": -5046721942250073230
+  },
+  "myPlayerControl": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "myPoolablePlayer": {
+    "m_FileID": 0,
+    "m_PathID": 7325802841812607149
+  },
+  "cosmeticLayer": {
+    "m_FileID": 0,
+    "m_PathID": 5354262904557537343
+  },
+  "neckHeadZPos": 0.0,
+  "cosmeticYOffset": 0.0,
+  "isPoolablePlayer": 1,
+  "isExiledPlayer": 1,
+  "targetHeight": 9.5,
+  "skipNeckAnim": 1,
+  "isSeekerHorse": 0,
+  "neckHeadParent": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "hideCosmeticsQC": 0,
+  "growSpeed": 0.20000000298023224
+}

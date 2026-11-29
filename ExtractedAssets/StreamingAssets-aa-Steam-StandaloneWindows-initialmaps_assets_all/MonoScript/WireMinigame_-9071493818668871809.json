@@ -1,0 +1,25 @@
+{
+  "m_Name": "WireMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 165,
+    "bytes[1]": 162,
+    "bytes[2]": 108,
+    "bytes[3]": 122,
+    "bytes[4]": 22,
+    "bytes[5]": 72,
+    "bytes[6]": 61,
+    "bytes[7]": 212,
+    "bytes[8]": 224,
+    "bytes[9]": 222,
+    "bytes[10]": 50,
+    "bytes[11]": 94,
+    "bytes[12]": 193,
+    "bytes[13]": 164,
+    "bytes[14]": 3,
+    "bytes[15]": 205
+  },
+  "m_ClassName": "WireMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

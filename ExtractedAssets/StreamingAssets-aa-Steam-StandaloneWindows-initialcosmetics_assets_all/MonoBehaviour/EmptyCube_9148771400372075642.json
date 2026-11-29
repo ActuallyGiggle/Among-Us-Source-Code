@@ -1,0 +1,62 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "EmptyCube",
+  "StoreImageRef": {
+    "m_AssetGUID": "",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "ab34a2c5fa3e9284e915c8163488a3e1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "DateCreated": "",
+  "allUnlockables": [],
+  "starCost": 0,
+  "beanCost": 0,
+  "Order": 1000,
+  "Free": 1,
+  "NotInStore": 0,
+  "XRange": {
+    "min": 0.0,
+    "max": 0.0
+  },
+  "YRange": {
+    "min": 0.0,
+    "max": 0.0
+  },
+  "podId": "pods/empty",
+  "productId": "",
+  "cosmicubeName": "Empty",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

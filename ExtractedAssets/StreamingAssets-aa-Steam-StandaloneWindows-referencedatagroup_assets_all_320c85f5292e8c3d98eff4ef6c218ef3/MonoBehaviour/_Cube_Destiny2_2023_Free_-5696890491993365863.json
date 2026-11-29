@@ -1,0 +1,179 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_Destiny2_2023_Free",
+  "StoreImageRef": {
+    "m_AssetGUID": "c3334fa2be01fe94987e4fdca55ef68b",
+    "m_SubObjectName": "cosmicube_destiny2 1",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "2ddb09cc7cb8f914ebb4a6722888a48c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "5428843dfb6c66c41b793c4e0ed2860b",
+    "m_SubObjectName": "UI_currency_destiny2_free",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "1/11/2023",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3846336767157881339
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3096254180907659587
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6193019983022945132
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4802826689063294368
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7230665491892291117
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7937265634416996382
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2690599946489249875
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5860703170151977090
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4202304498812670804
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7666480620600936829
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1571752927775586827
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7514920552435111283
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3497953319909590849
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -513178894338918268
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -109686132314351821
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8464890292377538089
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8855845319687443875
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7992978626392928645
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3766436920961982812
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3403132515143444070
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6076216652077966786
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7588843952761145190
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1320234880773756268
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 917639620203152326
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1280202953367494982
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7322411504103780034
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -729868224943566914
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3825520086863736195
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3556246862038064469
+    }
+  ],
+  "starCost": 0,
+  "beanCost": 3500,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -0.6499999761581421,
+    "max": 0.6499999761581421
+  },
+  "YRange": {
+    "min": -0.8999999761581421,
+    "max": 0.6000000238418579
+  },
+  "podId": "destiny2_2023_free",
+  "productId": "cube_destiny2_2023_free",
+  "cosmicubeName": "Guardian",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2023,
+      "limitedMonth": 2,
+      "limitedDay": 28,
+      "limitedHour": 18,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2023,
+      "limitedMonth": 5,
+      "limitedDay": 30,
+      "limitedHour": 18,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

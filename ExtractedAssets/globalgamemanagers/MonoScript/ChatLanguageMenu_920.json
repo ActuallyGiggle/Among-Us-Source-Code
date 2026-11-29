@@ -1,0 +1,25 @@
+{
+  "m_Name": "ChatLanguageMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 202,
+    "bytes[1]": 131,
+    "bytes[2]": 228,
+    "bytes[3]": 39,
+    "bytes[4]": 38,
+    "bytes[5]": 146,
+    "bytes[6]": 4,
+    "bytes[7]": 18,
+    "bytes[8]": 83,
+    "bytes[9]": 172,
+    "bytes[10]": 130,
+    "bytes[11]": 188,
+    "bytes[12]": 2,
+    "bytes[13]": 45,
+    "bytes[14]": 84,
+    "bytes[15]": 120
+  },
+  "m_ClassName": "ChatLanguageMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

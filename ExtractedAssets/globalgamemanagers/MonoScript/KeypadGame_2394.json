@@ -1,0 +1,25 @@
+{
+  "m_Name": "KeypadGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 110,
+    "bytes[1]": 186,
+    "bytes[2]": 239,
+    "bytes[3]": 170,
+    "bytes[4]": 130,
+    "bytes[5]": 202,
+    "bytes[6]": 243,
+    "bytes[7]": 207,
+    "bytes[8]": 233,
+    "bytes[9]": 106,
+    "bytes[10]": 106,
+    "bytes[11]": 119,
+    "bytes[12]": 111,
+    "bytes[13]": 114,
+    "bytes[14]": 196,
+    "bytes[15]": 225
+  },
+  "m_ClassName": "KeypadGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

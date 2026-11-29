@@ -1,0 +1,67 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -109298100447827287
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7648530351778455733
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "sortableSamples": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6267058503053505424
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1385993649227363800
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6124069532113457559
+    }
+  ],
+  "mushroomJar": {
+    "m_FileID": 0,
+    "m_PathID": 524553634194934797
+  },
+  "mushroomJarDropSpot": {
+    "m_FileID": 0,
+    "m_PathID": 9119609340892864667
+  },
+  "crystalJar": {
+    "m_FileID": 0,
+    "m_PathID": -1132067965253860474
+  },
+  "crystalJarDropSpot": {
+    "m_FileID": 0,
+    "m_PathID": -62306885555356558
+  },
+  "hand": {
+    "m_FileID": 0,
+    "m_PathID": 9190447827851890309
+  },
+  "handOpenSprite": {
+    "m_FileID": 0,
+    "m_PathID": 5135980887095824872
+  },
+  "handClosedSprite": {
+    "m_FileID": 0,
+    "m_PathID": -1878260560852979354
+  }
+}

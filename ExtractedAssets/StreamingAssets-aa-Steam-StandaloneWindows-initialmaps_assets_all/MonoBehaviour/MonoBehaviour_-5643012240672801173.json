@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2471341147284228733
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7310031641158681679
+  },
+  "m_Name": "",
+  "button": {
+    "m_FileID": 0,
+    "m_PathID": 3331527235204672703
+  },
+  "sprite": {
+    "m_FileID": 0,
+    "m_PathID": -2641542792287110443
+  },
+  "whackedEffect": {
+    "m_FileID": 0,
+    "m_PathID": -2412533647361197799
+  },
+  "mushroomAppearSFX": {
+    "m_FileID": 0,
+    "m_PathID": 6114110871778405719
+  },
+  "mushroomDisappearSFX": {
+    "m_FileID": 0,
+    "m_PathID": 402529158764371202
+  },
+  "mushroomHitSFX": {
+    "m_FileID": 0,
+    "m_PathID": 7645514594533428274
+  }
+}

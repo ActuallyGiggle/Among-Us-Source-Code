@@ -1,0 +1,18 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -2700075428080540893
+    },
+    "m_Name": "Snow_unlockable",
+    "quality": 5,
+    "unlockableCosmetic": {
+        "m_FileID": 0,
+        "m_PathID": -323061881470700006
+    },
+    "cost": 300
+}

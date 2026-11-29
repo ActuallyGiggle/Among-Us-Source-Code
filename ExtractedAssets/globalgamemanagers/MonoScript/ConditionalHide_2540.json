@@ -1,0 +1,25 @@
+{
+  "m_Name": "ConditionalHide",
+  "m_ExecutionOrder": -500,
+  "m_PropertiesHash": {
+    "bytes[0]": 9,
+    "bytes[1]": 11,
+    "bytes[2]": 61,
+    "bytes[3]": 134,
+    "bytes[4]": 6,
+    "bytes[5]": 14,
+    "bytes[6]": 6,
+    "bytes[7]": 54,
+    "bytes[8]": 245,
+    "bytes[9]": 45,
+    "bytes[10]": 113,
+    "bytes[11]": 19,
+    "bytes[12]": 203,
+    "bytes[13]": 52,
+    "bytes[14]": 44,
+    "bytes[15]": 219
+  },
+  "m_ClassName": "ConditionalHide",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

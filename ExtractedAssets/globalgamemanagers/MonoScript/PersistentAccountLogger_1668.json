@@ -1,0 +1,25 @@
+{
+  "m_Name": "PersistentAccountLogger",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 251,
+    "bytes[1]": 32,
+    "bytes[2]": 245,
+    "bytes[3]": 190,
+    "bytes[4]": 44,
+    "bytes[5]": 38,
+    "bytes[6]": 16,
+    "bytes[7]": 180,
+    "bytes[8]": 116,
+    "bytes[9]": 165,
+    "bytes[10]": 120,
+    "bytes[11]": 176,
+    "bytes[12]": 222,
+    "bytes[13]": 243,
+    "bytes[14]": 188,
+    "bytes[15]": 130
+  },
+  "m_ClassName": "PersistentAccountLogger",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

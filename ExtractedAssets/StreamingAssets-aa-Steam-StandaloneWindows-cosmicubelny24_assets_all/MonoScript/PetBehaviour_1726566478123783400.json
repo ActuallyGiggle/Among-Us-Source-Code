@@ -1,0 +1,25 @@
+{
+  "m_Name": "PetBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 74,
+    "bytes[1]": 192,
+    "bytes[2]": 130,
+    "bytes[3]": 94,
+    "bytes[4]": 68,
+    "bytes[5]": 165,
+    "bytes[6]": 196,
+    "bytes[7]": 3,
+    "bytes[8]": 249,
+    "bytes[9]": 254,
+    "bytes[10]": 52,
+    "bytes[11]": 157,
+    "bytes[12]": 250,
+    "bytes[13]": 117,
+    "bytes[14]": 162,
+    "bytes[15]": 130
+  },
+  "m_ClassName": "PetBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

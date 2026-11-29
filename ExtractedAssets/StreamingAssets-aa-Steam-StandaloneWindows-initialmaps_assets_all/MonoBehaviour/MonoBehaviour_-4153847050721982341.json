@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2730229023926583158
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6335485055068546243
+  },
+  "m_Name": "",
+  "priority": 0,
+  "Area": {
+    "m_FileID": 0,
+    "m_PathID": 6282381703553173591
+  },
+  "Sounds": {
+    "m_FileID": 0,
+    "m_PathID": -8997920665391565075
+  }
+}

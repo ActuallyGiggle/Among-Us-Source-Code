@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShowPUID",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 219,
+    "bytes[1]": 87,
+    "bytes[2]": 13,
+    "bytes[3]": 64,
+    "bytes[4]": 61,
+    "bytes[5]": 121,
+    "bytes[6]": 71,
+    "bytes[7]": 196,
+    "bytes[8]": 100,
+    "bytes[9]": 93,
+    "bytes[10]": 82,
+    "bytes[11]": 160,
+    "bytes[12]": 63,
+    "bytes[13]": 219,
+    "bytes[14]": 25,
+    "bytes[15]": 21
+  },
+  "m_ClassName": "ShowPUID",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

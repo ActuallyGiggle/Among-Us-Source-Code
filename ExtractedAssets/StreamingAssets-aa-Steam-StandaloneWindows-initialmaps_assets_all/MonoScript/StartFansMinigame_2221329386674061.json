@@ -1,0 +1,25 @@
+{
+  "m_Name": "StartFansMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 192,
+    "bytes[1]": 8,
+    "bytes[2]": 172,
+    "bytes[3]": 221,
+    "bytes[4]": 6,
+    "bytes[5]": 44,
+    "bytes[6]": 72,
+    "bytes[7]": 122,
+    "bytes[8]": 68,
+    "bytes[9]": 22,
+    "bytes[10]": 73,
+    "bytes[11]": 66,
+    "bytes[12]": 41,
+    "bytes[13]": 42,
+    "bytes[14]": 200,
+    "bytes[15]": 181
+  },
+  "m_ClassName": "StartFansMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

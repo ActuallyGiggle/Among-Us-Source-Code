@@ -1,0 +1,25 @@
+{
+  "m_Name": "CustomPlatformManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 115,
+    "bytes[1]": 204,
+    "bytes[2]": 9,
+    "bytes[3]": 190,
+    "bytes[4]": 163,
+    "bytes[5]": 100,
+    "bytes[6]": 213,
+    "bytes[7]": 90,
+    "bytes[8]": 162,
+    "bytes[9]": 157,
+    "bytes[10]": 81,
+    "bytes[11]": 136,
+    "bytes[12]": 53,
+    "bytes[13]": 245,
+    "bytes[14]": 103,
+    "bytes[15]": 42
+  },
+  "m_ClassName": "CustomPlatformManager",
+  "m_Namespace": "Rewired.Demos.CustomPlatform",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,101 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2226439214617159176
+  },
+  "m_Enabled": 1,
+  "m_Density": 1.0,
+  "m_Material": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_IncludeLayers": {
+    "m_Bits": 0
+  },
+  "m_ExcludeLayers": {
+    "m_Bits": 0
+  },
+  "m_LayerOverridePriority": 0,
+  "m_ForceSendLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ForceReceiveLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ContactCaptureLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_CallbackLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_IsTrigger": false,
+  "m_UsedByEffector": false,
+  "m_UsedByComposite": false,
+  "m_Offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "m_SpriteTilingProperty": {
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pivot": {
+      "x": 0.49367088079452515,
+      "y": 0.510948896408081
+    },
+    "oldSize": {
+      "x": 1.5800000429153442,
+      "y": 1.3700000047683716
+    },
+    "newSize": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "adaptiveTilingThreshold": 0.5,
+    "drawMode": 0,
+    "adaptiveTiling": false
+  },
+  "m_AutoTiling": false,
+  "m_Points": {
+    "m_Paths": [
+      [
+        {
+          "x": -0.770180881023407,
+          "y": -0.36511436104774475
+        },
+        {
+          "x": -0.7812901139259338,
+          "y": -0.5406216979026794
+        },
+        {
+          "x": -0.5918545126914978,
+          "y": -0.7070986032485962
+        },
+        {
+          "x": 0.3387768864631653,
+          "y": -0.6771456003189087
+        },
+        {
+          "x": 0.7664008140563965,
+          "y": -0.6326885223388672
+        },
+        {
+          "x": 0.8377246260643005,
+          "y": -0.3016240894794464
+        },
+        {
+          "x": 0.58307284116745,
+          "y": -0.18687930703163147
+        },
+        {
+          "x": -0.7138165831565857,
+          "y": -0.3194112777709961
+        }
+      ]
+    ]
+  },
+  "m_UseDelaunayMesh": false
+}

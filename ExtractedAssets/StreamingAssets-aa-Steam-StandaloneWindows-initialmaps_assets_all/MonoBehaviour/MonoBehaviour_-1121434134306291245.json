@@ -1,0 +1,191 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6382493036981670984
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2685836145389637888
+  },
+  "m_Name": "",
+  "handleTop": {
+    "m_FileID": 0,
+    "m_PathID": -4330597541201137019
+  },
+  "handleBottom": {
+    "m_FileID": 0,
+    "m_PathID": 1510617643349717170
+  },
+  "landingPositionBottom": {
+    "m_FileID": 0,
+    "m_PathID": 7416908411664715123
+  },
+  "landingPositionTop": {
+    "m_FileID": 0,
+    "m_PathID": -594234991179516447
+  },
+  "dropPositionBottom": {
+    "m_FileID": 0,
+    "m_PathID": -3030859386990357822
+  },
+  "dropPositionTop": {
+    "m_FileID": 0,
+    "m_PathID": 1224281143088687204
+  },
+  "upTravelTime": 4.0,
+  "downTravelTime": 1.75,
+  "timeJump": 0.4000000059604645,
+  "jumpZiplineCurve": {
+    "m_Curve": [
+      {
+        "time": 0.005283355712890625,
+        "value": 0.0,
+        "inSlope": 4.3070969581604,
+        "outSlope": 4.3070969581604,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.03102712705731392
+      },
+      {
+        "time": 0.6034030318260193,
+        "value": 0.2160649299621582,
+        "inSlope": -3.6620032787323,
+        "outSlope": -3.6620032787323,
+        "weightedMode": 0,
+        "inWeight": 0.029537862166762352,
+        "outWeight": 0.09617440402507782
+      },
+      {
+        "time": 0.8123778700828552,
+        "value": 0.2160649299621582,
+        "inSlope": 1.6231181621551514,
+        "outSlope": 1.6231181621551514,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.17964984476566315
+      },
+      {
+        "time": 1.0,
+        "value": 0.2204725742340088,
+        "inSlope": -1.4149802923202515,
+        "outSlope": -1.4149802923202515,
+        "weightedMode": 0,
+        "inWeight": 0.19510994851589203,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "jumpZiplineCurveBottom": {
+    "m_Curve": [
+      {
+        "time": 0.005283355712890625,
+        "value": 0.0,
+        "inSlope": 3.0059454441070557,
+        "outSlope": 3.0059454441070557,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0354645736515522
+      },
+      {
+        "time": 0.6093111634254456,
+        "value": 0.5936540365219116,
+        "inSlope": -3.5870776176452637,
+        "outSlope": -3.5870776176452637,
+        "weightedMode": 0,
+        "inWeight": 0.01764887198805809,
+        "outWeight": 0.0810772106051445
+      },
+      {
+        "time": 0.8182860016822815,
+        "value": 0.5936540365219116,
+        "inSlope": 0.856073796749115,
+        "outSlope": 0.856073796749115,
+        "weightedMode": 0,
+        "inWeight": 0.15657201409339905,
+        "outWeight": 0.1863536834716797
+      },
+      {
+        "time": 1.0,
+        "value": 0.5936540365219116,
+        "inSlope": -0.7582710385322571,
+        "outSlope": -0.7582710385322571,
+        "weightedMode": 0,
+        "inWeight": 0.23456206917762756,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "jumpZiplineHandCurve": {
+    "m_Curve": [
+      {
+        "time": 0.005283355712890625,
+        "value": 0.0,
+        "inSlope": 3.373486042022705,
+        "outSlope": 3.373486042022705,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.056822389364242554
+      },
+      {
+        "time": 0.643746554851532,
+        "value": 0.0,
+        "inSlope": -4.866391181945801,
+        "outSlope": Infinity,
+        "weightedMode": 0,
+        "inWeight": 0.056254249066114426,
+        "outWeight": 0.3333333432674408
+      },
+      {
+        "time": 1.0021672248840332,
+        "value": 0.0,
+        "inSlope": 0.30191901326179504,
+        "outSlope": 0.30191901326179504,
+        "weightedMode": 0,
+        "inWeight": 0.10805654525756836,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "handPool": {
+    "m_FileID": 0,
+    "m_PathID": 2430639231475231036
+  },
+  "upHandPosition": {
+    "m_FileID": 0,
+    "m_PathID": 5579034627126832654
+  },
+  "downHandPosition": {
+    "m_FileID": 0,
+    "m_PathID": -1202130277474229426
+  },
+  "attachSound": {
+    "m_FileID": 0,
+    "m_PathID": 3852330868881143794
+  },
+  "detachSound": {
+    "m_FileID": 0,
+    "m_PathID": -1851022510719937542
+  },
+  "upSound": {
+    "m_FileID": 0,
+    "m_PathID": 1086518130239914455
+  },
+  "downSound": {
+    "m_FileID": 0,
+    "m_PathID": 7479735768625369870
+  },
+  "downLoopSound": {
+    "m_FileID": 0,
+    "m_PathID": 3782517427934183986
+  }
+}

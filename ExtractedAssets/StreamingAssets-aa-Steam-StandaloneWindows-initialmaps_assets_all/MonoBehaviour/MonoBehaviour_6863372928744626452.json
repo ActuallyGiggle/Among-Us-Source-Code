@@ -1,0 +1,40 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8334526763708483373
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3783292329080015401
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "Stages": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 987861442235744655
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4529607801797210232
+    }
+  ],
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": -3279319182781587358
+  },
+  "ControllerSelectable": []
+}

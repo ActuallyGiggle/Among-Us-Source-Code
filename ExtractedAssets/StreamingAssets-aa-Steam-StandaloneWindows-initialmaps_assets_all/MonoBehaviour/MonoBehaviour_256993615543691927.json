@@ -1,0 +1,25 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5548728319734255919
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4732163505483832292
+  },
+  "m_Name": "",
+  "MyType": 0,
+  "Collider": {
+    "m_FileID": 0,
+    "m_PathID": -6873993350376828946
+  },
+  "Image": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Shadow": {
+    "m_FileID": 0,
+    "m_PathID": 4442032702215713217
+  }
+}

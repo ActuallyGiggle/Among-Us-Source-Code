@@ -1,0 +1,63 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4636570903856332553
+  },
+  "m_Name": "pk02_Toppat",
+  "unlockOnSelectPlatforms": [],
+  "freeRedeemableCosmetic": 0,
+  "redeemPopUpColor": -1,
+  "epicId": "",
+  "BundleId": "hats_bundle2",
+  "ProductId": "hat_pk02_Toppat",
+  "ChipOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "beanCost": 0,
+  "starCost": 0,
+  "paidOnMobile": 0,
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "displayOrder": 0,
+  "NotInStore": 0,
+  "Free": 0,
+  "PreviewData": {
+    "m_AssetGUID": "337df84e884f3124bb57c84b676c274b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "PreviewCrewmateColor": 0,
+  "ViewDataRef": {
+    "m_AssetGUID": "e853f4a84b62a40fdb4400ec459c47e9",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "InFront": 0,
+  "NoBounce": 0,
+  "BlocksVisors": 0,
+  "StoreName": "1M Download Bundle! (Includes 8 hats)",
+  "RelatedSkin": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

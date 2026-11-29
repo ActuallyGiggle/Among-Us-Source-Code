@@ -1,0 +1,63 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4636570903856332553
+  },
+  "m_Name": "guardHat",
+  "unlockOnSelectPlatforms": [],
+  "freeRedeemableCosmetic": 1,
+  "redeemPopUpColor": -1,
+  "epicId": "",
+  "BundleId": "",
+  "ProductId": "hat_bday_guard",
+  "ChipOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "beanCost": 0,
+  "starCost": 0,
+  "paidOnMobile": 0,
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2026,
+      "limitedMonth": 6,
+      "limitedDay": 15,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2026,
+      "limitedMonth": 7,
+      "limitedDay": 16,
+      "limitedHour": 6,
+      "limitedMinute": 59
+    }
+  },
+  "displayOrder": 0,
+  "NotInStore": 1,
+  "Free": 0,
+  "PreviewData": {
+    "m_AssetGUID": "0a4f8693db34647838cf0a38d0cf9993",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "PreviewCrewmateColor": 0,
+  "ViewDataRef": {
+    "m_AssetGUID": "d69c8dbf5178b41edb98e47a2da6b088",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "InFront": 1,
+  "NoBounce": 1,
+  "BlocksVisors": 0,
+  "StoreName": "",
+  "RelatedSkin": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

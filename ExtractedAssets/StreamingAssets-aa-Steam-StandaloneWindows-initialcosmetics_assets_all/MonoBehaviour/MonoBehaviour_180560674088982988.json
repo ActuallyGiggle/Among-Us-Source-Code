@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2465374416442664951
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7193876143499130795
+  },
+  "m_Name": "",
+  "cell": {
+    "m_FileID": 0,
+    "m_PathID": 4156584172634396432
+  },
+  "cubeSide": 0,
+  "connector": {
+    "m_FileID": 0,
+    "m_PathID": 8575010024046189816
+  }
+}

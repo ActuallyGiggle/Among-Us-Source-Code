@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "pk05_BurthatView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -8307688896652273658
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 21448146953590155
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 1662100734307750077
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": -5891634116848244514
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -279938272497793305
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": -2902201149499022901
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

@@ -1,0 +1,43 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Innersloth Cube",
+  "ids": [
+    "hat_Basketball",
+    "hat_Bowlingball",
+    "hat_Deitied",
+    "hat_Dodgeball",
+    "hat_DrillMetal",
+    "hat_DrillStone",
+    "hat_DrillWood",
+    "hat_Janitor",
+    "hat_Pot",
+    "hat_Soccer",
+    "hat_Voleyball",
+    "nameplate_is_dig",
+    "nameplate_is_game",
+    "nameplate_is_ghost",
+    "nameplate_is_green",
+    "nameplate_is_sand",
+    "nameplate_is_trees",
+    "nameplate_is_yard",
+    "pet_Cube",
+    "skin_D2Cskin",
+    "skin_Janitorskin",
+    "skin_SportsBlueskin",
+    "skin_SportsRedskin",
+    "visor_D2CGoggles",
+    "visor_is_beard",
+    "visor_JanitorStache",
+    "visor_Mouth",
+    "visor_shopglasses"
+  ],
+  "date": "2021-04-02"
+}

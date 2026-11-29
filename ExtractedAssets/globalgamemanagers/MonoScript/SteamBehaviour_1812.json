@@ -1,0 +1,25 @@
+{
+  "m_Name": "SteamBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 135,
+    "bytes[1]": 128,
+    "bytes[2]": 31,
+    "bytes[3]": 3,
+    "bytes[4]": 144,
+    "bytes[5]": 25,
+    "bytes[6]": 237,
+    "bytes[7]": 72,
+    "bytes[8]": 162,
+    "bytes[9]": 198,
+    "bytes[10]": 156,
+    "bytes[11]": 182,
+    "bytes[12]": 228,
+    "bytes[13]": 36,
+    "bytes[14]": 135,
+    "bytes[15]": 43
+  },
+  "m_ClassName": "SteamBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

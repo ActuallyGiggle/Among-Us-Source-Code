@@ -1,0 +1,25 @@
+{
+  "m_Name": "RedeemCosmeticPopup",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 145,
+    "bytes[1]": 32,
+    "bytes[2]": 17,
+    "bytes[3]": 37,
+    "bytes[4]": 55,
+    "bytes[5]": 80,
+    "bytes[6]": 136,
+    "bytes[7]": 23,
+    "bytes[8]": 228,
+    "bytes[9]": 46,
+    "bytes[10]": 116,
+    "bytes[11]": 141,
+    "bytes[12]": 211,
+    "bytes[13]": 26,
+    "bytes[14]": 145,
+    "bytes[15]": 249
+  },
+  "m_ClassName": "RedeemCosmeticPopup",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

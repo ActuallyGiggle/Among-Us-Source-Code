@@ -1,0 +1,25 @@
+{
+  "m_Name": "CrossplayChangedEvent",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 45,
+    "bytes[1]": 30,
+    "bytes[2]": 84,
+    "bytes[3]": 113,
+    "bytes[4]": 16,
+    "bytes[5]": 41,
+    "bytes[6]": 218,
+    "bytes[7]": 150,
+    "bytes[8]": 178,
+    "bytes[9]": 73,
+    "bytes[10]": 129,
+    "bytes[11]": 205,
+    "bytes[12]": 50,
+    "bytes[13]": 122,
+    "bytes[14]": 182,
+    "bytes[15]": 62
+  },
+  "m_ClassName": "CrossplayChangedEvent",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

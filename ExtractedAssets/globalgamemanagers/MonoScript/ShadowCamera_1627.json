@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShadowCamera",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 212,
+    "bytes[1]": 29,
+    "bytes[2]": 83,
+    "bytes[3]": 26,
+    "bytes[4]": 14,
+    "bytes[5]": 230,
+    "bytes[6]": 127,
+    "bytes[7]": 128,
+    "bytes[8]": 184,
+    "bytes[9]": 21,
+    "bytes[10]": 138,
+    "bytes[11]": 183,
+    "bytes[12]": 100,
+    "bytes[13]": 126,
+    "bytes[14]": 6,
+    "bytes[15]": 160
+  },
+  "m_ClassName": "ShadowCamera",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "AirshipUploadTask",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 172,
+    "bytes[1]": 122,
+    "bytes[2]": 90,
+    "bytes[3]": 169,
+    "bytes[4]": 226,
+    "bytes[5]": 17,
+    "bytes[6]": 116,
+    "bytes[7]": 18,
+    "bytes[8]": 176,
+    "bytes[9]": 177,
+    "bytes[10]": 169,
+    "bytes[11]": 233,
+    "bytes[12]": 136,
+    "bytes[13]": 14,
+    "bytes[14]": 141,
+    "bytes[15]": 73
+  },
+  "m_ClassName": "AirshipUploadTask",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

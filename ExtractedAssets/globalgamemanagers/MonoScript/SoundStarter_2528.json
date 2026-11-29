@@ -1,0 +1,25 @@
+{
+  "m_Name": "SoundStarter",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 186,
+    "bytes[1]": 40,
+    "bytes[2]": 94,
+    "bytes[3]": 224,
+    "bytes[4]": 3,
+    "bytes[5]": 193,
+    "bytes[6]": 140,
+    "bytes[7]": 119,
+    "bytes[8]": 98,
+    "bytes[9]": 245,
+    "bytes[10]": 121,
+    "bytes[11]": 201,
+    "bytes[12]": 112,
+    "bytes[13]": 137,
+    "bytes[14]": 187,
+    "bytes[15]": 224
+  },
+  "m_ClassName": "SoundStarter",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

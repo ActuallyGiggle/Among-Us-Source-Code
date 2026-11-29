@@ -1,0 +1,25 @@
+{
+  "m_Name": "VisorsTab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 254,
+    "bytes[1]": 80,
+    "bytes[2]": 240,
+    "bytes[3]": 219,
+    "bytes[4]": 46,
+    "bytes[5]": 168,
+    "bytes[6]": 2,
+    "bytes[7]": 127,
+    "bytes[8]": 223,
+    "bytes[9]": 69,
+    "bytes[10]": 216,
+    "bytes[11]": 51,
+    "bytes[12]": 59,
+    "bytes[13]": 118,
+    "bytes[14]": 37,
+    "bytes[15]": 12
+  },
+  "m_ClassName": "VisorsTab",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,18 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8316131661703544855
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -579039367828768577
+  },
+  "m_Name": "",
+  "_speed": 2,
+  "_slowRotationSpeed": 5.0,
+  "_fastRotationSpeed": 100.0,
+  "_rotateAroundAxis": 2,
+  "_relativeTo": 1,
+  "_reverse": 0
+}

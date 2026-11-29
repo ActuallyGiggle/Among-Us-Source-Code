@@ -1,0 +1,25 @@
+{
+  "m_Name": "TrackerRole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 53,
+    "bytes[1]": 185,
+    "bytes[2]": 83,
+    "bytes[3]": 131,
+    "bytes[4]": 189,
+    "bytes[5]": 132,
+    "bytes[6]": 144,
+    "bytes[7]": 123,
+    "bytes[8]": 11,
+    "bytes[9]": 188,
+    "bytes[10]": 218,
+    "bytes[11]": 42,
+    "bytes[12]": 151,
+    "bytes[13]": 137,
+    "bytes[14]": 105,
+    "bytes[15]": 196
+  },
+  "m_ClassName": "TrackerRole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

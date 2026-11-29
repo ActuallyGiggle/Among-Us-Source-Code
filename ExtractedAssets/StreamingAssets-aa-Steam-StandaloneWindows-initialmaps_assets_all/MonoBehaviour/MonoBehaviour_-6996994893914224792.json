@@ -1,0 +1,70 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5360922049446297239
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5225852469506641191
+  },
+  "m_Name": "",
+  "MapPicker": {
+    "m_FileID": 0,
+    "m_PathID": 7475350546229373459
+  },
+  "categoryHeaderOrigin": {
+    "m_FileID": 0,
+    "m_PathID": 7942375904743863165
+  },
+  "checkboxOrigin": {
+    "m_FileID": 0,
+    "m_PathID": 2694653720650300543
+  },
+  "numberOptionOrigin": {
+    "m_FileID": 0,
+    "m_PathID": 1224688415424796556
+  },
+  "playerOptionOrigin": {
+    "m_FileID": 0,
+    "m_PathID": 8578375831790889230
+  },
+  "stringOptionOrigin": {
+    "m_FileID": 0,
+    "m_PathID": -4158861134245800063
+  },
+  "settingsContainer": {
+    "m_FileID": 0,
+    "m_PathID": 8549917612984380070
+  },
+  "scrollBar": {
+    "m_FileID": 0,
+    "m_PathID": 7362957905537372128
+  },
+  "HideForOnline": [],
+  "RolesMenu": {
+    "m_FileID": 0,
+    "m_PathID": -5849999808012087984
+  },
+  "ButtonClickMask": {
+    "m_FileID": 0,
+    "m_PathID": 7548963879219419207
+  },
+  "MaskBg": {
+    "m_FileID": 0,
+    "m_PathID": -1898401948605613729
+  },
+  "MaskArea": {
+    "m_FileID": 0,
+    "m_PathID": -7969048004242673164
+  },
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": 8047575079128991039
+  },
+  "DefaultButtonSelected": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ControllerSelectable": []
+}

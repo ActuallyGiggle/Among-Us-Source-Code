@@ -1,0 +1,109 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5569113604443633650
+  },
+  "m_Enabled": 1,
+  "m_Density": 1.0,
+  "m_Material": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_IncludeLayers": {
+    "m_Bits": 0
+  },
+  "m_ExcludeLayers": {
+    "m_Bits": 0
+  },
+  "m_LayerOverridePriority": 0,
+  "m_ForceSendLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ForceReceiveLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ContactCaptureLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_CallbackLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_IsTrigger": true,
+  "m_UsedByEffector": false,
+  "m_UsedByComposite": false,
+  "m_Offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "m_SpriteTilingProperty": {
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pivot": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "oldSize": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "newSize": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "adaptiveTilingThreshold": 0.0,
+    "drawMode": 0,
+    "adaptiveTiling": false
+  },
+  "m_AutoTiling": false,
+  "m_Points": {
+    "m_Paths": [
+      [
+        {
+          "x": 1.4245595932006836,
+          "y": -0.0837099552154541
+        },
+        {
+          "x": 4.132250785827637,
+          "y": -0.09836220741271973
+        },
+        {
+          "x": 4.229855537414551,
+          "y": 4.910543441772461
+        },
+        {
+          "x": 2.090298652648926,
+          "y": 4.924886703491211
+        },
+        {
+          "x": 2.136805534362793,
+          "y": 7.526546478271484
+        },
+        {
+          "x": -5.456926345825195,
+          "y": 7.416215896606445
+        },
+        {
+          "x": -5.511725425720215,
+          "y": 3.209104299545288
+        },
+        {
+          "x": -1.5596723556518555,
+          "y": 3.1884477138519287
+        },
+        {
+          "x": -1.641922950744629,
+          "y": -2.202585458755493
+        },
+        {
+          "x": 1.3923521041870117,
+          "y": -2.2458574771881104
+        }
+      ]
+    ]
+  },
+  "m_UseDelaunayMesh": false
+}

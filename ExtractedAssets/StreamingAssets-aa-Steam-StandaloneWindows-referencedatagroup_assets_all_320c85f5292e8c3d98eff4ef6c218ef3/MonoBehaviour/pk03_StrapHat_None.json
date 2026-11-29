@@ -1,0 +1,63 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4636570903856332553
+    },
+    "m_Name": "pk03_StrapHat",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 0,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "hat_pk03_StrapHat",
+    "ChipOffset": {
+        "x": -0.05000000074505806,
+        "y": 0.20000000298023224
+    },
+    "beanCost": 0,
+    "starCost": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 0,
+    "Free": 1,
+    "PreviewData": {
+        "m_AssetGUID": "3bd630aca2ea6b14ca71f36f04e8e1f7",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 0,
+    "ViewDataRef": {
+        "m_AssetGUID": "c2450f641e9314f948e03ecbd3a2e3bb",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "InFront": 1,
+    "NoBounce": 1,
+    "BlocksVisors": 0,
+    "StoreName": "",
+    "RelatedSkin": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    }
+}

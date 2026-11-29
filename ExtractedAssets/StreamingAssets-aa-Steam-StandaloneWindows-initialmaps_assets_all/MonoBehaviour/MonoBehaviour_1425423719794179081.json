@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5318279939687548664
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5046362444783334512
+  },
+  "m_Name": "",
+  "layer": {
+    "m_FileID": 0,
+    "m_PathID": 2344567521539817614
+  },
+  "animator": {
+    "m_FileID": 0,
+    "m_PathID": 1051319180595571678
+  },
+  "skin": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "data": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

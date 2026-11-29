@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6088240448159133931
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1886221884880593972
+  },
+  "m_Name": "",
+  "Id": 0,
+  "Room": 14,
+  "wallCollider": {
+    "m_FileID": 0,
+    "m_PathID": 8467628799448568609
+  },
+  "shadowColl": {
+    "m_FileID": 0,
+    "m_PathID": -6982341393588554080
+  },
+  "bottomColl": {
+    "m_FileID": 0,
+    "m_PathID": 1584700600713474045
+  },
+  "mushrooms": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4885894238638244195
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1001668565161517487
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6041235174892425309
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2615219648746928737
+    }
+  ],
+  "openSound": {
+    "m_FileID": 0,
+    "m_PathID": -7084847202138998729
+  },
+  "closeSound": {
+    "m_FileID": 0,
+    "m_PathID": -3156134610202465531
+  }
+}

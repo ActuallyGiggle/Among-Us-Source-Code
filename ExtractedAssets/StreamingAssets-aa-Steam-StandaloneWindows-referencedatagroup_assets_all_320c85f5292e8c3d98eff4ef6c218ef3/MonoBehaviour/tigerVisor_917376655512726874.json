@@ -1,0 +1,56 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -48973991181466335
+  },
+  "m_Name": "tigerVisor",
+  "unlockOnSelectPlatforms": [],
+  "freeRedeemableCosmetic": 0,
+  "redeemPopUpColor": -1,
+  "epicId": "",
+  "BundleId": "",
+  "ProductId": "visor_lny_tiger",
+  "ChipOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "beanCost": 0,
+  "starCost": 150,
+  "paidOnMobile": 0,
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "displayOrder": 0,
+  "NotInStore": 1,
+  "Free": 0,
+  "PreviewData": {
+    "m_AssetGUID": "8ef9e696ec24ed0459adfd8e609815d2",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "PreviewCrewmateColor": 0,
+  "behindHats": 1,
+  "ViewDataRef": {
+    "m_AssetGUID": "3ba5c8a97edfa4238a654524a3a5b64b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  }
+}

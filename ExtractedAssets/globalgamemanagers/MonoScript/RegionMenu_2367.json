@@ -1,0 +1,25 @@
+{
+  "m_Name": "RegionMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 41,
+    "bytes[1]": 48,
+    "bytes[2]": 182,
+    "bytes[3]": 169,
+    "bytes[4]": 219,
+    "bytes[5]": 118,
+    "bytes[6]": 218,
+    "bytes[7]": 10,
+    "bytes[8]": 128,
+    "bytes[9]": 95,
+    "bytes[10]": 199,
+    "bytes[11]": 58,
+    "bytes[12]": 54,
+    "bytes[13]": 23,
+    "bytes[14]": 93,
+    "bytes[15]": 148
+  },
+  "m_ClassName": "RegionMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "ChatLanguageButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 172,
+    "bytes[1]": 234,
+    "bytes[2]": 192,
+    "bytes[3]": 88,
+    "bytes[4]": 189,
+    "bytes[5]": 67,
+    "bytes[6]": 60,
+    "bytes[7]": 174,
+    "bytes[8]": 141,
+    "bytes[9]": 248,
+    "bytes[10]": 152,
+    "bytes[11]": 49,
+    "bytes[12]": 101,
+    "bytes[13]": 122,
+    "bytes[14]": 83,
+    "bytes[15]": 176
+  },
+  "m_ClassName": "ChatLanguageButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,65 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7630850022341299117
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4398600784239435749
+  },
+  "m_Name": "",
+  "OnMouseOver": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "OnMouseOut": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "ControllerNav": {
+    "mode": 0,
+    "selectOnUp": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnDown": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnLeft": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnRight": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "ClickMask": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Colliders": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6668085717289060216
+    }
+  ],
+  "parent": {
+    "m_FileID": 0,
+    "m_PathID": 5340670177454452262
+  },
+  "graphic": {
+    "m_FileID": 0,
+    "m_PathID": -3341392343776525710
+  },
+  "trackGraphic": {
+    "m_FileID": 0,
+    "m_PathID": 213697911784845627
+  },
+  "horizontal": 0,
+  "dragSpeed": 1.0
+}

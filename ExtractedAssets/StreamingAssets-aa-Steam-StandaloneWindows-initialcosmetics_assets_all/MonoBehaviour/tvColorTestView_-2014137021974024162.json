@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "tvColorTestView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 3526603359912294704
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -8225745173403531225
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 3373649925335295821
+  },
+  "MatchPlayerColor": 0
+}

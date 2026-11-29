@@ -1,0 +1,116 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8531578825728089891
+  },
+  "m_Name": "Astronaut-BlueskinView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -8900617657918144283
+  },
+  "EjectFrame": {
+    "m_FileID": 0,
+    "m_PathID": -6247311436658091701
+  },
+  "RelatedHat": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "RelatedVisor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0,
+  "IdleAnim": {
+    "m_FileID": 0,
+    "m_PathID": 5593100906868384751
+  },
+  "IdleLeftAnim": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "RunAnim": {
+    "m_FileID": 0,
+    "m_PathID": -8369415665541349813
+  },
+  "RunLeftAnim": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "EnterVentAnim": {
+    "m_FileID": 0,
+    "m_PathID": -5485862352667841121
+  },
+  "ExitVentAnim": {
+    "m_FileID": 0,
+    "m_PathID": -5746996342262780879
+  },
+  "EnterLeftVentAnim": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ExitLeftVentAnim": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbAnim": {
+    "m_FileID": 0,
+    "m_PathID": 6640231329030069648
+  },
+  "ClimbDownAnim": {
+    "m_FileID": 0,
+    "m_PathID": 5074174100963873634
+  },
+  "SpawnAnim": {
+    "m_FileID": 0,
+    "m_PathID": 6016787035271356323
+  },
+  "SpawnLeftAnim": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "KillTongueImpostor": {
+    "m_FileID": 0,
+    "m_PathID": 1925296871711629723
+  },
+  "KillTongueVictim": {
+    "m_FileID": 0,
+    "m_PathID": -2498847157936880423
+  },
+  "KillShootImpostor": {
+    "m_FileID": 0,
+    "m_PathID": -8512455297752393546
+  },
+  "KillShootVictim": {
+    "m_FileID": 0,
+    "m_PathID": 682584146706259917
+  },
+  "KillNeckImpostor": {
+    "m_FileID": 0,
+    "m_PathID": 3386722517304174537
+  },
+  "KillNeckVictim": {
+    "m_FileID": 0,
+    "m_PathID": 7323635073560861687
+  },
+  "KillStabImpostor": {
+    "m_FileID": 0,
+    "m_PathID": -937967949736834596
+  },
+  "KillStabVictim": {
+    "m_FileID": 0,
+    "m_PathID": 2857801022615308736
+  },
+  "KillRHMVictim": {
+    "m_FileID": 0,
+    "m_PathID": -7889353017619869883
+  },
+  "CustomKillAnimID": 0,
+  "VisorID_KillAnim": "",
+  "HatID_KillAnim": ""
+}

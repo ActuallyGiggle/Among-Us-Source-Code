@@ -1,0 +1,25 @@
+{
+  "m_Name": "PolyShape",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 191,
+    "bytes[1]": 22,
+    "bytes[2]": 243,
+    "bytes[3]": 247,
+    "bytes[4]": 204,
+    "bytes[5]": 105,
+    "bytes[6]": 36,
+    "bytes[7]": 1,
+    "bytes[8]": 132,
+    "bytes[9]": 40,
+    "bytes[10]": 66,
+    "bytes[11]": 143,
+    "bytes[12]": 118,
+    "bytes[13]": 100,
+    "bytes[14]": 160,
+    "bytes[15]": 208
+  },
+  "m_ClassName": "PolyShape",
+  "m_Namespace": "UnityEngine.ProBuilder",
+  "m_AssemblyName": "Unity.ProBuilder"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "MonitorOxyMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 42,
+    "bytes[1]": 40,
+    "bytes[2]": 133,
+    "bytes[3]": 7,
+    "bytes[4]": 24,
+    "bytes[5]": 232,
+    "bytes[6]": 159,
+    "bytes[7]": 244,
+    "bytes[8]": 164,
+    "bytes[9]": 138,
+    "bytes[10]": 163,
+    "bytes[11]": 164,
+    "bytes[12]": 210,
+    "bytes[13]": 230,
+    "bytes[14]": 148,
+    "bytes[15]": 175
+  },
+  "m_ClassName": "MonitorOxyMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

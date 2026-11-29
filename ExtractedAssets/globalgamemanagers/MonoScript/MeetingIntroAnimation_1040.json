@@ -1,0 +1,25 @@
+{
+  "m_Name": "MeetingIntroAnimation",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 196,
+    "bytes[1]": 1,
+    "bytes[2]": 199,
+    "bytes[3]": 105,
+    "bytes[4]": 204,
+    "bytes[5]": 228,
+    "bytes[6]": 204,
+    "bytes[7]": 220,
+    "bytes[8]": 59,
+    "bytes[9]": 109,
+    "bytes[10]": 228,
+    "bytes[11]": 168,
+    "bytes[12]": 3,
+    "bytes[13]": 141,
+    "bytes[14]": 61,
+    "bytes[15]": 19
+  },
+  "m_ClassName": "MeetingIntroAnimation",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

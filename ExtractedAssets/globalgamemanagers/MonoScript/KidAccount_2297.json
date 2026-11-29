@@ -1,0 +1,25 @@
+{
+  "m_Name": "KidAccount",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 82,
+    "bytes[1]": 73,
+    "bytes[2]": 81,
+    "bytes[3]": 219,
+    "bytes[4]": 46,
+    "bytes[5]": 184,
+    "bytes[6]": 51,
+    "bytes[7]": 211,
+    "bytes[8]": 146,
+    "bytes[9]": 59,
+    "bytes[10]": 240,
+    "bytes[11]": 130,
+    "bytes[12]": 252,
+    "bytes[13]": 246,
+    "bytes[14]": 234,
+    "bytes[15]": 212
+  },
+  "m_ClassName": "KidAccount",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

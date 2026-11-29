@@ -1,0 +1,25 @@
+{
+  "m_Name": "PhantomRole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 133,
+    "bytes[1]": 67,
+    "bytes[2]": 226,
+    "bytes[3]": 197,
+    "bytes[4]": 40,
+    "bytes[5]": 106,
+    "bytes[6]": 156,
+    "bytes[7]": 169,
+    "bytes[8]": 137,
+    "bytes[9]": 203,
+    "bytes[10]": 252,
+    "bytes[11]": 202,
+    "bytes[12]": 55,
+    "bytes[13]": 53,
+    "bytes[14]": 226,
+    "bytes[15]": 102
+  },
+  "m_ClassName": "PhantomRole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeeplinkingExample",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 210,
+    "bytes[1]": 119,
+    "bytes[2]": 229,
+    "bytes[3]": 114,
+    "bytes[4]": 216,
+    "bytes[5]": 150,
+    "bytes[6]": 95,
+    "bytes[7]": 148,
+    "bytes[8]": 31,
+    "bytes[9]": 246,
+    "bytes[10]": 56,
+    "bytes[11]": 53,
+    "bytes[12]": 197,
+    "bytes[13]": 59,
+    "bytes[14]": 253,
+    "bytes[15]": 141
+  },
+  "m_ClassName": "DeeplinkingExample",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp-firstpass"
+}

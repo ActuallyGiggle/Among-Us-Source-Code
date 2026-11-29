@@ -1,0 +1,25 @@
+{
+  "m_Name": "InnerNetServer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 187,
+    "bytes[1]": 127,
+    "bytes[2]": 162,
+    "bytes[3]": 113,
+    "bytes[4]": 3,
+    "bytes[5]": 45,
+    "bytes[6]": 130,
+    "bytes[7]": 5,
+    "bytes[8]": 45,
+    "bytes[9]": 220,
+    "bytes[10]": 39,
+    "bytes[11]": 241,
+    "bytes[12]": 68,
+    "bytes[13]": 99,
+    "bytes[14]": 240,
+    "bytes[15]": 138
+  },
+  "m_ClassName": "InnerNetServer",
+  "m_Namespace": "InnerNet",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "smallMuzzleView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -4281193040673058421
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 7554927481748204807
+  },
+  "MatchPlayerColor": 0
+}

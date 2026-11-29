@@ -1,0 +1,30 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "17.0 Racing",
+  "ids": [
+    "hat_racing_fungle",
+    "hat_racing_skeld",
+    "hat_racing_mira",
+    "hat_racing_polus",
+    "hat_racing_airship",
+    "hat_racing_bald",
+    "nameplate_racing_beanCar",
+    "pet_racing_beanCar",
+    "skin_racing_fungle",
+    "skin_racing_skeld",
+    "skin_racing_mira",
+    "skin_racing_polus",
+    "skin_racing_airship",
+    "skin_racing_jim",
+    "visor_racing_goggles"
+  ],
+  "date": "2025-6-24"
+}

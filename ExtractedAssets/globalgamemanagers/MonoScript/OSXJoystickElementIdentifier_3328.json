@@ -1,0 +1,25 @@
+{
+  "m_Name": "OSXJoystickElementIdentifier",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 194,
+    "bytes[1]": 154,
+    "bytes[2]": 138,
+    "bytes[3]": 249,
+    "bytes[4]": 233,
+    "bytes[5]": 253,
+    "bytes[6]": 194,
+    "bytes[7]": 207,
+    "bytes[8]": 245,
+    "bytes[9]": 31,
+    "bytes[10]": 206,
+    "bytes[11]": 199,
+    "bytes[12]": 178,
+    "bytes[13]": 16,
+    "bytes[14]": 28,
+    "bytes[15]": 12
+  },
+  "m_ClassName": "OSXJoystickElementIdentifier",
+  "m_Namespace": "Rewired.Dev.Tools",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

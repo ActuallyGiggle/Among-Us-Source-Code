@@ -1,0 +1,479 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -97305285823015839
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3201794046039340465
+  },
+  "m_Name": "",
+  "SpawnId": 8,
+  "NetId": 0,
+  "SpawnFlags": 0,
+  "sendMode": 255,
+  "OwnerId": 0,
+  "CameraColor": {
+    "r": 0.3333333432674408,
+    "g": 0.6000000238418579,
+    "b": 0.8509804010391235,
+    "a": 1.0
+  },
+  "MaxLightRadius": 5.0,
+  "MinLightRadius": 1.0,
+  "MapScale": 8.112500190734863,
+  "MapPrefab": {
+    "m_FileID": 0,
+    "m_PathID": -3494445081827907439
+  },
+  "ExileCutscenePrefab": {
+    "m_FileID": 0,
+    "m_PathID": -1670375441046414920
+  },
+  "EmergencyOverlay": {
+    "m_FileID": 0,
+    "m_PathID": 9132191634043543454
+  },
+  "ReportOverlay": {
+    "m_FileID": 0,
+    "m_PathID": 301644690653302578
+  },
+  "MeetingBackground": {
+    "m_FileID": 0,
+    "m_PathID": 9066884806830623460
+  },
+  "BrokenEmergencyButton": {
+    "m_FileID": 0,
+    "m_PathID": 1372661108266103264
+  },
+  "EmergencyButton": {
+    "m_FileID": 0,
+    "m_PathID": -5084604942111465536
+  },
+  "InitialSpawnCenter": {
+    "x": -25.0,
+    "y": 40.0
+  },
+  "MeetingSpawnCenter": {
+    "x": 20.0,
+    "y": 9.0
+  },
+  "MeetingSpawnCenter2": {
+    "x": 20.0,
+    "y": 9.0
+  },
+  "SpawnRadius": 1.5499999523162842,
+  "CommonTasks": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4161246541670219670
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3716264227408775760
+    }
+  ],
+  "LongTasks": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7957400116361380230
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9042031644314201921
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4207926050540553429
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8612270552355431287
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4766728009663832934
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7672128101932629181
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4641571529168026087
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 262791275285793001
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1202598639004327110
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3288454181134440821
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3147807094970144502
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3455726121670178621
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5542768516648187755
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4425932086673004745
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3479298385237872900
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5726658060373770169
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7678103324209570595
+    }
+  ],
+  "ShortTasks": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7444524882783020147
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1509827657045907566
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5180199857662478047
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8359280681617311446
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1496056998378343149
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5014775420859104327
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8882278394868616079
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8748049339598303715
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1790622602498080300
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -394689505483847425
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7502802497622291599
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7775650169029137237
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4053579827038857146
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7968570400645701513
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2119686649828122427
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8323401241314332966
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6046251988094897874
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -163614196021125139
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2295746650420558234
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -445711049352656811
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8216811481439502524
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8733017896460043651
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3062665546638587671
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1049194784368986296
+    }
+  ],
+  "SpecialTasks": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 3295664769983741887
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4538205380383970878
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6732722274762393963
+    }
+  ],
+  "DummyLocations": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -567527024405432191
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8628047374464265271
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -758298463729314737
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7812625868800229159
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5030600761486968837
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1565379202751473042
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1764226208181805034
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2757898966453335993
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2455237600661065375
+    }
+  ],
+  "AllDoors": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6057061375326642172
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9108525288571946009
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2649348616330168156
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2349649278533492913
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9017928948681759228
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2217543978623153384
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5585904245002295941
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8214021335599124507
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8485875723755435179
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8925906692956036955
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -915994006464087144
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6804757662517768722
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6781382129621705528
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7269784356397990729
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8584044007467567793
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6011853211684577660
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8129223574745432714
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2248102511961459162
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2642777185038695170
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9115745385260147850
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7120129240605619417
+    }
+  ],
+  "SystemNames": [
+    516,
+    3080,
+    62,
+    3081
+  ],
+  "ExtraTaskNames": [],
+  "SabotageSound": {
+    "m_FileID": 0,
+    "m_PathID": -7287544094854246381
+  },
+  "WeaponFires": [],
+  "WeaponsImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "VentMoveSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4432387156662923799
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 519052723099263518
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3848543504273627135
+    }
+  ],
+  "VentEnterSound": {
+    "m_FileID": 0,
+    "m_PathID": 6470515199576977882
+  },
+  "VentExitSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "HatchActive": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Hatch": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "HatchParticles": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ShieldsActive": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ShieldsImages": [],
+  "ShieldBorder": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ShieldBorderOn": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MedScanner": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Timer": 0.0,
+  "EmergencyCooldown": 0.0,
+  "Type": 0,
+  "socialMediumFeedSystemPrefab": {
+    "m_FileID": 0,
+    "m_PathID": -1856428377280430950
+  },
+  "SpawnInGame": {
+    "m_FileID": 0,
+    "m_PathID": -1965236923922191149
+  },
+  "GapPlatform": {
+    "m_FileID": 0,
+    "m_PathID": -7714654160780456897
+  },
+  "ShowerParticles": {
+    "m_FileID": 0,
+    "m_PathID": 4075548800828367957
+  },
+  "LightAffectors": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5222919227950208935
+    }
+  ],
+  "outOfOrderPlat": {
+    "m_FileID": 0,
+    "m_PathID": 8048362360656801159
+  }
+}

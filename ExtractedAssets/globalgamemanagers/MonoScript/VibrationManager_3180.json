@@ -1,0 +1,25 @@
+{
+  "m_Name": "VibrationManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 16,
+    "bytes[1]": 205,
+    "bytes[2]": 78,
+    "bytes[3]": 38,
+    "bytes[4]": 52,
+    "bytes[5]": 78,
+    "bytes[6]": 123,
+    "bytes[7]": 178,
+    "bytes[8]": 57,
+    "bytes[9]": 237,
+    "bytes[10]": 72,
+    "bytes[11]": 212,
+    "bytes[12]": 97,
+    "bytes[13]": 194,
+    "bytes[14]": 23,
+    "bytes[15]": 148
+  },
+  "m_ClassName": "VibrationManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

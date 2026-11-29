@@ -1,0 +1,44 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -330722135339336322
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4919911586670637798
+  },
+  "m_Name": "",
+  "shellSprite": {
+    "m_FileID": 0,
+    "m_PathID": 7608971659578628826
+  },
+  "sands": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5846180396885766480
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3250655358178090098
+    }
+  ],
+  "shellSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -262626545946003492
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7192524669596201113
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5890886432071879590
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2317518496315651631
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "DressUpMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 229,
+    "bytes[1]": 243,
+    "bytes[2]": 103,
+    "bytes[3]": 5,
+    "bytes[4]": 247,
+    "bytes[5]": 76,
+    "bytes[6]": 102,
+    "bytes[7]": 153,
+    "bytes[8]": 222,
+    "bytes[9]": 165,
+    "bytes[10]": 247,
+    "bytes[11]": 42,
+    "bytes[12]": 7,
+    "bytes[13]": 114,
+    "bytes[14]": 161,
+    "bytes[15]": 43
+  },
+  "m_ClassName": "DressUpMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

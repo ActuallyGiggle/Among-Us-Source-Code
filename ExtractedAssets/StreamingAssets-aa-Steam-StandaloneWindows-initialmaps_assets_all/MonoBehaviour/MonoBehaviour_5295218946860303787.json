@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3653754589405157716
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7507705645701917918
+  },
+  "m_Name": "",
+  "scribbleSFXs": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1420235518140117537
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6067396420660863630
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1370972637169748693
+    }
+  ],
+  "locationName": ""
+}

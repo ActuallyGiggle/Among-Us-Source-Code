@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlanetSurveillanceMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 21,
+    "bytes[1]": 15,
+    "bytes[2]": 5,
+    "bytes[3]": 155,
+    "bytes[4]": 144,
+    "bytes[5]": 235,
+    "bytes[6]": 15,
+    "bytes[7]": 21,
+    "bytes[8]": 188,
+    "bytes[9]": 145,
+    "bytes[10]": 17,
+    "bytes[11]": 73,
+    "bytes[12]": 217,
+    "bytes[13]": 86,
+    "bytes[14]": 128,
+    "bytes[15]": 253
+  },
+  "m_ClassName": "PlanetSurveillanceMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

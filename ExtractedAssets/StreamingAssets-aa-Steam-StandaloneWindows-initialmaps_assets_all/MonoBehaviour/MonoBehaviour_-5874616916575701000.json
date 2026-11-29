@@ -1,0 +1,233 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6103041278427598360
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2707008376500348870
+  },
+  "m_Name": "",
+  "alwaysDrawNormalPlayer": 0,
+  "uiPet": 1,
+  "zIndexSpacing": 0.0010000000474974513,
+  "showColorBlindText": 0,
+  "bodySprites": [
+    {
+      "BodySprite": {
+        "m_FileID": 0,
+        "m_PathID": -2534715039030553613
+      },
+      "LongModeParts": [],
+      "PettingHand": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "HandHat": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "GhostSprite": {
+        "m_FileID": 0,
+        "m_PathID": 3242846865986851660
+      },
+      "ExtraGhostSprites": [],
+      "Type": 0,
+      "flippedCosmeticOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "normalCosmeticOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "BodySprite": {
+        "m_FileID": 0,
+        "m_PathID": -3228596847608890101
+      },
+      "LongModeParts": [],
+      "PettingHand": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "HandHat": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "GhostSprite": {
+        "m_FileID": 0,
+        "m_PathID": -7870907719635978354
+      },
+      "ExtraGhostSprites": [],
+      "Type": 1,
+      "flippedCosmeticOffset": {
+        "x": -1.340000033378601,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "normalCosmeticOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "BodySprite": {
+        "m_FileID": 0,
+        "m_PathID": -4950941400429364025
+      },
+      "LongModeParts": [],
+      "PettingHand": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "HandHat": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "GhostSprite": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "ExtraGhostSprites": [],
+      "Type": 2,
+      "flippedCosmeticOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "normalCosmeticOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "BodySprite": {
+        "m_FileID": 0,
+        "m_PathID": -7201507386534865285
+      },
+      "LongModeParts": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -8973550501794249450
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 6508123359647097916
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 6752863656602290858
+        }
+      ],
+      "PettingHand": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "HandHat": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "GhostSprite": {
+        "m_FileID": 0,
+        "m_PathID": 5765351043187650538
+      },
+      "ExtraGhostSprites": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -2255050344102649534
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -1694667512097736235
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -1694667512097736235
+        }
+      ],
+      "Type": 3,
+      "flippedCosmeticOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "normalCosmeticOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "BodySprite": {
+        "m_FileID": 0,
+        "m_PathID": 1982485324128283552
+      },
+      "LongModeParts": [],
+      "PettingHand": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "HandHat": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "GhostSprite": {
+        "m_FileID": 0,
+        "m_PathID": -6924504376170782931
+      },
+      "ExtraGhostSprites": [],
+      "Type": 5,
+      "flippedCosmeticOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "normalCosmeticOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    }
+  ],
+  "colorBlindText": {
+    "m_FileID": 0,
+    "m_PathID": -130125368356030224
+  },
+  "hat": {
+    "m_FileID": 0,
+    "m_PathID": -6290279398091724318
+  },
+  "nameText": {
+    "m_FileID": 0,
+    "m_PathID": 2761812746050904379
+  },
+  "nameTextContainer": {
+    "m_FileID": 0,
+    "m_PathID": -6272963300381235617
+  },
+  "petParent": {
+    "m_FileID": 0,
+    "m_PathID": -9029655101862559812
+  },
+  "skin": {
+    "m_FileID": 0,
+    "m_PathID": -3994189878199559570
+  },
+  "visor": {
+    "m_FileID": 0,
+    "m_PathID": 7063190906230264285
+  },
+  "defaultHatVisorPosition": {
+    "x": -0.03999999910593033,
+    "y": 0.574999988079071,
+    "z": 0.0
+  },
+  "petHiddenByViper": 0
+}

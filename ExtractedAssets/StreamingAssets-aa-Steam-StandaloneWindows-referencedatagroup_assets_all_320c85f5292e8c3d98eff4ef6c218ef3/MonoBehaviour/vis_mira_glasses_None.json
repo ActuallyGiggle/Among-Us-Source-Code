@@ -1,0 +1,56 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -48973991181466335
+    },
+    "m_Name": "vis_mira_glasses",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 0,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "visor_mira_glasses",
+    "ChipOffset": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "beanCost": 0,
+    "starCost": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 1,
+    "Free": 0,
+    "PreviewData": {
+        "m_AssetGUID": "bc0bfb03134c20a4898830047af4916d",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 0,
+    "behindHats": 1,
+    "ViewDataRef": {
+        "m_AssetGUID": "dc93dfd1443bf40bfaedb0d56ce199a8",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    }
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "ViperDeadBody",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 235,
+    "bytes[1]": 144,
+    "bytes[2]": 213,
+    "bytes[3]": 137,
+    "bytes[4]": 230,
+    "bytes[5]": 164,
+    "bytes[6]": 21,
+    "bytes[7]": 147,
+    "bytes[8]": 88,
+    "bytes[9]": 52,
+    "bytes[10]": 118,
+    "bytes[11]": 206,
+    "bytes[12]": 217,
+    "bytes[13]": 60,
+    "bytes[14]": 203,
+    "bytes[15]": 94
+  },
+  "m_ClassName": "ViperDeadBody",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

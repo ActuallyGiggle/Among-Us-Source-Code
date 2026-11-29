@@ -1,0 +1,25 @@
+{
+  "m_Name": "AspectPosition",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 85,
+    "bytes[1]": 81,
+    "bytes[2]": 77,
+    "bytes[3]": 1,
+    "bytes[4]": 204,
+    "bytes[5]": 190,
+    "bytes[6]": 72,
+    "bytes[7]": 106,
+    "bytes[8]": 80,
+    "bytes[9]": 5,
+    "bytes[10]": 191,
+    "bytes[11]": 143,
+    "bytes[12]": 126,
+    "bytes[13]": 51,
+    "bytes[14]": 119,
+    "bytes[15]": 190
+  },
+  "m_ClassName": "AspectPosition",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

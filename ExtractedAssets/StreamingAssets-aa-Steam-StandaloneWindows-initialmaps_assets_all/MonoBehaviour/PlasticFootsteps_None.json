@@ -1,0 +1,34 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 784456856049889669
+    },
+    "m_Name": "PlasticFootsteps",
+    "Clips": [
+        {
+            "m_FileID": 0,
+            "m_PathID": -8173605173475431646
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2900585936687695620
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6117396903589616149
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7647498847783571868
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2355969517864418876
+        }
+    ]
+}

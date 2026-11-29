@@ -1,0 +1,25 @@
+{
+  "m_Name": "EmailTextBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 34,
+    "bytes[1]": 99,
+    "bytes[2]": 153,
+    "bytes[3]": 236,
+    "bytes[4]": 12,
+    "bytes[5]": 244,
+    "bytes[6]": 211,
+    "bytes[7]": 83,
+    "bytes[8]": 235,
+    "bytes[9]": 217,
+    "bytes[10]": 74,
+    "bytes[11]": 15,
+    "bytes[12]": 57,
+    "bytes[13]": 255,
+    "bytes[14]": 27,
+    "bytes[15]": 115
+  },
+  "m_ClassName": "EmailTextBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,67 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2953702258320003203
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 856227836240819401
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "MyDoor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Buttons": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5841588484479863165
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4135956042815910019
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8382351211169045053
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9093047072683014972
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3240044739170590139
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6858805182713039638
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3334672742792283183
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1672171112783926868
+    }
+  ],
+  "FlipSound": {
+    "m_FileID": 0,
+    "m_PathID": -8679535632176650688
+  }
+}

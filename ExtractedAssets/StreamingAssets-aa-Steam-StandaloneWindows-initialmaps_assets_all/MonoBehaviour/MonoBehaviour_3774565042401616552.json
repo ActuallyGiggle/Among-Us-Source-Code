@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7033315345318110017
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5621373391900837537
+  },
+  "m_Name": "",
+  "Target": {
+    "m_FileID": 0,
+    "m_PathID": -6296196352344087693
+  },
+  "UpSprite": {
+    "m_FileID": 0,
+    "m_PathID": -215232893748300004
+  },
+  "DownSprite": {
+    "m_FileID": 0,
+    "m_PathID": -1133246111801902562
+  }
+}

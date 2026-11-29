@@ -1,0 +1,25 @@
+{
+  "m_Name": "IntroCutscene",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 18,
+    "bytes[1]": 131,
+    "bytes[2]": 10,
+    "bytes[3]": 35,
+    "bytes[4]": 211,
+    "bytes[5]": 163,
+    "bytes[6]": 105,
+    "bytes[7]": 240,
+    "bytes[8]": 145,
+    "bytes[9]": 206,
+    "bytes[10]": 235,
+    "bytes[11]": 191,
+    "bytes[12]": 253,
+    "bytes[13]": 230,
+    "bytes[14]": 66,
+    "bytes[15]": 0
+  },
+  "m_ClassName": "IntroCutscene",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

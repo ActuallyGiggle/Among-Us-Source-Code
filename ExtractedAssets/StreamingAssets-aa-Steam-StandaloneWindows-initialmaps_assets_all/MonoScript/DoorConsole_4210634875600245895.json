@@ -1,0 +1,25 @@
+{
+  "m_Name": "DoorConsole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 168,
+    "bytes[1]": 174,
+    "bytes[2]": 92,
+    "bytes[3]": 224,
+    "bytes[4]": 229,
+    "bytes[5]": 199,
+    "bytes[6]": 123,
+    "bytes[7]": 95,
+    "bytes[8]": 100,
+    "bytes[9]": 246,
+    "bytes[10]": 253,
+    "bytes[11]": 26,
+    "bytes[12]": 192,
+    "bytes[13]": 54,
+    "bytes[14]": 18,
+    "bytes[15]": 91
+  },
+  "m_ClassName": "DoorConsole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

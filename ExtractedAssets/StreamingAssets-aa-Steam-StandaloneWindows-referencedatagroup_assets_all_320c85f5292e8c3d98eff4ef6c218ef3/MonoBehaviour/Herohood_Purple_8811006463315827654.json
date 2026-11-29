@@ -1,0 +1,63 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4636570903856332553
+  },
+  "m_Name": "Herohood_Purple",
+  "unlockOnSelectPlatforms": [],
+  "freeRedeemableCosmetic": 0,
+  "redeemPopUpColor": -1,
+  "epicId": "",
+  "BundleId": "",
+  "ProductId": "hat_Herohood_Purple",
+  "ChipOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "beanCost": 200,
+  "starCost": 0,
+  "paidOnMobile": 0,
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "displayOrder": 0,
+  "NotInStore": 0,
+  "Free": 0,
+  "PreviewData": {
+    "m_AssetGUID": "0d04c59e32a69f144a70693b6de5db0f",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "PreviewCrewmateColor": 0,
+  "ViewDataRef": {
+    "m_AssetGUID": "c983b1f39f6194d0f97ebbd7e10a84e0",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "InFront": 1,
+  "NoBounce": 1,
+  "BlocksVisors": 0,
+  "StoreName": "",
+  "RelatedSkin": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

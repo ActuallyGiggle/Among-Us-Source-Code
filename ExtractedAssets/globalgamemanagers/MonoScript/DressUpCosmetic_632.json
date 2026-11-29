@@ -1,0 +1,25 @@
+{
+  "m_Name": "DressUpCosmetic",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 17,
+    "bytes[1]": 135,
+    "bytes[2]": 4,
+    "bytes[3]": 103,
+    "bytes[4]": 148,
+    "bytes[5]": 221,
+    "bytes[6]": 243,
+    "bytes[7]": 45,
+    "bytes[8]": 139,
+    "bytes[9]": 47,
+    "bytes[10]": 59,
+    "bytes[11]": 122,
+    "bytes[12]": 153,
+    "bytes[13]": 101,
+    "bytes[14]": 191,
+    "bytes[15]": 232
+  },
+  "m_ClassName": "DressUpCosmetic",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

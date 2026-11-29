@@ -1,0 +1,25 @@
+{
+  "m_Name": "FungleTimer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 122,
+    "bytes[1]": 250,
+    "bytes[2]": 155,
+    "bytes[3]": 20,
+    "bytes[4]": 14,
+    "bytes[5]": 62,
+    "bytes[6]": 74,
+    "bytes[7]": 9,
+    "bytes[8]": 229,
+    "bytes[9]": 186,
+    "bytes[10]": 209,
+    "bytes[11]": 244,
+    "bytes[12]": 109,
+    "bytes[13]": 238,
+    "bytes[14]": 245,
+    "bytes[15]": 213
+  },
+  "m_ClassName": "FungleTimer",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Mira Bundle",
+  "ids": [
+    "hat_pk03_Headphones",
+    "hat_pk03_Security1",
+    "skin_Hazmat",
+    "skin_Security",
+    "skin_Tarmac",
+    "visor_pk01_HazmatVisor",
+    "visor_pk01_Security1Visor"
+  ],
+  "date": "2021-02-14"
+}

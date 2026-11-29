@@ -1,0 +1,153 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1357511854434932416
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -9071493818668871809
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 2282298408443159826
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -6125397840389606929
+  },
+  "Symbols": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1909370245351349578
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5170618249254401765
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5017129633557851784
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 417494287975590349
+    }
+  ],
+  "LeftNodes": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 6827788628658166420
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8816904720653381302
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6391638629060531108
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7649448234524033356
+    }
+  ],
+  "RightNodes": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3376429218520971297
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6193570234225443683
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1577942822372452227
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -704197851403980065
+    }
+  ],
+  "LeftLights": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5858050579650451865
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4329892327368215114
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7380086466502457782
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4589021222972548859
+    }
+  ],
+  "RightLights": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 632677030817469853
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4373139009265611476
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 254309862640366137
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7891434561631914257
+    }
+  ],
+  "WireSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4500413596270816897
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3473620278006404499
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6867684775135713707
+    }
+  ],
+  "controllerWirePos": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "selectingWireGlyphs": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7087327149845396791
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2425795534672779682
+    }
+  ],
+  "movingWireGlyphs": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 6912259978523385120
+    }
+  ],
+  "selectedWireUI": {
+    "m_FileID": 0,
+    "m_PathID": -869316662654329889
+  }
+}

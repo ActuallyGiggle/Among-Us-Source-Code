@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7006910368537812147
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4515772896519254707
+  },
+  "m_Name": "",
+  "usableDistance": 1.0,
+  "image": {
+    "m_FileID": 0,
+    "m_PathID": 7270434287277089170
+  },
+  "zipline": {
+    "m_FileID": 0,
+    "m_PathID": -1121434134306291245
+  },
+  "atTop": 0,
+  "destination": {
+    "m_FileID": 0,
+    "m_PathID": 3268252491229311160
+  }
+}

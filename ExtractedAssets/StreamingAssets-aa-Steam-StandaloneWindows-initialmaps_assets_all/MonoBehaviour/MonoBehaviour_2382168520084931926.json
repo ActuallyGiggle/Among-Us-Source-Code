@@ -1,0 +1,143 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6586099433168341816
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -503865660096075455
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftWheel": {
+    "m_FileID": 0,
+    "m_PathID": 7488306878360619854
+  },
+  "LeftTape": {
+    "m_FileID": 0,
+    "m_PathID": -5943791637057776187
+  },
+  "RightWheel": {
+    "m_FileID": 0,
+    "m_PathID": -6669556185319684609
+  },
+  "RightTape": {
+    "m_FileID": 0,
+    "m_PathID": 960098261585330237
+  },
+  "TargetText": {
+    "m_FileID": 0,
+    "m_PathID": 8622911138703718377
+  },
+  "CurrentText": {
+    "m_FileID": 0,
+    "m_PathID": -1608731838674676094
+  },
+  "RewindButton": {
+    "m_FileID": 0,
+    "m_PathID": 2701519004994336875
+  },
+  "RewindNormal": {
+    "m_FileID": 0,
+    "m_PathID": 6012771659610649842
+  },
+  "RewindDown": {
+    "m_FileID": 0,
+    "m_PathID": -5371291800964458079
+  },
+  "FastFwdButton": {
+    "m_FileID": 0,
+    "m_PathID": -7349346575447995142
+  },
+  "FastFwdNormal": {
+    "m_FileID": 0,
+    "m_PathID": -5262656072816052500
+  },
+  "FastFwdDown": {
+    "m_FileID": 0,
+    "m_PathID": -7231234560896614040
+  },
+  "PlayButton": {
+    "m_FileID": 0,
+    "m_PathID": -6694196628573519380
+  },
+  "PlayNormal": {
+    "m_FileID": 0,
+    "m_PathID": 4908567848863674553
+  },
+  "PlayDown": {
+    "m_FileID": 0,
+    "m_PathID": -1961496972699015950
+  },
+  "PauseButton": {
+    "m_FileID": 0,
+    "m_PathID": 8566849594998015191
+  },
+  "PauseNormal": {
+    "m_FileID": 0,
+    "m_PathID": -3090659975155774539
+  },
+  "PauseDown": {
+    "m_FileID": 0,
+    "m_PathID": 1423421360270816451
+  },
+  "RewindGlyph": {
+    "m_FileID": 0,
+    "m_PathID": 3831900761377544567
+  },
+  "FastFwdGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -4655152071130745221
+  },
+  "PlayGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -8941716051859473494
+  },
+  "PauseGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -6610467005923624800
+  },
+  "upGlyphYPos": -0.20100000500679016,
+  "pressedGlyphYPos": -0.30399999022483826,
+  "upGlyphColor": {
+    "r": 0.6568173766136169,
+    "g": 0.6692773103713989,
+    "b": 0.6792452931404114,
+    "a": 0.6941176652908325
+  },
+  "pressedGlyphColor": {
+    "r": 0.501735508441925,
+    "g": 0.5115254521369934,
+    "b": 0.5188679099082947,
+    "a": 0.6941176652908325
+  },
+  "buttonSound": {
+    "m_FileID": 0,
+    "m_PathID": -8072327963388072787
+  },
+  "playStartSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "playLoopSound": {
+    "m_FileID": 0,
+    "m_PathID": 386163473270007409
+  },
+  "playStopSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

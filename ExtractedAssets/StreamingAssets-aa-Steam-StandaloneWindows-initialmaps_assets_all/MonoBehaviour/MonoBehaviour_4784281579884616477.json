@@ -1,0 +1,156 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8114004968378373142
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2460979204265845623
+  },
+  "m_Name": "",
+  "OnMouseOver": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "OnMouseOut": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "ControllerNav": {
+    "mode": 0,
+    "selectOnUp": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnDown": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnLeft": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnRight": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "ClickMask": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Colliders": [],
+  "OnClick": {
+    "m_PersistentCalls": {
+      "m_Calls": [
+        {
+          "m_Target": {
+            "m_FileID": 0,
+            "m_PathID": -2661217509689405204
+          },
+          "m_TargetAssemblyTypeName": "Ladder, Assembly-CSharp",
+          "m_MethodName": "Use",
+          "m_Mode": 1,
+          "m_Arguments": {
+            "m_ObjectArgument": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+            "m_IntArgument": 0,
+            "m_FloatArgument": 0.0,
+            "m_StringArgument": "",
+            "m_BoolArgument": 0
+          },
+          "m_CallState": 2
+        }
+      ]
+    }
+  },
+  "ClickSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "HoverSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "OnUp": 1,
+  "OnDown": 0,
+  "OnRepeat": 0,
+  "OnUpGraphic": 0,
+  "OnDownGraphic": 0,
+  "RepeatDuration": 0.30000001192092896,
+  "HeldButtonSprite": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "TargetActionButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "HoldToUse": 0,
+  "selectedSprites": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "activeSprites": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "inactiveSprites": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "disabledSprites": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "selectedInactiveSprites": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "onClickSprites": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "forceInactiveSpritesMobile": 0,
+  "forceClickGraphicMobile": 0,
+  "buttonText": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "selectedTextColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+  },
+  "activeTextColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+  },
+  "inactiveTextColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+  },
+  "disabledTextColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+  },
+  "selectedInactiveTextColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  }
+}

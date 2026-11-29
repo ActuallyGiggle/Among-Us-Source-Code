@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "Beanie_YellowView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -638928888374701880
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 8852151078303257637
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": -2360586989778918896
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2556392539952614462
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -9155438626169186512
+  },
+  "m_Name": "",
+  "Background": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Renderer": {
+    "m_FileID": 0,
+    "m_PathID": 8722122413022393555
+  },
+  "PercentWidth": 0.949999988079071
+}

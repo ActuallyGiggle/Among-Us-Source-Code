@@ -1,0 +1,25 @@
+{
+  "m_Name": "FriendsListButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 36,
+    "bytes[1]": 219,
+    "bytes[2]": 12,
+    "bytes[3]": 142,
+    "bytes[4]": 210,
+    "bytes[5]": 198,
+    "bytes[6]": 77,
+    "bytes[7]": 94,
+    "bytes[8]": 61,
+    "bytes[9]": 221,
+    "bytes[10]": 134,
+    "bytes[11]": 48,
+    "bytes[12]": 167,
+    "bytes[13]": 55,
+    "bytes[14]": 90,
+    "bytes[15]": 245
+  },
+  "m_ClassName": "FriendsListButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "shuttershadesLimeView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 7797625063131213936
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 984337560654585771
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 3020587191252368956
+    },
+    "MatchPlayerColor": 0
+}

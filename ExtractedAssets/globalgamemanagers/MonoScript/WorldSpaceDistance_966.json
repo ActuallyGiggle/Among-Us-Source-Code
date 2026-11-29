@@ -1,0 +1,25 @@
+{
+  "m_Name": "WorldSpaceDistance",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 103,
+    "bytes[1]": 238,
+    "bytes[2]": 166,
+    "bytes[3]": 227,
+    "bytes[4]": 72,
+    "bytes[5]": 10,
+    "bytes[6]": 234,
+    "bytes[7]": 151,
+    "bytes[8]": 129,
+    "bytes[9]": 207,
+    "bytes[10]": 126,
+    "bytes[11]": 207,
+    "bytes[12]": 224,
+    "bytes[13]": 79,
+    "bytes[14]": 19,
+    "bytes[15]": 250
+  },
+  "m_ClassName": "WorldSpaceDistance",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

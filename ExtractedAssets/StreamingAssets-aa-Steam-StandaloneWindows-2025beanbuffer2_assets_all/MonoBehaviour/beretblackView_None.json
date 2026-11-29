@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "beretblackView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -6849971659162354099
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": 7107755354165856550
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 2176594276616435720
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": -3232974439852860209
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

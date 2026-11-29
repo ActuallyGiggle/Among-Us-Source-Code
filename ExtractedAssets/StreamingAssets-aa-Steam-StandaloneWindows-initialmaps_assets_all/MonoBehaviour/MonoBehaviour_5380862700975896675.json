@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7724683992008208096
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8865304126167803302
+  },
+  "m_Name": "",
+  "hat": {
+    "m_FileID": 0,
+    "m_PathID": -3844821531806302286
+  },
+  "visor": {
+    "m_FileID": 0,
+    "m_PathID": 8868501949132565611
+  },
+  "skin": {
+    "m_FileID": 0,
+    "m_PathID": 926380496861241195
+  },
+  "pet": {
+    "m_FileID": 0,
+    "m_PathID": 3205977960970270370
+  },
+  "defaultMaterial": {
+    "m_FileID": 0,
+    "m_PathID": -6562632805628259368
+  },
+  "playerMaterial": {
+    "m_FileID": 0,
+    "m_PathID": 4748020131942806142
+  }
+}

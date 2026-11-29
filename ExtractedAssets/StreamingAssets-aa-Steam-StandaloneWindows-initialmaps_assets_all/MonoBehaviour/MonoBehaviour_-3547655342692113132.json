@@ -1,0 +1,99 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2289706868138194331
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2862178510098435137
+  },
+  "m_Name": "",
+  "ImpostorText": {
+    "m_FileID": 0,
+    "m_PathID": 4420773403108302804
+  },
+  "Text": {
+    "m_FileID": 0,
+    "m_PathID": -2409735561421805693
+  },
+  "Player": {
+    "m_FileID": 0,
+    "m_PathID": -3570923533589332110
+  },
+  "LerpCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.24576085805892944,
+        "outSlope": 0.24576085805892944,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.061919502913951874
+      },
+      {
+        "time": 0.27713653445243835,
+        "value": 0.29866206645965576,
+        "inSlope": 0.015427693724632263,
+        "outSlope": 0.015427693724632263,
+        "weightedMode": 0,
+        "inWeight": 0.13830626010894775,
+        "outWeight": 0.12561383843421936
+      },
+      {
+        "time": 0.5494360327720642,
+        "value": 0.29854053258895874,
+        "inSlope": -0.026481546461582184,
+        "outSlope": 0.9985121488571167,
+        "weightedMode": 0,
+        "inWeight": 0.1599530726671219,
+        "outWeight": 0.14337372779846191
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": -1.1560168266296387,
+        "outSlope": -1.1560168266296387,
+        "weightedMode": 0,
+        "inWeight": 0.18781647086143494,
+        "outWeight": 0.3333333432674408
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "Duration": 4.0,
+  "TextSound": {
+    "m_FileID": 0,
+    "m_PathID": -4420766886085441077
+  },
+  "EjectSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "useIdleAnim": 0,
+  "exileHatPosition": {
+    "x": -0.2160000056028366,
+    "y": 0.527999997138977,
+    "z": 0.0
+  },
+  "exileVisorPosition": {
+    "x": -0.14800000190734863,
+    "y": 0.6470000147819519,
+    "z": -0.0020000000949949026
+  },
+  "judgeText": {
+    "m_FileID": 0,
+    "m_PathID": -554731853669547139
+  },
+  "BackgroundClouds": {
+    "m_FileID": 0,
+    "m_PathID": 3611255083546794440
+  },
+  "ForegroundClouds": {
+    "m_FileID": 0,
+    "m_PathID": -4802121739840150028
+  }
+}

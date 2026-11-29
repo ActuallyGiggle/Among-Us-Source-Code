@@ -1,0 +1,25 @@
+{
+  "m_Name": "NewsCountButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 147,
+    "bytes[1]": 32,
+    "bytes[2]": 158,
+    "bytes[3]": 116,
+    "bytes[4]": 178,
+    "bytes[5]": 158,
+    "bytes[6]": 96,
+    "bytes[7]": 138,
+    "bytes[8]": 125,
+    "bytes[9]": 167,
+    "bytes[10]": 18,
+    "bytes[11]": 196,
+    "bytes[12]": 83,
+    "bytes[13]": 127,
+    "bytes[14]": 105,
+    "bytes[15]": 89
+  },
+  "m_ClassName": "NewsCountButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

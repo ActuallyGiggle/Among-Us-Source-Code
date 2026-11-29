@@ -1,0 +1,25 @@
+{
+  "m_Name": "UseButtonSettings",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 163,
+    "bytes[1]": 138,
+    "bytes[2]": 226,
+    "bytes[3]": 124,
+    "bytes[4]": 216,
+    "bytes[5]": 74,
+    "bytes[6]": 239,
+    "bytes[7]": 136,
+    "bytes[8]": 243,
+    "bytes[9]": 216,
+    "bytes[10]": 146,
+    "bytes[11]": 15,
+    "bytes[12]": 45,
+    "bytes[13]": 86,
+    "bytes[14]": 255,
+    "bytes[15]": 123
+  },
+  "m_ClassName": "UseButtonSettings",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

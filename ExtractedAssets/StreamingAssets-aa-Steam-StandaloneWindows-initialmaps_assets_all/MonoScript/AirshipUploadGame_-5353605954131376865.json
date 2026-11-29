@@ -1,0 +1,25 @@
+{
+  "m_Name": "AirshipUploadGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 154,
+    "bytes[1]": 83,
+    "bytes[2]": 248,
+    "bytes[3]": 204,
+    "bytes[4]": 71,
+    "bytes[5]": 21,
+    "bytes[6]": 90,
+    "bytes[7]": 243,
+    "bytes[8]": 108,
+    "bytes[9]": 41,
+    "bytes[10]": 115,
+    "bytes[11]": 135,
+    "bytes[12]": 208,
+    "bytes[13]": 130,
+    "bytes[14]": 161,
+    "bytes[15]": 150
+  },
+  "m_ClassName": "AirshipUploadGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "CosmeticsLayer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 251,
+    "bytes[1]": 30,
+    "bytes[2]": 212,
+    "bytes[3]": 48,
+    "bytes[4]": 253,
+    "bytes[5]": 219,
+    "bytes[6]": 192,
+    "bytes[7]": 219,
+    "bytes[8]": 158,
+    "bytes[9]": 67,
+    "bytes[10]": 39,
+    "bytes[11]": 73,
+    "bytes[12]": 111,
+    "bytes[13]": 35,
+    "bytes[14]": 188,
+    "bytes[15]": 177
+  },
+  "m_ClassName": "CosmeticsLayer",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

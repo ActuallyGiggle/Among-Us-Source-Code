@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "animeView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -3399469695662624595
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": -3891015018372866256
+    },
+    "MatchPlayerColor": 0
+}

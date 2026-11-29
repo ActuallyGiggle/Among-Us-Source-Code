@@ -1,0 +1,25 @@
+{
+  "m_Name": "BannerPrefab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 80,
+    "bytes[1]": 181,
+    "bytes[2]": 40,
+    "bytes[3]": 174,
+    "bytes[4]": 164,
+    "bytes[5]": 80,
+    "bytes[6]": 177,
+    "bytes[7]": 81,
+    "bytes[8]": 109,
+    "bytes[9]": 159,
+    "bytes[10]": 13,
+    "bytes[11]": 24,
+    "bytes[12]": 204,
+    "bytes[13]": 47,
+    "bytes[14]": 41,
+    "bytes[15]": 108
+  },
+  "m_ClassName": "BannerPrefab",
+  "m_Namespace": "Unity.Services.LevelPlay",
+  "m_AssemblyName": "Unity.LevelPlay"
+}

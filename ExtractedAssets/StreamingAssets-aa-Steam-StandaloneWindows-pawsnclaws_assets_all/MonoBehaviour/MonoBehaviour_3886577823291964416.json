@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2926134405906164660
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7556823411580375816
+  },
+  "m_Name": "",
+  "Target": {
+    "m_FileID": 0,
+    "m_PathID": 2852166675484897277
+  },
+  "Target2": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "TargetText": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "TargetMesh": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "OverColor": {
+    "r": 0.7058823704719543,
+    "g": 0.7058823704719543,
+    "b": 0.7058823704719543,
+    "a": 1.0
+  },
+  "OutColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.0
+  },
+  "UnselectedColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "UseObjectsOutColor": 0,
+  "UseObjectSelected": 0,
+  "HoverSound": {
+    "m_FileID": 0,
+    "m_PathID": 6727036584742582422
+  }
+}

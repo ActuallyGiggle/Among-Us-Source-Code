@@ -1,0 +1,25 @@
+{
+  "m_Name": "ChatInputFieldButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 142,
+    "bytes[1]": 44,
+    "bytes[2]": 116,
+    "bytes[3]": 252,
+    "bytes[4]": 125,
+    "bytes[5]": 133,
+    "bytes[6]": 37,
+    "bytes[7]": 217,
+    "bytes[8]": 36,
+    "bytes[9]": 201,
+    "bytes[10]": 145,
+    "bytes[11]": 228,
+    "bytes[12]": 229,
+    "bytes[13]": 230,
+    "bytes[14]": 71,
+    "bytes[15]": 88
+  },
+  "m_ClassName": "ChatInputFieldButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

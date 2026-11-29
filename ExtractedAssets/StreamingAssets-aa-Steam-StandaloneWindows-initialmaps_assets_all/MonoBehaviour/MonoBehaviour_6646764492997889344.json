@@ -1,0 +1,50 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2896835844748861298
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8354496576528602113
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "RefuelDuration": 5.0,
+  "waterButton": {
+    "m_FileID": 0,
+    "m_PathID": -5149253750523092551
+  },
+  "buttonDownSprite": {
+    "m_FileID": 0,
+    "m_PathID": 3324627256366794785
+  },
+  "buttonUpSprite": {
+    "m_FileID": 0,
+    "m_PathID": -9075145980324242233
+  },
+  "srcGauge": {
+    "m_FileID": 0,
+    "m_PathID": -6439217635459847336
+  },
+  "destGauge": {
+    "m_FileID": 0,
+    "m_PathID": 342352503339633250
+  },
+  "RefuelSound": {
+    "m_FileID": 0,
+    "m_PathID": 8168389274323055695
+  }
+}

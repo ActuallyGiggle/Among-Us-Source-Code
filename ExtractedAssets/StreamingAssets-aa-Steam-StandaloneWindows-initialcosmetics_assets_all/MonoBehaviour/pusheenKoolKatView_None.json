@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "pusheenKoolKatView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -5186900278008446862
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": -1835583413052880530
+    },
+    "MatchPlayerColor": 0
+}

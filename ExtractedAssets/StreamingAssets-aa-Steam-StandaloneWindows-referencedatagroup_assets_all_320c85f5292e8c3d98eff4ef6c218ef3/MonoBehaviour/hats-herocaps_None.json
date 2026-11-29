@@ -1,0 +1,22 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "hats-herocaps",
+    "ids": [
+        "hat_pk02_HeroCap",
+        "hat_Herohood_Yellow",
+        "hat_Herohood_Black",
+        "hat_Herohood_Blue",
+        "hat_Herohood_Pink",
+        "hat_Herohood_Purple",
+        "hat_Herohood_Red",
+        "hat_pk05_Wizardhat"
+    ]
+}

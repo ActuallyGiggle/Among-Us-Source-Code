@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "parrotBeakView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -3278832609594002379
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 7139264983099247632
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 2759293271941993181
+    },
+    "MatchPlayerColor": 0
+}

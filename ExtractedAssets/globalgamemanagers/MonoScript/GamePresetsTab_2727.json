@@ -1,0 +1,25 @@
+{
+  "m_Name": "GamePresetsTab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 5,
+    "bytes[1]": 67,
+    "bytes[2]": 8,
+    "bytes[3]": 240,
+    "bytes[4]": 78,
+    "bytes[5]": 184,
+    "bytes[6]": 137,
+    "bytes[7]": 223,
+    "bytes[8]": 38,
+    "bytes[9]": 220,
+    "bytes[10]": 118,
+    "bytes[11]": 211,
+    "bytes[12]": 251,
+    "bytes[13]": 23,
+    "bytes[14]": 95,
+    "bytes[15]": 175
+  },
+  "m_ClassName": "GamePresetsTab",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

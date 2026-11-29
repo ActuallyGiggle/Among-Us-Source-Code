@@ -1,0 +1,25 @@
+{
+  "m_Name": "MMOnlineManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 186,
+    "bytes[1]": 178,
+    "bytes[2]": 88,
+    "bytes[3]": 198,
+    "bytes[4]": 236,
+    "bytes[5]": 12,
+    "bytes[6]": 43,
+    "bytes[7]": 52,
+    "bytes[8]": 130,
+    "bytes[9]": 85,
+    "bytes[10]": 227,
+    "bytes[11]": 153,
+    "bytes[12]": 92,
+    "bytes[13]": 213,
+    "bytes[14]": 26,
+    "bytes[15]": 165
+  },
+  "m_ClassName": "MMOnlineManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

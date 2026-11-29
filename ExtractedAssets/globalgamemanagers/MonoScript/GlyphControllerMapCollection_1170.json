@@ -1,0 +1,25 @@
+{
+  "m_Name": "GlyphControllerMapCollection",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 111,
+    "bytes[1]": 166,
+    "bytes[2]": 148,
+    "bytes[3]": 7,
+    "bytes[4]": 202,
+    "bytes[5]": 139,
+    "bytes[6]": 176,
+    "bytes[7]": 14,
+    "bytes[8]": 196,
+    "bytes[9]": 160,
+    "bytes[10]": 68,
+    "bytes[11]": 174,
+    "bytes[12]": 150,
+    "bytes[13]": 165,
+    "bytes[14]": 181,
+    "bytes[15]": 115
+  },
+  "m_ClassName": "GlyphControllerMapCollection",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

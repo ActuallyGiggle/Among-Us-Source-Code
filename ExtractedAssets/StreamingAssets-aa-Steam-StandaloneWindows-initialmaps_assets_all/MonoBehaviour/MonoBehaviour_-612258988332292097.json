@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -146511059130498473
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5367252622005726674
+  },
+  "m_Name": "",
+  "value": 0.0,
+  "MaxValue": 1.0,
+  "maskScale": 2.0371930599212646,
+  "Mask": {
+    "m_FileID": 0,
+    "m_PathID": 8465128285322995645
+  }
+}

@@ -1,0 +1,56 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -48973991181466335
+    },
+    "m_Name": "washVisor",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 0,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "visor_wash",
+    "ChipOffset": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "beanCost": 500,
+    "starCost": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 0,
+    "Free": 0,
+    "PreviewData": {
+        "m_AssetGUID": "6a5c6c24c62f66b438bdf3b3e2b1448d",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 0,
+    "behindHats": 1,
+    "ViewDataRef": {
+        "m_AssetGUID": "1fa04c85de562054b8607fcc52b23aa0",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    }
+}

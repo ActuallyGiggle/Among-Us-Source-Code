@@ -1,0 +1,25 @@
+{
+  "m_Name": "SnowManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 40,
+    "bytes[1]": 50,
+    "bytes[2]": 66,
+    "bytes[3]": 164,
+    "bytes[4]": 93,
+    "bytes[5]": 75,
+    "bytes[6]": 45,
+    "bytes[7]": 82,
+    "bytes[8]": 46,
+    "bytes[9]": 33,
+    "bytes[10]": 226,
+    "bytes[11]": 22,
+    "bytes[12]": 205,
+    "bytes[13]": 48,
+    "bytes[14]": 213,
+    "bytes[15]": 115
+  },
+  "m_ClassName": "SnowManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,16 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "New Year 2025 Bundle",
+    "ids": [
+        "hat_NewYear2025"
+    ],
+    "date": "2024-12-26"
+}

@@ -1,0 +1,56 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -404793080908884843
+  },
+  "m_Name": "MilitarySnowskin",
+  "unlockOnSelectPlatforms": [],
+  "freeRedeemableCosmetic": 0,
+  "redeemPopUpColor": -1,
+  "epicId": "",
+  "BundleId": "",
+  "ProductId": "skin_MilitarySnowskin",
+  "ChipOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "beanCost": 0,
+  "starCost": 0,
+  "paidOnMobile": 0,
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "displayOrder": 0,
+  "NotInStore": 1,
+  "Free": 0,
+  "PreviewData": {
+    "m_AssetGUID": "41d768b601e36a34491c2c3e49ca8ec3",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "PreviewCrewmateColor": 0,
+  "ViewDataRef": {
+    "m_AssetGUID": "da2114d93f5994ec891f2d94566f10b5",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "StoreName": ""
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "TaskFolder",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 83,
+    "bytes[1]": 237,
+    "bytes[2]": 165,
+    "bytes[3]": 255,
+    "bytes[4]": 52,
+    "bytes[5]": 244,
+    "bytes[6]": 26,
+    "bytes[7]": 33,
+    "bytes[8]": 119,
+    "bytes[9]": 52,
+    "bytes[10]": 228,
+    "bytes[11]": 109,
+    "bytes[12]": 47,
+    "bytes[13]": 138,
+    "bytes[14]": 68,
+    "bytes[15]": 219
+  },
+  "m_ClassName": "TaskFolder",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

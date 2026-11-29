@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4045142973147663527
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7930794054639247955
+  },
+  "m_Name": "",
+  "parentCam": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "updateAlways": 0,
+  "anchorPoint": {
+    "x": 0.7799999713897705,
+    "y": 0.5
+  },
+  "DistanceFromEdge": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -4.289999961853027
+  },
+  "Alignment": 16
+}

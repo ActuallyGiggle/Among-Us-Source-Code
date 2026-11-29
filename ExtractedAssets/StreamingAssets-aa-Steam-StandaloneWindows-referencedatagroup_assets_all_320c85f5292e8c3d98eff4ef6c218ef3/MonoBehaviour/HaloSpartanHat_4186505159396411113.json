@@ -1,0 +1,66 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4636570903856332553
+  },
+  "m_Name": "HaloSpartanHat",
+  "unlockOnSelectPlatforms": [
+    4,
+    9
+  ],
+  "freeRedeemableCosmetic": 1,
+  "redeemPopUpColor": 2,
+  "epicId": "",
+  "BundleId": "",
+  "ProductId": "hat_halospartan",
+  "ChipOffset": {
+    "x": 0.0,
+    "y": 0.4000000059604645
+  },
+  "beanCost": 0,
+  "starCost": 0,
+  "paidOnMobile": 0,
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "displayOrder": 0,
+  "NotInStore": 1,
+  "Free": 0,
+  "PreviewData": {
+    "m_AssetGUID": "ba8b80bbfa9f6984f964f0180f49d93a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "PreviewCrewmateColor": 1,
+  "ViewDataRef": {
+    "m_AssetGUID": "f3aa3f8dba4254f5dade549471e0926e",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "InFront": 1,
+  "NoBounce": 1,
+  "BlocksVisors": 1,
+  "StoreName": "",
+  "RelatedSkin": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

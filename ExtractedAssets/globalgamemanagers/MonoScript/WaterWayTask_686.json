@@ -1,0 +1,25 @@
+{
+  "m_Name": "WaterWayTask",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 63,
+    "bytes[1]": 36,
+    "bytes[2]": 200,
+    "bytes[3]": 20,
+    "bytes[4]": 151,
+    "bytes[5]": 254,
+    "bytes[6]": 178,
+    "bytes[7]": 90,
+    "bytes[8]": 81,
+    "bytes[9]": 223,
+    "bytes[10]": 107,
+    "bytes[11]": 70,
+    "bytes[12]": 27,
+    "bytes[13]": 111,
+    "bytes[14]": 22,
+    "bytes[15]": 247
+  },
+  "m_ClassName": "WaterWayTask",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

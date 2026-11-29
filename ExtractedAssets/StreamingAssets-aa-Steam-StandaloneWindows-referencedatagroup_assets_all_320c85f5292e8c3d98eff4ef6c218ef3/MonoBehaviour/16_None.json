@@ -1,0 +1,41 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "16.0 Kamurocho",
+    "ids": [
+        "hat_kamurocho_cinderella",
+        "hat_kamurocho_ichiban",
+        "hat_kamurocho_kazuma",
+        "hat_kamurocho_majima",
+        "hat_kamurocho_helmet",
+        "hat_kamurocho_pirate",
+        "hat_kamurocho_ono",
+        "nameplate_kamurocho_hero",
+        "nameplate_kamurocho_dragon",
+        "nameplate_kamurocho_welcome",
+        "nameplate_kamurocho_shimano",
+        "nameplate_kamurocho_neon",
+        "nameplate_kamurocho_nights",
+        "pet_kamurocho_nancy",
+        "pet_kamurocho_car",
+        "skin_kamurocho_cinderella",
+        "skin_kamurocho_akiyama",
+        "skin_kamurocho_tropical",
+        "skin_kamurocho_ichiban",
+        "skin_kamurocho_kazuma",
+        "skin_kamurocho_pirate",
+        "skin_kamurocho_majima",
+        "skin_kamurocho_saejima",
+        "skin_kamurocho_zhao",
+        "visor_kamurocho_eyepatch",
+        "visor_kamurocho_glasses"
+    ],
+    "date": "2025-3-25"
+}

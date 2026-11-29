@@ -1,0 +1,25 @@
+{
+  "m_Name": "AspectScaledAsset",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 18,
+    "bytes[1]": 64,
+    "bytes[2]": 0,
+    "bytes[3]": 21,
+    "bytes[4]": 97,
+    "bytes[5]": 237,
+    "bytes[6]": 70,
+    "bytes[7]": 221,
+    "bytes[8]": 153,
+    "bytes[9]": 192,
+    "bytes[10]": 178,
+    "bytes[11]": 216,
+    "bytes[12]": 42,
+    "bytes[13]": 28,
+    "bytes[14]": 57,
+    "bytes[15]": 100
+  },
+  "m_ClassName": "AspectScaledAsset",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "nebulaView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 4996522366966258312
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -6240607581834512830
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 4285067619301518332
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": -412331898253878866
+  },
+  "MatchPlayerColor": 0
+}

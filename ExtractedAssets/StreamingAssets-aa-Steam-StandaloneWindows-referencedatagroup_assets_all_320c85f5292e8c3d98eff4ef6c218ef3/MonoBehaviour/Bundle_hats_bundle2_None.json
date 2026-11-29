@@ -1,0 +1,73 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4057729913421439464
+    },
+    "m_Name": "Bundle_hats_bundle2",
+    "BundleSize": 0,
+    "productId": "hats_bundle2",
+    "beanCost": 0,
+    "starCost": 0,
+    "cosmetics": [
+        {
+            "m_FileID": 0,
+            "m_PathID": -355726052951345472
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 9158017157608717609
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -164873137819549967
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8750801250801116985
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1149301660428303886
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7541252318884636884
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8308734650782301182
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3020790169114906270
+        }
+    ],
+    "StoreImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "NotInStore": 0,
+    "Free": 1,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    }
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "DebugToolTestCommands",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 23,
+    "bytes[1]": 63,
+    "bytes[2]": 221,
+    "bytes[3]": 93,
+    "bytes[4]": 28,
+    "bytes[5]": 1,
+    "bytes[6]": 133,
+    "bytes[7]": 51,
+    "bytes[8]": 126,
+    "bytes[9]": 2,
+    "bytes[10]": 111,
+    "bytes[11]": 149,
+    "bytes[12]": 204,
+    "bytes[13]": 112,
+    "bytes[14]": 253,
+    "bytes[15]": 177
+  },
+  "m_ClassName": "DebugToolTestCommands",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

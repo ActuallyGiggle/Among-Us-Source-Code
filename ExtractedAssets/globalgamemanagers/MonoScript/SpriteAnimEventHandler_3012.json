@@ -1,0 +1,25 @@
+{
+  "m_Name": "SpriteAnimEventHandler",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 85,
+    "bytes[1]": 15,
+    "bytes[2]": 63,
+    "bytes[3]": 53,
+    "bytes[4]": 214,
+    "bytes[5]": 26,
+    "bytes[6]": 25,
+    "bytes[7]": 232,
+    "bytes[8]": 230,
+    "bytes[9]": 90,
+    "bytes[10]": 61,
+    "bytes[11]": 220,
+    "bytes[12]": 68,
+    "bytes[13]": 141,
+    "bytes[14]": 255,
+    "bytes[15]": 160
+  },
+  "m_ClassName": "SpriteAnimEventHandler",
+  "m_Namespace": "PowerTools",
+  "m_AssemblyName": "Assembly-CSharp"
+}

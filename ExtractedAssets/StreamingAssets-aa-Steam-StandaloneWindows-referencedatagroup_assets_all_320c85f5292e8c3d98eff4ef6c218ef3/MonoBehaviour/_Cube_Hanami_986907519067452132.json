@@ -1,0 +1,115 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_Hanami",
+  "StoreImageRef": {
+    "m_AssetGUID": "46ff8ecc6917545289e66576e4ba657c",
+    "m_SubObjectName": "",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "ee59d0ae70e9341d8ae29459535f9080",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "0f1f27091d83746e1b0c717ea4e05e0b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "12/2/2025",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6796296964170311739
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5667260849042875099
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5228058271558734223
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7239688210035980736
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6404748271781529468
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4048777464878981406
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2297012301552570613
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 227093040316501269
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4024396877481282958
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7340301254300581965
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6189273400726884057
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3911888326227720018
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9050263841707100533
+    }
+  ],
+  "starCost": 30,
+  "beanCost": 0,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": 0.0,
+    "max": 0.0
+  },
+  "YRange": {
+    "min": -0.550000011920929,
+    "max": -0.3499999940395355
+  },
+  "podId": "hanami",
+  "productId": "cube_hanami",
+  "cosmicubeName": "Hanami",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2026,
+      "limitedMonth": 3,
+      "limitedDay": 23,
+      "limitedHour": 17,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2026,
+      "limitedMonth": 4,
+      "limitedDay": 23,
+      "limitedHour": 17,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

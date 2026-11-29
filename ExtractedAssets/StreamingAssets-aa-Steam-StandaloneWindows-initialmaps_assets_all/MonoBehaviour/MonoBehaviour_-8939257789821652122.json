@@ -1,0 +1,108 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 15483975868061743
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -193294576155473007
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "spawnPoints": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1080175831669938052
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2473671163966135119
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6823194898339275180
+    }
+  ],
+  "egg": {
+    "m_FileID": 0,
+    "m_PathID": 7273919150915789471
+  },
+  "eggButton": {
+    "m_FileID": 0,
+    "m_PathID": 249279783866515979
+  },
+  "leaves": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4650814985862572287
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -142823993138305054
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3087319016346006437
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5107422099695195463
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4399638961879131285
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3289000333833196209
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9161507467572494592
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3078579512679028970
+    }
+  ],
+  "hand": {
+    "m_FileID": 0,
+    "m_PathID": 6255120985746681056
+  },
+  "eggGetSfx": {
+    "m_FileID": 0,
+    "m_PathID": 3981158519669506691
+  },
+  "leafSfxPitchRange": 0.20000000298023224,
+  "leafSfx": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2602603593312380473
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5211880935269448414
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1501088164132982428
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4053120330283010879
+    }
+  ]
+}

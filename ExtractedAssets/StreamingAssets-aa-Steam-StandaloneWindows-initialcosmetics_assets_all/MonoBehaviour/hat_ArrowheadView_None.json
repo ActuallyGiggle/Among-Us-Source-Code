@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "hat_ArrowheadView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -5300522156926968852
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": 8354069388332219391
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": 7970787078389302217
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": 7633175529299498319
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": -2338160601215059465
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": -8890329738652106656
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

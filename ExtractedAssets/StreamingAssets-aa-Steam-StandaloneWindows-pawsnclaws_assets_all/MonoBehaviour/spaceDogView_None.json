@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "spaceDogView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -3595920302947680951
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": -8481308848947055887
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": -3595920302947680951
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": -8481308848947055887
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 289575273688991772
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 3831185236947962908
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

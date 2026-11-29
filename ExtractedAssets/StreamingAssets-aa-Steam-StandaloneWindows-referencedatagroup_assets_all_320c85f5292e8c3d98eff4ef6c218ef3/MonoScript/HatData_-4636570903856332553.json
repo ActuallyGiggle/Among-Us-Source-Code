@@ -1,0 +1,25 @@
+{
+  "m_Name": "HatData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 138,
+    "bytes[1]": 182,
+    "bytes[2]": 56,
+    "bytes[3]": 108,
+    "bytes[4]": 101,
+    "bytes[5]": 141,
+    "bytes[6]": 223,
+    "bytes[7]": 122,
+    "bytes[8]": 138,
+    "bytes[9]": 169,
+    "bytes[10]": 187,
+    "bytes[11]": 53,
+    "bytes[12]": 21,
+    "bytes[13]": 232,
+    "bytes[14]": 89,
+    "bytes[15]": 118
+  },
+  "m_ClassName": "HatData",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

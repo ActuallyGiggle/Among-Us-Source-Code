@@ -1,0 +1,30 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1931552842494700750
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4846313078591163538
+  },
+  "m_Name": "",
+  "AmbientSound": {
+    "m_FileID": 0,
+    "m_PathID": -1334326618898036298
+  },
+  "HitAreas": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 9051039465915108559
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2436003179312405551
+    }
+  ],
+  "MaxVolume": 1.0,
+  "DistanceFallOff": -1.0,
+  "FallOffRate": 1.0,
+  "useMuffled": 1
+}

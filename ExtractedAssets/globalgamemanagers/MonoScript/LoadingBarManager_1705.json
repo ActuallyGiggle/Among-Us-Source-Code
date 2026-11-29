@@ -1,0 +1,25 @@
+{
+  "m_Name": "LoadingBarManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 233,
+    "bytes[1]": 87,
+    "bytes[2]": 150,
+    "bytes[3]": 10,
+    "bytes[4]": 52,
+    "bytes[5]": 111,
+    "bytes[6]": 195,
+    "bytes[7]": 192,
+    "bytes[8]": 28,
+    "bytes[9]": 144,
+    "bytes[10]": 249,
+    "bytes[11]": 141,
+    "bytes[12]": 132,
+    "bytes[13]": 154,
+    "bytes[14]": 127,
+    "bytes[15]": 141
+  },
+  "m_ClassName": "LoadingBarManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "InterstitialPrefab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 243,
+    "bytes[1]": 203,
+    "bytes[2]": 163,
+    "bytes[3]": 135,
+    "bytes[4]": 115,
+    "bytes[5]": 179,
+    "bytes[6]": 216,
+    "bytes[7]": 9,
+    "bytes[8]": 222,
+    "bytes[9]": 129,
+    "bytes[10]": 208,
+    "bytes[11]": 178,
+    "bytes[12]": 105,
+    "bytes[13]": 154,
+    "bytes[14]": 3,
+    "bytes[15]": 140
+  },
+  "m_ClassName": "InterstitialPrefab",
+  "m_Namespace": "Unity.Services.LevelPlay",
+  "m_AssemblyName": "Unity.LevelPlay"
+}

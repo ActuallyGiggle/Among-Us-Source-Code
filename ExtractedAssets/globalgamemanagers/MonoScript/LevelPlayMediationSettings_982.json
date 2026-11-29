@@ -1,0 +1,25 @@
+{
+  "m_Name": "LevelPlayMediationSettings",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 8,
+    "bytes[1]": 145,
+    "bytes[2]": 51,
+    "bytes[3]": 170,
+    "bytes[4]": 198,
+    "bytes[5]": 149,
+    "bytes[6]": 218,
+    "bytes[7]": 6,
+    "bytes[8]": 210,
+    "bytes[9]": 103,
+    "bytes[10]": 6,
+    "bytes[11]": 233,
+    "bytes[12]": 5,
+    "bytes[13]": 69,
+    "bytes[14]": 4,
+    "bytes[15]": 149
+  },
+  "m_ClassName": "LevelPlayMediationSettings",
+  "m_Namespace": "",
+  "m_AssemblyName": "Unity.LevelPlay"
+}

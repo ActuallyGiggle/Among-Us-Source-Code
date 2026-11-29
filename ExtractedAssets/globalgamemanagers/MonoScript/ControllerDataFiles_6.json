@@ -1,0 +1,25 @@
+{
+  "m_Name": "ControllerDataFiles",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 16,
+    "bytes[1]": 1,
+    "bytes[2]": 0,
+    "bytes[3]": 118,
+    "bytes[4]": 182,
+    "bytes[5]": 182,
+    "bytes[6]": 108,
+    "bytes[7]": 181,
+    "bytes[8]": 123,
+    "bytes[9]": 109,
+    "bytes[10]": 145,
+    "bytes[11]": 92,
+    "bytes[12]": 223,
+    "bytes[13]": 79,
+    "bytes[14]": 65,
+    "bytes[15]": 237
+  },
+  "m_ClassName": "ControllerDataFiles",
+  "m_Namespace": "Rewired.Data",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

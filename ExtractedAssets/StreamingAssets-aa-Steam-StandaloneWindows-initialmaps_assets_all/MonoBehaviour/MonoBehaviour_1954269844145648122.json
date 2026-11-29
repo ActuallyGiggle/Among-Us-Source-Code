@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5193980936216586448
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7451060072538925597
+  },
+  "m_Name": "",
+  "OwnerPool": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "PoolIndex": 0,
+  "NormalSize": 0.30000001192092896,
+  "lastMapTaskStep": -1,
+  "rend": {
+    "m_FileID": 0,
+    "m_PathID": 1015611193721751927
+  },
+  "alphaPulse": {
+    "m_FileID": 0,
+    "m_PathID": 1422160421163727283
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "CubesTab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 180,
+    "bytes[1]": 75,
+    "bytes[2]": 87,
+    "bytes[3]": 107,
+    "bytes[4]": 137,
+    "bytes[5]": 44,
+    "bytes[6]": 231,
+    "bytes[7]": 192,
+    "bytes[8]": 69,
+    "bytes[9]": 96,
+    "bytes[10]": 210,
+    "bytes[11]": 38,
+    "bytes[12]": 171,
+    "bytes[13]": 76,
+    "bytes[14]": 221,
+    "bytes[15]": 233
+  },
+  "m_ClassName": "CubesTab",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

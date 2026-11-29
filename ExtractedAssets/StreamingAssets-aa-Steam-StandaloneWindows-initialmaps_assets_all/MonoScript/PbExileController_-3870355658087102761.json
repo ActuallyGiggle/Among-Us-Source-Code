@@ -1,0 +1,25 @@
+{
+  "m_Name": "PbExileController",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 169,
+    "bytes[1]": 226,
+    "bytes[2]": 204,
+    "bytes[3]": 70,
+    "bytes[4]": 16,
+    "bytes[5]": 233,
+    "bytes[6]": 188,
+    "bytes[7]": 79,
+    "bytes[8]": 29,
+    "bytes[9]": 51,
+    "bytes[10]": 211,
+    "bytes[11]": 24,
+    "bytes[12]": 154,
+    "bytes[13]": 64,
+    "bytes[14]": 230,
+    "bytes[15]": 245
+  },
+  "m_ClassName": "PbExileController",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

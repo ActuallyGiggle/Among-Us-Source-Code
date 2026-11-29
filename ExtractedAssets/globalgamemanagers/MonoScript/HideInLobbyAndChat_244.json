@@ -1,0 +1,25 @@
+{
+  "m_Name": "HideInLobbyAndChat",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 80,
+    "bytes[1]": 241,
+    "bytes[2]": 179,
+    "bytes[3]": 136,
+    "bytes[4]": 34,
+    "bytes[5]": 178,
+    "bytes[6]": 90,
+    "bytes[7]": 244,
+    "bytes[8]": 124,
+    "bytes[9]": 160,
+    "bytes[10]": 179,
+    "bytes[11]": 21,
+    "bytes[12]": 10,
+    "bytes[13]": 141,
+    "bytes[14]": 41,
+    "bytes[15]": 188
+  },
+  "m_ClassName": "HideInLobbyAndChat",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

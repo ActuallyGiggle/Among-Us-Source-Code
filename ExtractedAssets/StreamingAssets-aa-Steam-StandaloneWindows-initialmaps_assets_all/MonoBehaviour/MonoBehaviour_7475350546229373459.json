@@ -1,0 +1,118 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5156986909678719436
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -55565028340491862
+  },
+  "m_Name": "",
+  "LabelBackground": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Title": 132,
+  "AssociatedRole": 0,
+  "AllMapIcons": [
+    {
+      "Name": 0,
+      "MapIcon": {
+        "m_FileID": 0,
+        "m_PathID": 3857737803701850814
+      },
+      "MapImage": {
+        "m_FileID": 0,
+        "m_PathID": -1961819229622691476
+      },
+      "NameImage": {
+        "m_FileID": 0,
+        "m_PathID": 3699752323570568915
+      }
+    },
+    {
+      "Name": 1,
+      "MapIcon": {
+        "m_FileID": 0,
+        "m_PathID": 435174278999857923
+      },
+      "MapImage": {
+        "m_FileID": 0,
+        "m_PathID": 7496863267294388095
+      },
+      "NameImage": {
+        "m_FileID": 0,
+        "m_PathID": -5575489577782775470
+      }
+    },
+    {
+      "Name": 2,
+      "MapIcon": {
+        "m_FileID": 0,
+        "m_PathID": 2483478203813685447
+      },
+      "MapImage": {
+        "m_FileID": 0,
+        "m_PathID": 2825718347337499089
+      },
+      "NameImage": {
+        "m_FileID": 0,
+        "m_PathID": -8582613442340898981
+      }
+    },
+    {
+      "Name": 4,
+      "MapIcon": {
+        "m_FileID": 0,
+        "m_PathID": 9210439055151795813
+      },
+      "MapImage": {
+        "m_FileID": 0,
+        "m_PathID": -3097753525317087939
+      },
+      "NameImage": {
+        "m_FileID": 0,
+        "m_PathID": -2657811257249084331
+      }
+    },
+    {
+      "Name": 5,
+      "MapIcon": {
+        "m_FileID": 0,
+        "m_PathID": 37493830040396519
+      },
+      "MapImage": {
+        "m_FileID": 0,
+        "m_PathID": -4344721840022584294
+      },
+      "NameImage": {
+        "m_FileID": 0,
+        "m_PathID": 6252877447450118584
+      }
+    }
+  ],
+  "StartPosX": 0.49000000953674316,
+  "SpacingX": 0.625,
+  "MapButtonY": 0.7400000095367432,
+  "MapImage": {
+    "m_FileID": 0,
+    "m_PathID": -7665335116620424966
+  },
+  "MapName": {
+    "m_FileID": 0,
+    "m_PathID": 5257641260441622517
+  },
+  "MapButtonOrigin": {
+    "m_FileID": 0,
+    "m_PathID": 2059844610937795042
+  },
+  "ButtonClickMask": {
+    "m_FileID": 0,
+    "m_PathID": 7548963879219419207
+  },
+  "Labeltext": {
+    "m_FileID": 0,
+    "m_PathID": 4926258764972592616
+  }
+}

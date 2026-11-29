@@ -1,0 +1,25 @@
+{
+  "m_Name": "GameOptionButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 93,
+    "bytes[1]": 222,
+    "bytes[2]": 86,
+    "bytes[3]": 103,
+    "bytes[4]": 248,
+    "bytes[5]": 23,
+    "bytes[6]": 120,
+    "bytes[7]": 70,
+    "bytes[8]": 243,
+    "bytes[9]": 45,
+    "bytes[10]": 47,
+    "bytes[11]": 52,
+    "bytes[12]": 57,
+    "bytes[13]": 49,
+    "bytes[14]": 132,
+    "bytes[15]": 157
+  },
+  "m_ClassName": "GameOptionButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

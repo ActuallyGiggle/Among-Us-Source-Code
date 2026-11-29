@@ -1,0 +1,25 @@
+{
+  "m_Name": "RolesSettingsMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 120,
+    "bytes[1]": 162,
+    "bytes[2]": 196,
+    "bytes[3]": 168,
+    "bytes[4]": 159,
+    "bytes[5]": 101,
+    "bytes[6]": 170,
+    "bytes[7]": 221,
+    "bytes[8]": 126,
+    "bytes[9]": 157,
+    "bytes[10]": 143,
+    "bytes[11]": 67,
+    "bytes[12]": 175,
+    "bytes[13]": 97,
+    "bytes[14]": 96,
+    "bytes[15]": 114
+  },
+  "m_ClassName": "RolesSettingsMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

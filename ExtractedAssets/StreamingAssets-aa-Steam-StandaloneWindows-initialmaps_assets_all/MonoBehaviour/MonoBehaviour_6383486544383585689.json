@@ -1,0 +1,106 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 367020361564304490
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2976233878916623504
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "mallet": {
+    "m_FileID": 0,
+    "m_PathID": 3714532496491957016
+  },
+  "showerHead": {
+    "m_FileID": 0,
+    "m_PathID": 1749645869971145884
+  },
+  "hammerAnim": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 0.8785808086395264,
+        "value": 0.9453765153884888,
+        "inSlope": 0.9845747947692871,
+        "outSlope": 0.9845747947692871,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.3333333432674408
+      },
+      {
+        "time": 0.9659925699234009,
+        "value": 0.9262645244598389,
+        "inSlope": -4.003255367279053,
+        "outSlope": -4.003255367279053,
+        "weightedMode": 0,
+        "inWeight": 0.02474452368915081,
+        "outWeight": 0.7440539598464966
+      },
+      {
+        "time": 1.0,
+        "value": 0.7957000732421875,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "powerBar": {
+    "m_FileID": 0,
+    "m_PathID": -7976505881412246391
+  },
+  "bashSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5501169546481219535
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8648483431082889758
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6646629731678902695
+    }
+  ],
+  "swingSound": {
+    "m_FileID": 0,
+    "m_PathID": -5818729872883274154
+  },
+  "leftGlyph": {
+    "m_FileID": 0,
+    "m_PathID": 5819140832788297117
+  },
+  "rightGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -7923139694411611899
+  }
+}

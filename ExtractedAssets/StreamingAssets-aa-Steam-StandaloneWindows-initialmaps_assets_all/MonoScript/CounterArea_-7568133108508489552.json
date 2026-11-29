@@ -1,0 +1,25 @@
+{
+  "m_Name": "CounterArea",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 222,
+    "bytes[1]": 169,
+    "bytes[2]": 92,
+    "bytes[3]": 238,
+    "bytes[4]": 22,
+    "bytes[5]": 2,
+    "bytes[6]": 160,
+    "bytes[7]": 171,
+    "bytes[8]": 122,
+    "bytes[9]": 120,
+    "bytes[10]": 45,
+    "bytes[11]": 185,
+    "bytes[12]": 222,
+    "bytes[13]": 60,
+    "bytes[14]": 99,
+    "bytes[15]": 167
+  },
+  "m_ClassName": "CounterArea",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

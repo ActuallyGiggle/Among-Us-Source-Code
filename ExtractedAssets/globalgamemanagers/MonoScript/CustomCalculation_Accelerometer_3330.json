@@ -1,0 +1,25 @@
+{
+  "m_Name": "CustomCalculation_Accelerometer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 142,
+    "bytes[1]": 70,
+    "bytes[2]": 174,
+    "bytes[3]": 2,
+    "bytes[4]": 51,
+    "bytes[5]": 175,
+    "bytes[6]": 246,
+    "bytes[7]": 226,
+    "bytes[8]": 20,
+    "bytes[9]": 76,
+    "bytes[10]": 69,
+    "bytes[11]": 155,
+    "bytes[12]": 3,
+    "bytes[13]": 158,
+    "bytes[14]": 49,
+    "bytes[15]": 13
+  },
+  "m_ClassName": "CustomCalculation_Accelerometer",
+  "m_Namespace": "Rewired.Data.Mapping",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "WorldSpacePositionLocator",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 218,
+    "bytes[1]": 18,
+    "bytes[2]": 80,
+    "bytes[3]": 136,
+    "bytes[4]": 44,
+    "bytes[5]": 174,
+    "bytes[6]": 248,
+    "bytes[7]": 99,
+    "bytes[8]": 66,
+    "bytes[9]": 38,
+    "bytes[10]": 69,
+    "bytes[11]": 254,
+    "bytes[12]": 42,
+    "bytes[13]": 246,
+    "bytes[14]": 194,
+    "bytes[15]": 55
+  },
+  "m_ClassName": "WorldSpacePositionLocator",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

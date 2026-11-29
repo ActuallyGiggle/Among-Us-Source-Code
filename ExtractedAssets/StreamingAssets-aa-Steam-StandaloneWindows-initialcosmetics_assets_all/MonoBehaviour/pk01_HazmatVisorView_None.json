@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "pk01_HazmatVisorView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 3186370759281058632
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 4059484351330210213
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": -9138064002014974724
+    },
+    "MatchPlayerColor": 0
+}

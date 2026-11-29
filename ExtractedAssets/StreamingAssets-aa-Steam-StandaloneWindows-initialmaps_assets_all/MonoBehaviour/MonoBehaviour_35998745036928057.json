@@ -1,0 +1,79 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1470954596190929638
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5308715177831199900
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 1801910730577285900
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 6319473826985305320
+  },
+  "Slider": {
+    "m_FileID": 0,
+    "m_PathID": -3469348575303689091
+  },
+  "StatusText": {
+    "m_FileID": 0,
+    "m_PathID": -2404433733831184508
+  },
+  "Lights": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1373653501619805497
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4343048089892537242
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2818654871857170193
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3257051968792889548
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1312867604422049523
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7724725541854563919
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -912524705072463854
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3749897364785514080
+    }
+  ],
+  "LightOn": {
+    "m_FileID": 0,
+    "m_PathID": -219776735779767041
+  },
+  "LightOff": {
+    "m_FileID": 0,
+    "m_PathID": 6975982622715944301
+  },
+  "SliderClick": {
+    "m_FileID": 0,
+    "m_PathID": -84971735180900439
+  }
+}

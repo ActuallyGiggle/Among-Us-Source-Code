@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2555962631423769679
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7815403811570430075
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "liftLerpSpeed": 5.0,
+  "fallGravity": 0.5,
+  "startPosition": {
+    "m_FileID": 0,
+    "m_PathID": -8676852678515763058
+  },
+  "endPosition": {
+    "m_FileID": 0,
+    "m_PathID": -6524628818289534181
+  },
+  "bucketCollider": {
+    "m_FileID": 0,
+    "m_PathID": 9100279774218867099
+  },
+  "bucketSprite": {
+    "m_FileID": 0,
+    "m_PathID": -7352809623337624597
+  },
+  "bucketBackSprite": {
+    "m_FileID": 0,
+    "m_PathID": -2066413677304820751
+  },
+  "bucketGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -6962849670384521683
+  },
+  "grabSound": {
+    "m_FileID": 0,
+    "m_PathID": 5675499798045692279
+  },
+  "completeSound": {
+    "m_FileID": 0,
+    "m_PathID": 3105175030898135168
+  }
+}

@@ -1,0 +1,20 @@
+//////////////////////////////////////////
+//
+// NOTE: This is *not* a valid shader file
+//
+///////////////////////////////////////////
+Shader "Unlit/Stars" {
+Properties {
+
+_Mask ("Mask", Float) = 0.0
+
+}
+SubShader {
+ Tags { "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+ Pass {
+  Tags { "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+ Cull Off
+  GpuProgramID 54928
+}
+}
+}

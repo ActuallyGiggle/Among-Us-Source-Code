@@ -1,0 +1,25 @@
+{
+  "m_Name": "RoomTracker",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 222,
+    "bytes[1]": 252,
+    "bytes[2]": 240,
+    "bytes[3]": 157,
+    "bytes[4]": 176,
+    "bytes[5]": 63,
+    "bytes[6]": 58,
+    "bytes[7]": 87,
+    "bytes[8]": 90,
+    "bytes[9]": 173,
+    "bytes[10]": 82,
+    "bytes[11]": 212,
+    "bytes[12]": 85,
+    "bytes[13]": 23,
+    "bytes[14]": 125,
+    "bytes[15]": 50
+  },
+  "m_ClassName": "RoomTracker",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

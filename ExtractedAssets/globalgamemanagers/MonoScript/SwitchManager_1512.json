@@ -1,0 +1,25 @@
+{
+  "m_Name": "SwitchManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 60,
+    "bytes[1]": 204,
+    "bytes[2]": 61,
+    "bytes[3]": 107,
+    "bytes[4]": 240,
+    "bytes[5]": 68,
+    "bytes[6]": 247,
+    "bytes[7]": 109,
+    "bytes[8]": 231,
+    "bytes[9]": 153,
+    "bytes[10]": 63,
+    "bytes[11]": 73,
+    "bytes[12]": 133,
+    "bytes[13]": 98,
+    "bytes[14]": 193,
+    "bytes[15]": 18
+  },
+  "m_ClassName": "SwitchManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

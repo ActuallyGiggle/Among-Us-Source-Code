@@ -1,0 +1,25 @@
+{
+  "m_Name": "AprilFoolsModeToggleButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 237,
+    "bytes[1]": 83,
+    "bytes[2]": 98,
+    "bytes[3]": 162,
+    "bytes[4]": 114,
+    "bytes[5]": 61,
+    "bytes[6]": 35,
+    "bytes[7]": 161,
+    "bytes[8]": 65,
+    "bytes[9]": 211,
+    "bytes[10]": 127,
+    "bytes[11]": 184,
+    "bytes[12]": 133,
+    "bytes[13]": 124,
+    "bytes[14]": 161,
+    "bytes[15]": 165
+  },
+  "m_ClassName": "AprilFoolsModeToggleButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

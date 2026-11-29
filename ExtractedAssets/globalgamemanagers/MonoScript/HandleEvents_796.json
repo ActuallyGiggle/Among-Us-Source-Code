@@ -1,0 +1,25 @@
+{
+  "m_Name": "HandleEvents",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 17,
+    "bytes[1]": 18,
+    "bytes[2]": 213,
+    "bytes[3]": 64,
+    "bytes[4]": 200,
+    "bytes[5]": 145,
+    "bytes[6]": 114,
+    "bytes[7]": 216,
+    "bytes[8]": 161,
+    "bytes[9]": 237,
+    "bytes[10]": 30,
+    "bytes[11]": 38,
+    "bytes[12]": 159,
+    "bytes[13]": 233,
+    "bytes[14]": 23,
+    "bytes[15]": 156
+  },
+  "m_ClassName": "HandleEvents",
+  "m_Namespace": "GameCore",
+  "m_AssemblyName": "Assembly-CSharp"
+}

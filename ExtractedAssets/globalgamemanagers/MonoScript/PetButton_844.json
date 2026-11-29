@@ -1,0 +1,25 @@
+{
+  "m_Name": "PetButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 222,
+    "bytes[1]": 219,
+    "bytes[2]": 158,
+    "bytes[3]": 217,
+    "bytes[4]": 156,
+    "bytes[5]": 15,
+    "bytes[6]": 162,
+    "bytes[7]": 109,
+    "bytes[8]": 147,
+    "bytes[9]": 187,
+    "bytes[10]": 3,
+    "bytes[11]": 119,
+    "bytes[12]": 56,
+    "bytes[13]": 134,
+    "bytes[14]": 101,
+    "bytes[15]": 141
+  },
+  "m_ClassName": "PetButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

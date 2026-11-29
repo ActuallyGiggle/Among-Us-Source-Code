@@ -1,0 +1,25 @@
+{
+  "m_Name": "RewiredCategoryEnabler",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 119,
+    "bytes[1]": 159,
+    "bytes[2]": 222,
+    "bytes[3]": 180,
+    "bytes[4]": 27,
+    "bytes[5]": 43,
+    "bytes[6]": 59,
+    "bytes[7]": 252,
+    "bytes[8]": 50,
+    "bytes[9]": 12,
+    "bytes[10]": 213,
+    "bytes[11]": 66,
+    "bytes[12]": 151,
+    "bytes[13]": 246,
+    "bytes[14]": 166,
+    "bytes[15]": 240
+  },
+  "m_ClassName": "RewiredCategoryEnabler",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

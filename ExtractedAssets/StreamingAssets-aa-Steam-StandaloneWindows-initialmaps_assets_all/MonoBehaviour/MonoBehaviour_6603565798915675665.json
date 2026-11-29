@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 165507041526939812
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4250184388353461336
+  },
+  "m_Name": "",
+  "BoxHeight": {
+    "min": 0.5,
+    "max": 0.699999988079071
+  },
+  "shadowScale": {
+    "min": 0.699999988079071,
+    "max": 0.5
+  },
+  "Shadow": {
+    "m_FileID": 0,
+    "m_PathID": -8365562958365550632
+  },
+  "Box": {
+    "m_FileID": 0,
+    "m_PathID": -6931112209779429485
+  }
+}

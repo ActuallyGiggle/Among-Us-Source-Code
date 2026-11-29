@@ -1,0 +1,17 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "hats-tengallon",
+    "ids": [
+        "hat_pk02_TenGallonHat",
+        "hat_TenGallon_Black",
+        "hat_TenGallon_White"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "UIControl",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 83,
+    "bytes[1]": 248,
+    "bytes[2]": 63,
+    "bytes[3]": 126,
+    "bytes[4]": 118,
+    "bytes[5]": 123,
+    "bytes[6]": 13,
+    "bytes[7]": 183,
+    "bytes[8]": 99,
+    "bytes[9]": 244,
+    "bytes[10]": 178,
+    "bytes[11]": 72,
+    "bytes[12]": 190,
+    "bytes[13]": 161,
+    "bytes[14]": 30,
+    "bytes[15]": 130
+  },
+  "m_ClassName": "UIControl",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

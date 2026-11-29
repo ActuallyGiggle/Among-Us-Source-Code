@@ -1,0 +1,25 @@
+{
+  "m_Name": "AchievementManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 228,
+    "bytes[1]": 98,
+    "bytes[2]": 203,
+    "bytes[3]": 133,
+    "bytes[4]": 182,
+    "bytes[5]": 127,
+    "bytes[6]": 35,
+    "bytes[7]": 41,
+    "bytes[8]": 36,
+    "bytes[9]": 247,
+    "bytes[10]": 71,
+    "bytes[11]": 45,
+    "bytes[12]": 15,
+    "bytes[13]": 161,
+    "bytes[14]": 89,
+    "bytes[15]": 71
+  },
+  "m_ClassName": "AchievementManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

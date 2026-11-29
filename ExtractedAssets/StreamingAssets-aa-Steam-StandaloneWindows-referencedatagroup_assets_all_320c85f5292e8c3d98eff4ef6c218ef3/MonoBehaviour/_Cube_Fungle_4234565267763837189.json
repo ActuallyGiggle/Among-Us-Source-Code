@@ -1,0 +1,183 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_Fungle",
+  "StoreImageRef": {
+    "m_AssetGUID": "090daa1d4b3aa49e3a0d6258130cb8e9",
+    "m_SubObjectName": "cosmicube_thefungle",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "229794cc067c27046b9ba0f8f807b81b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "677c3ec4f9ff84d6a91542a48aeaa101",
+    "m_SubObjectName": "ui_currency_fungle23_paid",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "10/23/2023",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5153935996323513286
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1085195707562321437
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7777287296482926913
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8268107460204899575
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1904841577548478092
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8762294358663873598
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2155022963367204867
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 259307652309067949
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7676804525298394557
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8779442332709990967
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 347056365754093486
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -578358627043867108
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1557683396280166801
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1914142520601252000
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4260508109007089051
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2364967033102738772
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2530818444974996428
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 234121228581165136
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4803013658359293396
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3473437052859184338
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1662625100935269890
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7987984989597585306
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5167149317951506179
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5638177867466914144
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6242185298589577026
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5262004280917503913
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 723830532664632808
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3035113172948547167
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2412744626537452225
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3408647262190664449
+    }
+  ],
+  "starCost": 70,
+  "beanCost": 0,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -0.10000000149011612,
+    "max": 0.800000011920929
+  },
+  "YRange": {
+    "min": -0.5,
+    "max": 0.5
+  },
+  "podId": "fungle",
+  "productId": "cube_fungle",
+  "cosmicubeName": "Fungle",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

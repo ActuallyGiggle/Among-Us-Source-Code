@@ -1,0 +1,57 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5757176285661512699
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -206434427971093845
+  },
+  "m_Name": "",
+  "usableDistance": 1.0,
+  "ConsoleId": 1,
+  "onlyFromBelow": 0,
+  "onlySameRoom": 0,
+  "checkWalls": 0,
+  "GhostsIgnored": 0,
+  "AllowImpostor": 0,
+  "Room": 32,
+  "TaskTypes": [],
+  "ValidTasks": [
+    {
+      "taskType": 49,
+      "taskStep": {
+        "min": 0,
+        "max": 0
+      }
+    }
+  ],
+  "Image": {
+    "m_FileID": 0,
+    "m_PathID": 1278637114067406585
+  },
+  "useSound": {
+    "m_FileID": 0,
+    "m_PathID": 2602377265332116042
+  },
+  "Images": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5926663332123460568
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7375677893289720837
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6414286616459173570
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1309296413685027197
+    }
+  ],
+  "usesPerStep": 4
+}

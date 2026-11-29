@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 6804626665738384756
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8804270012290092243
+  },
+  "m_Name": "",
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": -8786113874087112198
+  },
+  "PurchaseButton": {
+    "m_FileID": 0,
+    "m_PathID": 1867331645696336053
+  }
+}

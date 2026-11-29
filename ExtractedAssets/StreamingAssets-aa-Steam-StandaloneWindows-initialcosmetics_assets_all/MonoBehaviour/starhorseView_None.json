@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "starhorseView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -1487115721574685774
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": -7420182906190724978
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": -5736327652383695179
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

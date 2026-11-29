@@ -1,0 +1,60 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7999990013521084825
+  },
+  "m_LocalRotation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 1.0
+  },
+  "m_LocalPosition": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "m_LocalScale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+  },
+  "m_Children": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -629993521193847073
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8314272692279225924
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7465934091713813428
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5823527913504182439
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8308281469223875012
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8544643341835588079
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7545780114513097920
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6051711815976742531
+    }
+  ],
+  "m_Father": {
+    "m_FileID": 0,
+    "m_PathID": -7176551301696752131
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5246139390275322701
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2007344307856320131
+  },
+  "m_Name": "",
+  "Id": 4,
+  "Room": 40,
+  "Open": 0,
+  "myCollider": {
+    "m_FileID": 0,
+    "m_PathID": -2097213016473137029
+  },
+  "shadowCollider": {
+    "m_FileID": 0,
+    "m_PathID": 7932497461959922669
+  },
+  "animator": {
+    "m_FileID": 0,
+    "m_PathID": -7025378413523997667
+  },
+  "OpenDoorAnim": {
+    "m_FileID": 0,
+    "m_PathID": -2748420816266353096
+  },
+  "CloseDoorAnim": {
+    "m_FileID": 0,
+    "m_PathID": 2717272462964785362
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -459937387868862572
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -440365381252599847
+  }
+}

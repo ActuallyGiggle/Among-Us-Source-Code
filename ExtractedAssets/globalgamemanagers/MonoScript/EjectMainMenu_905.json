@@ -1,0 +1,25 @@
+{
+  "m_Name": "EjectMainMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 147,
+    "bytes[1]": 129,
+    "bytes[2]": 37,
+    "bytes[3]": 214,
+    "bytes[4]": 5,
+    "bytes[5]": 250,
+    "bytes[6]": 59,
+    "bytes[7]": 206,
+    "bytes[8]": 96,
+    "bytes[9]": 218,
+    "bytes[10]": 167,
+    "bytes[11]": 214,
+    "bytes[12]": 117,
+    "bytes[13]": 204,
+    "bytes[14]": 214,
+    "bytes[15]": 41
+  },
+  "m_ClassName": "EjectMainMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

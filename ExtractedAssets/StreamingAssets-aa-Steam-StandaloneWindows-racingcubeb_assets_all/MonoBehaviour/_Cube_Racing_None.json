@@ -1,0 +1,123 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -934515704532273169
+    },
+    "m_Name": "_Cube_Racing",
+    "StoreImageRef": {
+        "m_AssetGUID": "4f97fb15a32c34b33b10e09e4ba3505d",
+        "m_SubObjectName": "",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "CosmicubePrefabRef": {
+        "m_AssetGUID": "444cb074cb5c343289911b45cf38f984",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "podIconRef": {
+        "m_AssetGUID": "70094a3d710044fa189b2729b93d0dc2",
+        "m_SubObjectName": "",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "DateCreated": "4/16/2025",
+    "allUnlockables": [
+        {
+            "m_FileID": 0,
+            "m_PathID": -4284600013198385534
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5609263643817213189
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 9053338273696956084
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6740717805426115196
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4412946391092382093
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4282569371264728752
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 9194999210983890020
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4615260866573238101
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3310948732730958959
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5463656983935506339
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8405213618270099791
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1516749355411943881
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1713349757107490490
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8450553503566212358
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1098054347773103821
+        }
+    ],
+    "starCost": 50,
+    "beanCost": 0,
+    "Order": 0,
+    "Free": 0,
+    "NotInStore": 0,
+    "XRange": {
+        "min": -0.4000000059604645,
+        "max": 0.5
+    },
+    "YRange": {
+        "min": -0.30000001192092896,
+        "max": 0.5
+    },
+    "podId": "racing",
+    "productId": "cube_racing",
+    "cosmicubeName": "Racing",
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2025,
+            "limitedMonth": 6,
+            "limitedDay": 24,
+            "limitedHour": 17,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "epicId": ""
+}

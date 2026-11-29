@@ -1,0 +1,25 @@
+{
+  "m_Name": "RewiredUserDataStore_PlayerData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 245,
+    "bytes[1]": 200,
+    "bytes[2]": 64,
+    "bytes[3]": 219,
+    "bytes[4]": 221,
+    "bytes[5]": 116,
+    "bytes[6]": 77,
+    "bytes[7]": 172,
+    "bytes[8]": 203,
+    "bytes[9]": 72,
+    "bytes[10]": 157,
+    "bytes[11]": 44,
+    "bytes[12]": 179,
+    "bytes[13]": 95,
+    "bytes[14]": 128,
+    "bytes[15]": 5
+  },
+  "m_ClassName": "RewiredUserDataStore_PlayerData",
+  "m_Namespace": "AmongUs.Data.Settings",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,56 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -404793080908884843
+    },
+    "m_Name": "Hotdogskin",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 0,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "skin_Hotdogskin",
+    "ChipOffset": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "beanCost": 0,
+    "starCost": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 1,
+    "Free": 0,
+    "PreviewData": {
+        "m_AssetGUID": "e081feddfb2784b4f8e4ab5df1b53e4b",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 0,
+    "ViewDataRef": {
+        "m_AssetGUID": "7b25c76108f456642b46da9c890b3860",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "StoreName": ""
+}

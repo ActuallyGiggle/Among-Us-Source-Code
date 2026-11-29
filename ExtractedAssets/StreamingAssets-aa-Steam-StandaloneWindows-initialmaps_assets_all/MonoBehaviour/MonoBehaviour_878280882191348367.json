@@ -1,0 +1,70 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2556392539952614462
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4819898130934358641
+  },
+  "m_Name": "",
+  "GamePresetsButton": {
+    "m_FileID": 0,
+    "m_PathID": 8117059183264237126
+  },
+  "GameSettingsButton": {
+    "m_FileID": 0,
+    "m_PathID": 892959464371002336
+  },
+  "RoleSettingsButton": {
+    "m_FileID": 0,
+    "m_PathID": 6867705783103746688
+  },
+  "PresetsTab": {
+    "m_FileID": 0,
+    "m_PathID": -3027308951876736071
+  },
+  "GameSettingsTab": {
+    "m_FileID": 0,
+    "m_PathID": -6996994893914224792
+  },
+  "RoleSettingsTab": {
+    "m_FileID": 0,
+    "m_PathID": -5849999808012087984
+  },
+  "MenuDescriptionText": {
+    "m_FileID": 0,
+    "m_PathID": -2015120546091486667
+  },
+  "LeftSideDarkener": {
+    "m_FileID": 0,
+    "m_PathID": -8440460949245729139
+  },
+  "RightSideDarkener": {
+    "m_FileID": 0,
+    "m_PathID": -228480357721724203
+  },
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": -8214157755217967317
+  },
+  "DefaultButtonSelected": {
+    "m_FileID": 0,
+    "m_PathID": 8117059183264237126
+  },
+  "ControllerSelectable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8117059183264237126
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 892959464371002336
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6867705783103746688
+    }
+  ]
+}

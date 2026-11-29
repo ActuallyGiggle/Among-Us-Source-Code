@@ -1,0 +1,56 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -6349916417402182770
+    },
+    "m_Name": "BeanCarPet",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 0,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "pet_racing_beanCar",
+    "ChipOffset": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "beanCost": 0,
+    "starCost": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 1,
+    "Free": 0,
+    "PreviewData": {
+        "m_AssetGUID": "c93f66d449318490a927d3c0e7cca014",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 0,
+    "StoreName": 0,
+    "PetPrefabRef": {
+        "m_AssetGUID": "eb23d39c58c7c40698406f5b1965bc6f",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    }
+}

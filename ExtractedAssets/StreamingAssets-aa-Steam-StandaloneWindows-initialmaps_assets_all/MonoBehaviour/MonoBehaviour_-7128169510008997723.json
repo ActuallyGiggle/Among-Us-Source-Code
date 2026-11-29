@@ -1,0 +1,18 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6864672034263648029
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -772069433046625440
+  },
+  "m_Name": "",
+  "useIcon": 14,
+  "usableDistance": 1.0,
+  "Image": {
+    "m_FileID": 0,
+    "m_PathID": -3179739730677276232
+  }
+}

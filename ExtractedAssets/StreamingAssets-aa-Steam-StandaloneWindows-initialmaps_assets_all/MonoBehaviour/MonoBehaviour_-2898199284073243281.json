@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1967051691351257966
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8885151732710084935
+  },
+  "m_Name": "",
+  "NumStars": 500,
+  "Length": 10.0,
+  "Width": 10.0,
+  "MaxStarRadius": 0.05000000074505806,
+  "Direction": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "Rates": {
+    "min": 0.0,
+    "max": 1.0
+  }
+}

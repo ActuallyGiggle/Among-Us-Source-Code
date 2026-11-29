@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3276807918924088736
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8343341254233008596
+  },
+  "m_Name": "",
+  "rooms": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3772502343828621039
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4899364636338863547
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5350386550527314324
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6026214910732068120
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2721242234309681235
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7919778865563687653
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7772043137431874221
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1193068809166715346
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1282329941818391020
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8572941667131246972
+    }
+  ],
+  "allButtons": [],
+  "selectedButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

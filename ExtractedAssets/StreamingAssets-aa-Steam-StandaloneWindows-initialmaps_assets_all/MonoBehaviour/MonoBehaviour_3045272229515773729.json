@@ -1,0 +1,44 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7823683326655186642
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5554511071981776717
+  },
+  "m_Name": "",
+  "ColorControl": {
+    "m_FileID": 0,
+    "m_PathID": -6441345362654773915
+  },
+  "HerePoint": {
+    "m_FileID": 0,
+    "m_PathID": 7351463065680484019
+  },
+  "TrackedHerePoint": {
+    "m_FileID": 0,
+    "m_PathID": 2047915116289501605
+  },
+  "countOverlay": {
+    "m_FileID": 0,
+    "m_PathID": -8272423139495057875
+  },
+  "infectedOverlay": {
+    "m_FileID": 0,
+    "m_PathID": 6023900513300465330
+  },
+  "taskOverlay": {
+    "m_FileID": 0,
+    "m_PathID": -3880117468474688637
+  },
+  "fadedBackground": {
+    "m_FileID": 0,
+    "m_PathID": -4784594581939444429
+  },
+  "detectiveMapButtonPrefab": {
+    "m_FileID": 0,
+    "m_PathID": 3653754589405157716
+  }
+}

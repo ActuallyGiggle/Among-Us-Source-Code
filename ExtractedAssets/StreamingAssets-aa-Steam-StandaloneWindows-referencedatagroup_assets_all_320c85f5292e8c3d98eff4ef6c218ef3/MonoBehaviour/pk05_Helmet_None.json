@@ -1,0 +1,63 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4636570903856332553
+    },
+    "m_Name": "pk05_Helmet",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 0,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "hat_pk05_Helmet",
+    "ChipOffset": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "beanCost": 0,
+    "starCost": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 0,
+    "Free": 1,
+    "PreviewData": {
+        "m_AssetGUID": "c339917ab7a445b4ca201bb4a3558c46",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 0,
+    "ViewDataRef": {
+        "m_AssetGUID": "783503e702f534c13b9c4f5158f624d8",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "InFront": 1,
+    "NoBounce": 0,
+    "BlocksVisors": 1,
+    "StoreName": "",
+    "RelatedSkin": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    }
+}

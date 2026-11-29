@@ -1,0 +1,25 @@
+//////////////////////////////////////////
+//
+// NOTE: This is *not* a valid shader file
+//
+///////////////////////////////////////////
+Shader "Unlit/CircleGradient" {
+Properties {
+
+_Color ("Color", Color) = (1,1,1,1)
+
+_Rad ("Radius", Float) = 1.0
+
+_Offset ("Offset", Vector) = (0,0,0,0)
+
+_Mask ("Mask", Float) = 0.0
+
+}
+SubShader {
+ Tags { "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+ Pass {
+  Tags { "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+  GpuProgramID 31466
+}
+}
+}

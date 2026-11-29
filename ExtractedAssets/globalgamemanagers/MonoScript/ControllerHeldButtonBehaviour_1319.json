@@ -1,0 +1,25 @@
+{
+  "m_Name": "ControllerHeldButtonBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 211,
+    "bytes[1]": 11,
+    "bytes[2]": 31,
+    "bytes[3]": 127,
+    "bytes[4]": 104,
+    "bytes[5]": 54,
+    "bytes[6]": 211,
+    "bytes[7]": 71,
+    "bytes[8]": 234,
+    "bytes[9]": 230,
+    "bytes[10]": 78,
+    "bytes[11]": 247,
+    "bytes[12]": 155,
+    "bytes[13]": 67,
+    "bytes[14]": 157,
+    "bytes[15]": 70
+  },
+  "m_ClassName": "ControllerHeldButtonBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

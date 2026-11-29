@@ -1,0 +1,171 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 6878120529310800438
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7796514487294787072
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "stage1": {
+    "m_FileID": 0,
+    "m_PathID": 2437029657044212712
+  },
+  "stage2": {
+    "m_FileID": 0,
+    "m_PathID": -5200466887525892305
+  },
+  "CanGrabSound": {
+    "m_FileID": 0,
+    "m_PathID": -3235352494407479711
+  },
+  "WaterCan": {
+    "m_FileID": 0,
+    "m_PathID": -6209438454993215755
+  },
+  "Plants": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5896373298062764448
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8877054781669005902
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6848663703639118404
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7141993082628509820
+    }
+  ],
+  "WaterPlantSound": {
+    "m_FileID": 0,
+    "m_PathID": 6237566206269192494
+  },
+  "PlantGrowSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4527698865844408276
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9061106220308755754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8483246085380903289
+    }
+  ],
+  "PlantFinishedSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3660367410653103417
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3152204691779778847
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7968851971916956622
+    }
+  ],
+  "FloatText": {
+    "m_FileID": 0,
+    "m_PathID": 3839316923152381453
+  },
+  "Locations": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8881483430382752911
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4962893759959230962
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6837613000243951363
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9162142103465360351
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1578568969734977078
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7999520851983899803
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5979040490181116039
+    }
+  ],
+  "selectorObject": {
+    "m_FileID": 0,
+    "m_PathID": -7059163146774625655
+  },
+  "grabCanSubObject": {
+    "m_FileID": 0,
+    "m_PathID": -6784228827117294305
+  },
+  "holdingCanSubObject": {
+    "m_FileID": 0,
+    "m_PathID": 6751767670919199241
+  },
+  "waterPlantsSubObject": {
+    "m_FileID": 0,
+    "m_PathID": -8200361818468931309
+  },
+  "playerHandObjects": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -235830383551586825
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4983904138082604779
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4361815517311241748
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5071190819964852915
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6251160959070833027
+    }
+  ],
+  "waterParticles": {
+    "m_FileID": 0,
+    "m_PathID": -6512595592118326402
+  },
+  "greenDot": {
+    "m_FileID": 0,
+    "m_PathID": 6850079578698627198
+  }
+}

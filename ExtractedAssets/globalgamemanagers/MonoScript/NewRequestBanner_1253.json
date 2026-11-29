@@ -1,0 +1,25 @@
+{
+  "m_Name": "NewRequestBanner",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 193,
+    "bytes[1]": 140,
+    "bytes[2]": 119,
+    "bytes[3]": 175,
+    "bytes[4]": 173,
+    "bytes[5]": 29,
+    "bytes[6]": 59,
+    "bytes[7]": 134,
+    "bytes[8]": 166,
+    "bytes[9]": 183,
+    "bytes[10]": 132,
+    "bytes[11]": 217,
+    "bytes[12]": 150,
+    "bytes[13]": 117,
+    "bytes[14]": 55,
+    "bytes[15]": 71
+  },
+  "m_ClassName": "NewRequestBanner",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "NetworkedPlayerInfo",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 182,
+    "bytes[1]": 227,
+    "bytes[2]": 116,
+    "bytes[3]": 29,
+    "bytes[4]": 105,
+    "bytes[5]": 226,
+    "bytes[6]": 117,
+    "bytes[7]": 249,
+    "bytes[8]": 26,
+    "bytes[9]": 60,
+    "bytes[10]": 150,
+    "bytes[11]": 123,
+    "bytes[12]": 178,
+    "bytes[13]": 137,
+    "bytes[14]": 255,
+    "bytes[15]": 2
+  },
+  "m_ClassName": "NetworkedPlayerInfo",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "AbilityButtonSettings",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 134,
+    "bytes[1]": 245,
+    "bytes[2]": 3,
+    "bytes[3]": 220,
+    "bytes[4]": 199,
+    "bytes[5]": 17,
+    "bytes[6]": 35,
+    "bytes[7]": 174,
+    "bytes[8]": 141,
+    "bytes[9]": 137,
+    "bytes[10]": 70,
+    "bytes[11]": 94,
+    "bytes[12]": 216,
+    "bytes[13]": 103,
+    "bytes[14]": 5,
+    "bytes[15]": 247
+  },
+  "m_ClassName": "AbilityButtonSettings",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

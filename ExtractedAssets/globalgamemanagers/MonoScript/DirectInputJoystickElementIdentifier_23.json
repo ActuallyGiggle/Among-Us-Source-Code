@@ -1,0 +1,25 @@
+{
+  "m_Name": "DirectInputJoystickElementIdentifier",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 130,
+    "bytes[1]": 204,
+    "bytes[2]": 137,
+    "bytes[3]": 55,
+    "bytes[4]": 49,
+    "bytes[5]": 82,
+    "bytes[6]": 227,
+    "bytes[7]": 94,
+    "bytes[8]": 51,
+    "bytes[9]": 99,
+    "bytes[10]": 35,
+    "bytes[11]": 76,
+    "bytes[12]": 3,
+    "bytes[13]": 160,
+    "bytes[14]": 54,
+    "bytes[15]": 47
+  },
+  "m_ClassName": "DirectInputJoystickElementIdentifier",
+  "m_Namespace": "Rewired.Dev.Tools",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

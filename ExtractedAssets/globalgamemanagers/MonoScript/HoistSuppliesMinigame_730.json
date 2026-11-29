@@ -1,0 +1,25 @@
+{
+  "m_Name": "HoistSuppliesMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 240,
+    "bytes[1]": 94,
+    "bytes[2]": 191,
+    "bytes[3]": 132,
+    "bytes[4]": 96,
+    "bytes[5]": 19,
+    "bytes[6]": 234,
+    "bytes[7]": 60,
+    "bytes[8]": 177,
+    "bytes[9]": 81,
+    "bytes[10]": 52,
+    "bytes[11]": 6,
+    "bytes[12]": 10,
+    "bytes[13]": 212,
+    "bytes[14]": 114,
+    "bytes[15]": 125
+  },
+  "m_ClassName": "HoistSuppliesMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

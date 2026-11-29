@@ -1,0 +1,21 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "hats-bandanas",
+    "ids": [
+        "hat_pk04_Bandana",
+        "hat_Bandana_White",
+        "hat_Bandana_Yellow",
+        "hat_Bandana_Red",
+        "hat_Bandana_Pink",
+        "hat_Bandana_Green",
+        "hat_Bandana_Blue"
+    ]
+}

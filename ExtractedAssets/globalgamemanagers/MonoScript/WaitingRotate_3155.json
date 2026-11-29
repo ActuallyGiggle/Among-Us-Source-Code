@@ -1,0 +1,25 @@
+{
+  "m_Name": "WaitingRotate",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 205,
+    "bytes[1]": 77,
+    "bytes[2]": 119,
+    "bytes[3]": 146,
+    "bytes[4]": 169,
+    "bytes[5]": 151,
+    "bytes[6]": 17,
+    "bytes[7]": 218,
+    "bytes[8]": 81,
+    "bytes[9]": 195,
+    "bytes[10]": 208,
+    "bytes[11]": 147,
+    "bytes[12]": 101,
+    "bytes[13]": 98,
+    "bytes[14]": 214,
+    "bytes[15]": 62
+  },
+  "m_ClassName": "WaitingRotate",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

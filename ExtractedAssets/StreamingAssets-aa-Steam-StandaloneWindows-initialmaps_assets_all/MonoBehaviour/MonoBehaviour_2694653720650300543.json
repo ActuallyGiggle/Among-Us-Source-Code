@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8812656785685660081
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5776260779342855462
+  },
+  "m_Name": "",
+  "LabelBackground": {
+    "m_FileID": 0,
+    "m_PathID": -749254835554245145
+  },
+  "Title": 272,
+  "AssociatedRole": 0,
+  "TitleText": {
+    "m_FileID": 0,
+    "m_PathID": -4744666568082062912
+  },
+  "CheckMark": {
+    "m_FileID": 0,
+    "m_PathID": -4958188690934008975
+  }
+}

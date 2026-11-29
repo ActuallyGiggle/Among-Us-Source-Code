@@ -1,0 +1,25 @@
+{
+  "m_Name": "QuickChatMenuScroller",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 9,
+    "bytes[1]": 165,
+    "bytes[2]": 74,
+    "bytes[3]": 77,
+    "bytes[4]": 251,
+    "bytes[5]": 103,
+    "bytes[6]": 121,
+    "bytes[7]": 157,
+    "bytes[8]": 186,
+    "bytes[9]": 12,
+    "bytes[10]": 180,
+    "bytes[11]": 225,
+    "bytes[12]": 149,
+    "bytes[13]": 182,
+    "bytes[14]": 137,
+    "bytes[15]": 143
+  },
+  "m_ClassName": "QuickChatMenuScroller",
+  "m_Namespace": "AmongUs.QuickChat",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,23 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7704424156806447227
+  },
+  "m_Name": "hats-hard_hats",
+  "ids": [
+    "hat_hardhat",
+    "hat_Hardhat_White",
+    "hat_Hardhat_black",
+    "hat_Hardhat_Blue",
+    "hat_Hardhat_Green",
+    "hat_Hardhat_Orange",
+    "hat_Hardhat_Pink",
+    "hat_Hardhat_Purple",
+    "hat_Hardhat_Red"
+  ]
+}

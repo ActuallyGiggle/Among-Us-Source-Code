@@ -1,0 +1,25 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "2024_Birthday_Beans",
+    "ids": [
+        "nameplate_crewmatesBlue",
+        "nameplate_crewmatesRed",
+        "nameplate_horseHeaven",
+        "nameplate_horsemateField",
+        "hat_fluffyHat",
+        "hat_topHatMinimate",
+        "hat_triplePartyHat",
+        "visor_happyMouthNote",
+        "visor_henry",
+        "visor_thatFace"
+    ],
+    "date": "2024-06-15"
+}

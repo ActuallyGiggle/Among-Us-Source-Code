@@ -1,0 +1,25 @@
+{
+  "m_Name": "SignInScreen",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 19,
+    "bytes[1]": 187,
+    "bytes[2]": 180,
+    "bytes[3]": 152,
+    "bytes[4]": 48,
+    "bytes[5]": 9,
+    "bytes[6]": 112,
+    "bytes[7]": 21,
+    "bytes[8]": 101,
+    "bytes[9]": 93,
+    "bytes[10]": 6,
+    "bytes[11]": 161,
+    "bytes[12]": 228,
+    "bytes[13]": 2,
+    "bytes[14]": 86,
+    "bytes[15]": 86
+  },
+  "m_ClassName": "SignInScreen",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

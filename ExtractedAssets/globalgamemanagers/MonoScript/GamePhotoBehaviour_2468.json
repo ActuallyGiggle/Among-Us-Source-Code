@@ -1,0 +1,25 @@
+{
+  "m_Name": "GamePhotoBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 104,
+    "bytes[1]": 109,
+    "bytes[2]": 138,
+    "bytes[3]": 122,
+    "bytes[4]": 115,
+    "bytes[5]": 225,
+    "bytes[6]": 155,
+    "bytes[7]": 240,
+    "bytes[8]": 194,
+    "bytes[9]": 154,
+    "bytes[10]": 156,
+    "bytes[11]": 253,
+    "bytes[12]": 192,
+    "bytes[13]": 150,
+    "bytes[14]": 175,
+    "bytes[15]": 18
+  },
+  "m_ClassName": "GamePhotoBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

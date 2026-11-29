@@ -1,0 +1,25 @@
+{
+  "m_Name": "OnlineFriendBar",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 114,
+    "bytes[1]": 247,
+    "bytes[2]": 239,
+    "bytes[3]": 198,
+    "bytes[4]": 81,
+    "bytes[5]": 65,
+    "bytes[6]": 194,
+    "bytes[7]": 172,
+    "bytes[8]": 57,
+    "bytes[9]": 16,
+    "bytes[10]": 63,
+    "bytes[11]": 84,
+    "bytes[12]": 231,
+    "bytes[13]": 205,
+    "bytes[14]": 92,
+    "bytes[15]": 29
+  },
+  "m_ClassName": "OnlineFriendBar",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

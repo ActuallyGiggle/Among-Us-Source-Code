@@ -1,0 +1,25 @@
+{
+  "m_Name": "VirtualCursor",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 189,
+    "bytes[1]": 1,
+    "bytes[2]": 97,
+    "bytes[3]": 8,
+    "bytes[4]": 142,
+    "bytes[5]": 22,
+    "bytes[6]": 156,
+    "bytes[7]": 46,
+    "bytes[8]": 64,
+    "bytes[9]": 70,
+    "bytes[10]": 227,
+    "bytes[11]": 38,
+    "bytes[12]": 253,
+    "bytes[13]": 173,
+    "bytes[14]": 146,
+    "bytes[15]": 141
+  },
+  "m_ClassName": "VirtualCursor",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

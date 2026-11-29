@@ -1,0 +1,25 @@
+{
+  "m_Name": "UIGroup",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 55,
+    "bytes[1]": 73,
+    "bytes[2]": 30,
+    "bytes[3]": 243,
+    "bytes[4]": 28,
+    "bytes[5]": 8,
+    "bytes[6]": 71,
+    "bytes[7]": 58,
+    "bytes[8]": 204,
+    "bytes[9]": 58,
+    "bytes[10]": 110,
+    "bytes[11]": 236,
+    "bytes[12]": 234,
+    "bytes[13]": 50,
+    "bytes[14]": 71,
+    "bytes[15]": 22
+  },
+  "m_ClassName": "UIGroup",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,32 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 6485771608576229915
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1713228129859418923
+  },
+  "m_Name": "",
+  "Inner": {
+    "m_FileID": 0,
+    "m_PathID": 5059999442970455958
+  },
+  "PlayerEquippedForeground": {
+    "m_FileID": 0,
+    "m_PathID": 8069586152866487121
+  },
+  "InUseForeground": {
+    "m_FileID": 0,
+    "m_PathID": 8646897823626824467
+  },
+  "Button": {
+    "m_FileID": 0,
+    "m_PathID": 3100368210557334843
+  },
+  "SelectionHighlight": {
+    "m_FileID": 0,
+    "m_PathID": 5505939711021184639
+  }
+}

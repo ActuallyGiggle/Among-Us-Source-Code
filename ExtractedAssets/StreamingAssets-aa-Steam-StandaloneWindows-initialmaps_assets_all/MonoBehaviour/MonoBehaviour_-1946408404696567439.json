@@ -1,0 +1,46 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2265870093623381063
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7107518684161804663
+  },
+  "m_Name": "",
+  "PlayerIcon": {
+    "m_FileID": 0,
+    "m_PathID": 4269576371852810968
+  },
+  "MaskingArea": {
+    "m_FileID": 0,
+    "m_PathID": -9058712639456580299
+  },
+  "Background": {
+    "m_FileID": 0,
+    "m_PathID": -1921495225215909577
+  },
+  "Cardio": {
+    "m_FileID": 0,
+    "m_PathID": -1096704235828128135
+  },
+  "VitalBgDead": {
+    "m_FileID": 0,
+    "m_PathID": 3499419841712739754
+  },
+  "VitalBgDiscon": {
+    "m_FileID": 0,
+    "m_PathID": 4415878905102034200
+  },
+  "BeatRange": {
+    "min": 5,
+    "max": 7
+  },
+  "IsDead": 0,
+  "IsDiscon": 0,
+  "ColorBlindName": {
+    "m_FileID": 0,
+    "m_PathID": -1863494541266658201
+  }
+}

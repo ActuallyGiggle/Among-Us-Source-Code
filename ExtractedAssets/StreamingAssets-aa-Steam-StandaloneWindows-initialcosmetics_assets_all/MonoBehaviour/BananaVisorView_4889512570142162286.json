@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "BananaVisorView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -4233210611189351686
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 8803481142129619077
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 5018659304273350477
+  },
+  "MatchPlayerColor": 0
+}

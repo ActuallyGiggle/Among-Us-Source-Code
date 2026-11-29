@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "majimaEyepatchView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -3835590400118433060
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -2597895711931156665
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 8198004795940278938
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": -9192157356393412611
+    },
+    "MatchPlayerColor": 0
+}

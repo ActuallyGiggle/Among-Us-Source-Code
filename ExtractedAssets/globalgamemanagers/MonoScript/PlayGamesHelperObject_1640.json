@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayGamesHelperObject",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 203,
+    "bytes[1]": 143,
+    "bytes[2]": 251,
+    "bytes[3]": 54,
+    "bytes[4]": 148,
+    "bytes[5]": 62,
+    "bytes[6]": 135,
+    "bytes[7]": 168,
+    "bytes[8]": 39,
+    "bytes[9]": 45,
+    "bytes[10]": 91,
+    "bytes[11]": 39,
+    "bytes[12]": 36,
+    "bytes[13]": 31,
+    "bytes[14]": 97,
+    "bytes[15]": 41
+  },
+  "m_ClassName": "PlayGamesHelperObject",
+  "m_Namespace": "GooglePlayGames.OurUtils",
+  "m_AssemblyName": "Assembly-CSharp"
+}

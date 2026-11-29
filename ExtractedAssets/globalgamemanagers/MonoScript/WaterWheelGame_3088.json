@@ -1,0 +1,25 @@
+{
+  "m_Name": "WaterWheelGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 52,
+    "bytes[1]": 106,
+    "bytes[2]": 203,
+    "bytes[3]": 244,
+    "bytes[4]": 174,
+    "bytes[5]": 197,
+    "bytes[6]": 113,
+    "bytes[7]": 169,
+    "bytes[8]": 173,
+    "bytes[9]": 50,
+    "bytes[10]": 41,
+    "bytes[11]": 79,
+    "bytes[12]": 189,
+    "bytes[13]": 216,
+    "bytes[14]": 68,
+    "bytes[15]": 16
+  },
+  "m_ClassName": "WaterWheelGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

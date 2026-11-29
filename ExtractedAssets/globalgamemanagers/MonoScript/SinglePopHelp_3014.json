@@ -1,0 +1,25 @@
+{
+  "m_Name": "SinglePopHelp",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 36,
+    "bytes[1]": 191,
+    "bytes[2]": 168,
+    "bytes[3]": 24,
+    "bytes[4]": 174,
+    "bytes[5]": 152,
+    "bytes[6]": 241,
+    "bytes[7]": 41,
+    "bytes[8]": 88,
+    "bytes[9]": 142,
+    "bytes[10]": 76,
+    "bytes[11]": 99,
+    "bytes[12]": 242,
+    "bytes[13]": 189,
+    "bytes[14]": 48,
+    "bytes[15]": 33
+  },
+  "m_ClassName": "SinglePopHelp",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

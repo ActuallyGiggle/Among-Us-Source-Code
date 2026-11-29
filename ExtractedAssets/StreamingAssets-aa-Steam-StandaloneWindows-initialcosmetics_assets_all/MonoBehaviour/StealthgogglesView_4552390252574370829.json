@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "StealthgogglesView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -3410344958612374319
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 5362527555459800145
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 4697760055225171202
+  },
+  "MatchPlayerColor": 0
+}

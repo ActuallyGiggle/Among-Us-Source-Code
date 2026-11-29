@@ -1,0 +1,25 @@
+{
+  "m_Name": "CloseButtonConsoleBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 170,
+    "bytes[1]": 84,
+    "bytes[2]": 91,
+    "bytes[3]": 115,
+    "bytes[4]": 221,
+    "bytes[5]": 209,
+    "bytes[6]": 23,
+    "bytes[7]": 134,
+    "bytes[8]": 228,
+    "bytes[9]": 131,
+    "bytes[10]": 246,
+    "bytes[11]": 40,
+    "bytes[12]": 95,
+    "bytes[13]": 209,
+    "bytes[14]": 149,
+    "bytes[15]": 72
+  },
+  "m_ClassName": "CloseButtonConsoleBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

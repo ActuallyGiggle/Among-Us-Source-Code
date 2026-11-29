@@ -1,0 +1,25 @@
+{
+  "m_Name": "NavigationMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 123,
+    "bytes[1]": 18,
+    "bytes[2]": 238,
+    "bytes[3]": 68,
+    "bytes[4]": 147,
+    "bytes[5]": 211,
+    "bytes[6]": 50,
+    "bytes[7]": 145,
+    "bytes[8]": 80,
+    "bytes[9]": 224,
+    "bytes[10]": 96,
+    "bytes[11]": 91,
+    "bytes[12]": 152,
+    "bytes[13]": 61,
+    "bytes[14]": 200,
+    "bytes[15]": 12
+  },
+  "m_ClassName": "NavigationMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

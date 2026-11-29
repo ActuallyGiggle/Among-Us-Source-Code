@@ -1,0 +1,25 @@
+{
+  "m_Name": "ProcessDataMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 138,
+    "bytes[1]": 150,
+    "bytes[2]": 64,
+    "bytes[3]": 122,
+    "bytes[4]": 118,
+    "bytes[5]": 66,
+    "bytes[6]": 157,
+    "bytes[7]": 167,
+    "bytes[8]": 108,
+    "bytes[9]": 34,
+    "bytes[10]": 235,
+    "bytes[11]": 166,
+    "bytes[12]": 106,
+    "bytes[13]": 195,
+    "bytes[14]": 136,
+    "bytes[15]": 184
+  },
+  "m_ClassName": "ProcessDataMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "CollectableVegetable",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 58,
+    "bytes[1]": 144,
+    "bytes[2]": 138,
+    "bytes[3]": 70,
+    "bytes[4]": 46,
+    "bytes[5]": 36,
+    "bytes[6]": 145,
+    "bytes[7]": 78,
+    "bytes[8]": 30,
+    "bytes[9]": 108,
+    "bytes[10]": 184,
+    "bytes[11]": 114,
+    "bytes[12]": 157,
+    "bytes[13]": 106,
+    "bytes[14]": 124,
+    "bytes[15]": 129
+  },
+  "m_ClassName": "CollectableVegetable",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

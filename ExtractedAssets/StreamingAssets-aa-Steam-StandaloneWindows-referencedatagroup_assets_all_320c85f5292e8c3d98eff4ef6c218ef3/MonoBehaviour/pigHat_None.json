@@ -1,0 +1,63 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4636570903856332553
+    },
+    "m_Name": "pigHat",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 0,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "hat_lny_pig",
+    "ChipOffset": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "beanCost": 0,
+    "starCost": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 1,
+    "Free": 0,
+    "PreviewData": {
+        "m_AssetGUID": "ff10cd07f94183d49b2d80d2a8cd1c95",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 1,
+    "ViewDataRef": {
+        "m_AssetGUID": "45b934cd915a046faac2521b510035b5",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "InFront": 0,
+    "NoBounce": 1,
+    "BlocksVisors": 0,
+    "StoreName": "",
+    "RelatedSkin": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    }
+}

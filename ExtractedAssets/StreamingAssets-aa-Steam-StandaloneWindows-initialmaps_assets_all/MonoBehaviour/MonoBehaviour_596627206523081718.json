@@ -1,0 +1,86 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7887634561346409795
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4500545138527215337
+  },
+  "m_Name": "",
+  "OnMouseOver": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "OnMouseOut": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "ControllerNav": {
+    "mode": 0,
+    "selectOnUp": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnDown": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnLeft": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnRight": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "ClickMask": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Colliders": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -668756295030085225
+    }
+  ],
+  "Inner": {
+    "m_FileID": 0,
+    "m_PathID": -4886961480804083992
+  },
+  "allowY": 1,
+  "showY": 1,
+  "ContentYBounds": {
+    "min": 0.0,
+    "max": 8.0
+  },
+  "ScrollbarYBounds": {
+    "min": -1.3600000143051147,
+    "max": 1.434999942779541
+  },
+  "ScrollbarY": {
+    "m_FileID": 0,
+    "m_PathID": 4755707490774729703
+  },
+  "allowX": 0,
+  "showX": 0,
+  "ContentXBounds": {
+    "min": -10.0,
+    "max": 10.0
+  },
+  "ScrollbarXBounds": {
+    "min": 0.0,
+    "max": 0.0
+  },
+  "ScrollbarX": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "DragScrollSpeed": 1.0,
+  "ScrollWheelSpeed": 0.25,
+  "MouseMustBeOverToScroll": 0
+}

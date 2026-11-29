@@ -1,0 +1,25 @@
+{
+  "m_Name": "ChatController",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 120,
+    "bytes[1]": 246,
+    "bytes[2]": 195,
+    "bytes[3]": 48,
+    "bytes[4]": 101,
+    "bytes[5]": 58,
+    "bytes[6]": 63,
+    "bytes[7]": 208,
+    "bytes[8]": 45,
+    "bytes[9]": 230,
+    "bytes[10]": 94,
+    "bytes[11]": 125,
+    "bytes[12]": 198,
+    "bytes[13]": 42,
+    "bytes[14]": 243,
+    "bytes[15]": 240
+  },
+  "m_ClassName": "ChatController",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

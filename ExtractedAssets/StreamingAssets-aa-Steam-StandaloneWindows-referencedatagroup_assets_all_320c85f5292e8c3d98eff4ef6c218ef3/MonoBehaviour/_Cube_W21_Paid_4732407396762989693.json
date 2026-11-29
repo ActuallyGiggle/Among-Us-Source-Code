@@ -1,0 +1,155 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_W21_Paid",
+  "StoreImageRef": {
+    "m_AssetGUID": "43d3f849b621f4a01b433802fa29b49d",
+    "m_SubObjectName": "cosmicube_holiday2021_Paid",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "685b1f9ffd266e1489a2cef99b592820",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "c464b10dda69848f28ec3e0e0d5ef1b6",
+    "m_SubObjectName": "UI_Currency_holiday21_paid",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8191590698020864439
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4725904861600860411
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6740642840414008895
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7662435131991549557
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4032703645443923859
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7397963885365596305
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4546397976944082779
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5109023231573975274
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6676763570827124540
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7043695197737809813
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -82689279400213563
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3554921804303408363
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 144522081789306104
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 378741036686349540
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5930224434366990554
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1637382868314745714
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6739381964248633795
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3683437868477420639
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 790913935123176455
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 138324900944885688
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1030143336699607300
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7043766863126911009
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4109658906102535983
+    }
+  ],
+  "starCost": 60,
+  "beanCost": 0,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -0.4000000059604645,
+    "max": 0.4000000059604645
+  },
+  "YRange": {
+    "min": -0.5,
+    "max": 0.5699999928474426
+  },
+  "podId": "w21_paid",
+  "productId": "cube_w21_paid",
+  "cosmicubeName": "Snowflake",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2025,
+      "limitedMonth": 12,
+      "limitedDay": 1,
+      "limitedHour": 17,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2025,
+      "limitedMonth": 12,
+      "limitedDay": 31,
+      "limitedHour": 17,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

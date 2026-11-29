@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8924861107519567616
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5167319724206036632
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Thrust": {
+    "m_FileID": 0,
+    "m_PathID": 1722665746424941120
+  },
+  "Steering": {
+    "m_FileID": 0,
+    "m_PathID": 1035811194545018754
+  },
+  "ThrustTarget": {
+    "m_FileID": 0,
+    "m_PathID": -4225184842694775455
+  },
+  "SteeringTarget": {
+    "m_FileID": 0,
+    "m_PathID": -783332272992970297
+  },
+  "HornSound": {
+    "m_FileID": 0,
+    "m_PathID": -1823699568302160464
+  }
+}

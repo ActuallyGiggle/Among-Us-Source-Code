@@ -1,0 +1,18 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -2700075428080540893
+    },
+    "m_Name": "Deerskin_unlockable",
+    "quality": 4,
+    "unlockableCosmetic": {
+        "m_FileID": 0,
+        "m_PathID": -9071347403482480033
+    },
+    "cost": 150
+}

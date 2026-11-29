@@ -1,0 +1,101 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3584244189799563589
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 9084747214219268821
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "OnColor": {
+    "r": 0.0,
+    "g": 1.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "OffColor": {
+    "r": 0.10000000149011612,
+    "g": 0.30000001192092896,
+    "b": 0.10000000149011612,
+    "a": 1.0
+  },
+  "switches": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8795807275119915771
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2942862623284086520
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 468898534232366104
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1145911775959479026
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4844663968556549166
+    }
+  ],
+  "lights": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 689278615754395522
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7869544176807284807
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -749716863816093407
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1847635057456891514
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5132669240982010805
+    }
+  ],
+  "top": {
+    "m_FileID": 0,
+    "m_PathID": 4765239192001317793
+  },
+  "middle": {
+    "m_FileID": 0,
+    "m_PathID": -1888680571634763760
+  },
+  "bottom": {
+    "m_FileID": 0,
+    "m_PathID": 8813851162563585525
+  },
+  "FlipSound": {
+    "m_FileID": 0,
+    "m_PathID": -4842386065319721836
+  },
+  "selectorHighlight": {
+    "m_FileID": 0,
+    "m_PathID": 3639506883143125632
+  }
+}

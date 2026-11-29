@@ -1,0 +1,25 @@
+{
+  "m_Name": "PurchaseButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 253,
+    "bytes[1]": 90,
+    "bytes[2]": 11,
+    "bytes[3]": 24,
+    "bytes[4]": 186,
+    "bytes[5]": 15,
+    "bytes[6]": 58,
+    "bytes[7]": 169,
+    "bytes[8]": 225,
+    "bytes[9]": 84,
+    "bytes[10]": 132,
+    "bytes[11]": 207,
+    "bytes[12]": 98,
+    "bytes[13]": 7,
+    "bytes[14]": 195,
+    "bytes[15]": 149
+  },
+  "m_ClassName": "PurchaseButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

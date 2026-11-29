@@ -1,0 +1,73 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4057729913421439464
+    },
+    "m_Name": "Bundle_hat_holiday2018",
+    "BundleSize": 0,
+    "productId": "hat_holiday2018",
+    "beanCost": 0,
+    "starCost": 0,
+    "cosmetics": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 6570430785976454948
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5668364170752670750
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6209497172486010928
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7720173652520273765
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3663986331379569151
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8399147832012066196
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3963937217848813571
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8716912006602837836
+        }
+    ],
+    "StoreImage": {
+        "m_FileID": 0,
+        "m_PathID": 2166192244470576796
+    },
+    "NotInStore": 1,
+    "Free": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    }
+}

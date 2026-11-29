@@ -1,0 +1,150 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4908877605201006189
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8008684456176930523
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "HandleRange": {
+    "min": -0.6499999761581421,
+    "max": 0.6499999761581421
+  },
+  "SpawnRange": {
+    "min": {
+      "x": -3.0,
+      "y": 1.25
+    },
+    "max": {
+      "x": 1.0,
+      "y": 1.899999976158142
+    }
+  },
+  "Blocker": {
+    "m_FileID": 0,
+    "m_PathID": 2371540402642869843
+  },
+  "Popper": {
+    "m_FileID": 0,
+    "m_PathID": 901511472481741612
+  },
+  "Handle": {
+    "m_FileID": 0,
+    "m_PathID": 3165226033635461842
+  },
+  "Bars": {
+    "m_FileID": 0,
+    "m_PathID": -3040313347020289741
+  },
+  "VibratePivot": {
+    "m_FileID": 0,
+    "m_PathID": -1614663569585520836
+  },
+  "NumObjects": 40,
+  "GarbagePrefabs": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7708913271690875768
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3427507930976741023
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5771916086536455637
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3389934537798396151
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7018397375616945554
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6774258443545002719
+    }
+  ],
+  "LeafPrefabs": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3421741675790224481
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1445596438944539147
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4825493714570614356
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 326323437283325551
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5346726924595357678
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3109610791089590794
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4773372081092079449
+    }
+  ],
+  "SpecialObjectPrefabs": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7528485412679534714
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8855088586610188940
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3675109484217108646
+    }
+  ],
+  "LeverDown": {
+    "m_FileID": 0,
+    "m_PathID": -7934783652171936735
+  },
+  "LeverUp": {
+    "m_FileID": 0,
+    "m_PathID": 4913004083235575239
+  },
+  "GrinderStart": {
+    "m_FileID": 0,
+    "m_PathID": 6317758116591154111
+  },
+  "GrinderLoop": {
+    "m_FileID": 0,
+    "m_PathID": -9095822737979246127
+  },
+  "GrinderEnd": {
+    "m_FileID": 0,
+    "m_PathID": -3388686141381825610
+  }
+}

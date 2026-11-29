@@ -1,0 +1,25 @@
+{
+  "m_Name": "UnityUITextMeshProGlyphHelper",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 149,
+    "bytes[1]": 236,
+    "bytes[2]": 151,
+    "bytes[3]": 127,
+    "bytes[4]": 162,
+    "bytes[5]": 9,
+    "bytes[6]": 211,
+    "bytes[7]": 133,
+    "bytes[8]": 20,
+    "bytes[9]": 45,
+    "bytes[10]": 76,
+    "bytes[11]": 136,
+    "bytes[12]": 109,
+    "bytes[13]": 74,
+    "bytes[14]": 89,
+    "bytes[15]": 225
+  },
+  "m_ClassName": "UnityUITextMeshProGlyphHelper",
+  "m_Namespace": "Rewired.Glyphs.UnityUI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

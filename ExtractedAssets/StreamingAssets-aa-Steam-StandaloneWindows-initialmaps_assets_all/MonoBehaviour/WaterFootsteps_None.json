@@ -1,0 +1,42 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 784456856049889669
+    },
+    "m_Name": "WaterFootsteps",
+    "Clips": [
+        {
+            "m_FileID": 0,
+            "m_PathID": -91279037053135552
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6237054475405236147
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2869357761142446385
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4668736257470925796
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1490193106673246678
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4778169148931778553
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5051646481591036941
+        }
+    ]
+}

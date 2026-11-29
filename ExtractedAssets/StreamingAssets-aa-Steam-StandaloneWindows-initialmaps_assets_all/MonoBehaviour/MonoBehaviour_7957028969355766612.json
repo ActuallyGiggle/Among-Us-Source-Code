@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3543812816577824812
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2088483400913553037
+  },
+  "m_Name": "",
+  "room": 14,
+  "door": {
+    "m_FileID": 0,
+    "m_PathID": 5365550423718119156
+  },
+  "special": {
+    "m_FileID": 0,
+    "m_PathID": -2087942198836207068
+  }
+}

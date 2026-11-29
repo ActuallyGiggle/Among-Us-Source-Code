@@ -1,0 +1,25 @@
+{
+  "m_Name": "CrewmateTrackerEntry",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 189,
+    "bytes[1]": 19,
+    "bytes[2]": 1,
+    "bytes[3]": 179,
+    "bytes[4]": 209,
+    "bytes[5]": 166,
+    "bytes[6]": 244,
+    "bytes[7]": 29,
+    "bytes[8]": 140,
+    "bytes[9]": 136,
+    "bytes[10]": 27,
+    "bytes[11]": 88,
+    "bytes[12]": 243,
+    "bytes[13]": 62,
+    "bytes[14]": 110,
+    "bytes[15]": 94
+  },
+  "m_ClassName": "CrewmateTrackerEntry",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "FontExtensionData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 243,
+    "bytes[1]": 166,
+    "bytes[2]": 56,
+    "bytes[3]": 118,
+    "bytes[4]": 75,
+    "bytes[5]": 10,
+    "bytes[6]": 46,
+    "bytes[7]": 120,
+    "bytes[8]": 200,
+    "bytes[9]": 217,
+    "bytes[10]": 181,
+    "bytes[11]": 156,
+    "bytes[12]": 248,
+    "bytes[13]": 76,
+    "bytes[14]": 94,
+    "bytes[15]": 189
+  },
+  "m_ClassName": "FontExtensionData",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

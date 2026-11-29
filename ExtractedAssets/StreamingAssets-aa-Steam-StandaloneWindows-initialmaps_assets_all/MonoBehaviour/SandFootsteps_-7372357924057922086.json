@@ -1,0 +1,38 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 784456856049889669
+  },
+  "m_Name": "SandFootsteps",
+  "Clips": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4783418192764087088
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -599951184622325689
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4529639144707853411
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2159251834331922469
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7975006291406418987
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4550870335078168464
+    }
+  ]
+}

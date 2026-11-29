@@ -1,0 +1,25 @@
+{
+  "m_Name": "PolusShipStatus",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 61,
+    "bytes[1]": 53,
+    "bytes[2]": 140,
+    "bytes[3]": 18,
+    "bytes[4]": 153,
+    "bytes[5]": 124,
+    "bytes[6]": 117,
+    "bytes[7]": 30,
+    "bytes[8]": 0,
+    "bytes[9]": 157,
+    "bytes[10]": 247,
+    "bytes[11]": 39,
+    "bytes[12]": 105,
+    "bytes[13]": 171,
+    "bytes[14]": 109,
+    "bytes[15]": 228
+  },
+  "m_ClassName": "PolusShipStatus",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

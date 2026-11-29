@@ -1,0 +1,25 @@
+{
+  "m_Name": "UploadDataTask",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 216,
+    "bytes[1]": 71,
+    "bytes[2]": 65,
+    "bytes[3]": 34,
+    "bytes[4]": 131,
+    "bytes[5]": 146,
+    "bytes[6]": 254,
+    "bytes[7]": 47,
+    "bytes[8]": 39,
+    "bytes[9]": 28,
+    "bytes[10]": 221,
+    "bytes[11]": 200,
+    "bytes[12]": 198,
+    "bytes[13]": 53,
+    "bytes[14]": 175,
+    "bytes[15]": 184
+  },
+  "m_ClassName": "UploadDataTask",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

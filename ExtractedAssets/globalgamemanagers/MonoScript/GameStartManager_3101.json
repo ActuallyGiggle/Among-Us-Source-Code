@@ -1,0 +1,25 @@
+{
+  "m_Name": "GameStartManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 245,
+    "bytes[1]": 124,
+    "bytes[2]": 70,
+    "bytes[3]": 224,
+    "bytes[4]": 195,
+    "bytes[5]": 217,
+    "bytes[6]": 155,
+    "bytes[7]": 202,
+    "bytes[8]": 7,
+    "bytes[9]": 135,
+    "bytes[10]": 28,
+    "bytes[11]": 155,
+    "bytes[12]": 125,
+    "bytes[13]": 111,
+    "bytes[14]": 65,
+    "bytes[15]": 105
+  },
+  "m_ClassName": "GameStartManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

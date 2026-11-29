@@ -1,0 +1,25 @@
+{
+  "m_Name": "ButtonInteraction",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 226,
+    "bytes[1]": 136,
+    "bytes[2]": 138,
+    "bytes[3]": 36,
+    "bytes[4]": 64,
+    "bytes[5]": 71,
+    "bytes[6]": 14,
+    "bytes[7]": 99,
+    "bytes[8]": 120,
+    "bytes[9]": 122,
+    "bytes[10]": 121,
+    "bytes[11]": 36,
+    "bytes[12]": 202,
+    "bytes[13]": 63,
+    "bytes[14]": 33,
+    "bytes[15]": 146
+  },
+  "m_ClassName": "ButtonInteraction",
+  "m_Namespace": "AddressablesPlayAssetDelivery",
+  "m_AssemblyName": "AddressablesPlayAssetDelivery"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "TimeOutPopupHandler",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 31,
+    "bytes[1]": 163,
+    "bytes[2]": 102,
+    "bytes[3]": 84,
+    "bytes[4]": 94,
+    "bytes[5]": 151,
+    "bytes[6]": 134,
+    "bytes[7]": 242,
+    "bytes[8]": 21,
+    "bytes[9]": 7,
+    "bytes[10]": 73,
+    "bytes[11]": 197,
+    "bytes[12]": 87,
+    "bytes[13]": 232,
+    "bytes[14]": 21,
+    "bytes[15]": 78
+  },
+  "m_ClassName": "TimeOutPopupHandler",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

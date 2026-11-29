@@ -1,0 +1,73 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1516226231618702435
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1261016111855236263
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "Camera": {
+    "m_FileID": 0,
+    "m_PathID": 1973253997768653128
+  },
+  "Viewables": {
+    "m_FileID": 0,
+    "m_PathID": -6049831137019377792
+  },
+  "ViewPort": {
+    "m_FileID": 0,
+    "m_PathID": -1488154922150642849
+  },
+  "LocationName": {
+    "m_FileID": 0,
+    "m_PathID": 1155276135565318405
+  },
+  "SabText": {
+    "m_FileID": 0,
+    "m_PathID": 5552814241486325763
+  },
+  "FillQuad": {
+    "m_FileID": 0,
+    "m_PathID": -7953850192481005326
+  },
+  "DefaultMaterial": {
+    "m_FileID": 0,
+    "m_PathID": -5511384221812049624
+  },
+  "StaticMaterial": {
+    "m_FileID": 0,
+    "m_PathID": 737066459024056899
+  },
+  "DotParent": {
+    "m_FileID": 0,
+    "m_PathID": 444681962942455345
+  },
+  "DotEnabled": {
+    "m_FileID": 0,
+    "m_PathID": 5683800027859289699
+  },
+  "DotDisabled": {
+    "m_FileID": 0,
+    "m_PathID": -2610843466196274357
+  },
+  "ChangeSound": {
+    "m_FileID": 0,
+    "m_PathID": -6857448135989862357
+  }
+}

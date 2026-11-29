@@ -1,0 +1,25 @@
+{
+  "m_Name": "HeliSabotageSystem",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 4,
+    "bytes[1]": 52,
+    "bytes[2]": 171,
+    "bytes[3]": 38,
+    "bytes[4]": 102,
+    "bytes[5]": 84,
+    "bytes[6]": 32,
+    "bytes[7]": 53,
+    "bytes[8]": 86,
+    "bytes[9]": 14,
+    "bytes[10]": 88,
+    "bytes[11]": 204,
+    "bytes[12]": 13,
+    "bytes[13]": 74,
+    "bytes[14]": 202,
+    "bytes[15]": 217
+  },
+  "m_ClassName": "HeliSabotageSystem",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

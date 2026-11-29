@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7323207674601044207
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -564675924416086313
+  },
+  "m_Name": "",
+  "leafButton": {
+    "m_FileID": 0,
+    "m_PathID": -1492735282048761414
+  },
+  "leafSprite": {
+    "m_FileID": 0,
+    "m_PathID": -8352203478381044376
+  }
+}

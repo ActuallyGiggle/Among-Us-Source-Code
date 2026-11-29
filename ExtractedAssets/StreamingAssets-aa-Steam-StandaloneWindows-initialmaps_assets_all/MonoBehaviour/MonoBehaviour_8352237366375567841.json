@@ -1,0 +1,50 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3300114155737420656
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3175959429196081823
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "FillTime": 2.5,
+  "Canister": {
+    "m_FileID": 0,
+    "m_PathID": 7571742951900496654
+  },
+  "FillLoop": {
+    "m_FileID": 0,
+    "m_PathID": -6166266110061600280
+  },
+  "DropSound": {
+    "m_FileID": 0,
+    "m_PathID": 2744676319798400215
+  },
+  "GrabSound": {
+    "m_FileID": 0,
+    "m_PathID": -5239393363983644661
+  },
+  "PlugInSound": {
+    "m_FileID": 0,
+    "m_PathID": -8200604171587842602
+  },
+  "PlugOutSound": {
+    "m_FileID": 0,
+    "m_PathID": 5291328199513974775
+  }
+}

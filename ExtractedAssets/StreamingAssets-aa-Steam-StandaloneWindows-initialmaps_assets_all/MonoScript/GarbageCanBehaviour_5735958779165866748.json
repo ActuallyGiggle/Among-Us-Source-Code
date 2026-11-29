@@ -1,0 +1,25 @@
+{
+  "m_Name": "GarbageCanBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 86,
+    "bytes[1]": 23,
+    "bytes[2]": 60,
+    "bytes[3]": 120,
+    "bytes[4]": 35,
+    "bytes[5]": 240,
+    "bytes[6]": 215,
+    "bytes[7]": 67,
+    "bytes[8]": 61,
+    "bytes[9]": 181,
+    "bytes[10]": 237,
+    "bytes[11]": 182,
+    "bytes[12]": 88,
+    "bytes[13]": 4,
+    "bytes[14]": 207,
+    "bytes[15]": 37
+  },
+  "m_ClassName": "GarbageCanBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

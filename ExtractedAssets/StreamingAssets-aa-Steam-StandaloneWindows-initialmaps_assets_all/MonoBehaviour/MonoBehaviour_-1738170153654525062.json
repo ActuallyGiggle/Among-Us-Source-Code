@@ -1,0 +1,35 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7592361371721913815
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1634703339016026040
+  },
+  "m_Name": "",
+  "Frames": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1951552745127208032
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1758214790779705123
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7426071203823575894
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7798698135648833589
+    }
+  ],
+  "frameRate": 4.800000190734863,
+  "sequence": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

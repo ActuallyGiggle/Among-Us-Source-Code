@@ -1,0 +1,25 @@
+{
+  "m_Name": "DetectiveNotesSuspectInterface",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 94,
+    "bytes[1]": 237,
+    "bytes[2]": 58,
+    "bytes[3]": 126,
+    "bytes[4]": 32,
+    "bytes[5]": 119,
+    "bytes[6]": 78,
+    "bytes[7]": 8,
+    "bytes[8]": 225,
+    "bytes[9]": 60,
+    "bytes[10]": 246,
+    "bytes[11]": 109,
+    "bytes[12]": 74,
+    "bytes[13]": 134,
+    "bytes[14]": 131,
+    "bytes[15]": 170
+  },
+  "m_ClassName": "DetectiveNotesSuspectInterface",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

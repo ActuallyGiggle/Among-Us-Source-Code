@@ -1,0 +1,70 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1928111684187844607
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7792660074728875227
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "targetProgress": 2000.0,
+  "progressDecay": 250.0,
+  "crankAudioRate": 8,
+  "powerBarSpriteRenderer": {
+    "m_FileID": 0,
+    "m_PathID": 4012428126193270458
+  },
+  "crank": {
+    "m_FileID": 0,
+    "m_PathID": -1673649401363426764
+  },
+  "checkpoint": {
+    "m_FileID": 0,
+    "m_PathID": -6225642089579013049
+  },
+  "lightbulb": {
+    "m_FileID": 0,
+    "m_PathID": -7747775539566858910
+  },
+  "miniLights": {
+    "m_FileID": 0,
+    "m_PathID": 2040468293836544546
+  },
+  "turnAudioClips": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5373698475120805639
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2434476320173393338
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7042911855578344825
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -391651528138479178
+    }
+  ],
+  "motorAudioClip": {
+    "m_FileID": 0,
+    "m_PathID": 357316120201172478
+  }
+}

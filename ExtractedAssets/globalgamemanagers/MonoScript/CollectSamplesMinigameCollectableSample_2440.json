@@ -1,0 +1,25 @@
+{
+  "m_Name": "CollectSamplesMinigameCollectableSample",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 83,
+    "bytes[1]": 192,
+    "bytes[2]": 238,
+    "bytes[3]": 50,
+    "bytes[4]": 141,
+    "bytes[5]": 129,
+    "bytes[6]": 59,
+    "bytes[7]": 34,
+    "bytes[8]": 49,
+    "bytes[9]": 98,
+    "bytes[10]": 81,
+    "bytes[11]": 95,
+    "bytes[12]": 224,
+    "bytes[13]": 100,
+    "bytes[14]": 52,
+    "bytes[15]": 69
+  },
+  "m_ClassName": "CollectSamplesMinigameCollectableSample",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

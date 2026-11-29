@@ -1,0 +1,25 @@
+{
+  "m_Name": "RandomNameGenerator",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 253,
+    "bytes[1]": 227,
+    "bytes[2]": 200,
+    "bytes[3]": 129,
+    "bytes[4]": 31,
+    "bytes[5]": 14,
+    "bytes[6]": 54,
+    "bytes[7]": 194,
+    "bytes[8]": 238,
+    "bytes[9]": 107,
+    "bytes[10]": 195,
+    "bytes[11]": 116,
+    "bytes[12]": 193,
+    "bytes[13]": 154,
+    "bytes[14]": 18,
+    "bytes[15]": 178
+  },
+  "m_ClassName": "RandomNameGenerator",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

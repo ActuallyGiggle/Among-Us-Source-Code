@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7704424156806447227
+  },
+  "m_Name": "hats-santa",
+  "ids": [
+    "hat_pk06_Santa",
+    "hat_w21_santa_yellow",
+    "hat_w21_santa_evil",
+    "hat_w21_santa_green",
+    "hat_w21_santa_mint",
+    "hat_w21_santa_pink",
+    "hat_w21_santa_white"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "DebugTest",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 143,
+    "bytes[1]": 251,
+    "bytes[2]": 15,
+    "bytes[3]": 92,
+    "bytes[4]": 253,
+    "bytes[5]": 94,
+    "bytes[6]": 233,
+    "bytes[7]": 169,
+    "bytes[8]": 87,
+    "bytes[9]": 196,
+    "bytes[10]": 99,
+    "bytes[11]": 208,
+    "bytes[12]": 202,
+    "bytes[13]": 215,
+    "bytes[14]": 72,
+    "bytes[15]": 5
+  },
+  "m_ClassName": "DebugTest",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

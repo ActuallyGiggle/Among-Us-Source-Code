@@ -1,0 +1,145 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8324015343397716611
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4991094371600395941
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Plate": {
+    "m_FileID": 0,
+    "m_PathID": -5785531575886154218
+  },
+  "Toppings": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7532370932358085935
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6941935414233591353
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2190299717191403363
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6978869724523823039
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5751527305221757589
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2271602445173964432
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2329046684715816987
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6797779974966907828
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2219960381378907512
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 256070303635718995
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3268009976723894651
+    }
+  ],
+  "PaperToppings": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 3645153298784291968
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3339802895218603805
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6930008857590863727
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1693521163444000244
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4359134931716878967
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8915379430207632173
+    }
+  ],
+  "PaperSlots": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7800294423389402322
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -801600719101503619
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4192431161613500562
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 700332701771557551
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3464776459615278834
+    }
+  ],
+  "Paper": {
+    "m_FileID": 0,
+    "m_PathID": -8419391454021367325
+  },
+  "Shadow": {
+    "m_FileID": 0,
+    "m_PathID": -3063854025068008034
+  },
+  "stickCursor": {
+    "m_FileID": 0,
+    "m_PathID": -8633586483940348138
+  },
+  "handSprite": {
+    "m_FileID": 0,
+    "m_PathID": 3250260138443231511
+  },
+  "stickSelectionCenterPoint": {
+    "m_FileID": 0,
+    "m_PathID": 8729159988991974205
+  },
+  "cursorLerpSpeed": 5.0,
+  "cursorHoverLerpSpeed": 3.0
+}

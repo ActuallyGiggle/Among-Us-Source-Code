@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Halloween 2021 Cube - Beans",
+  "ids": [
+    "hat_bat_crewcolor",
+    "hat_bat_green",
+    "hat_bat_ice",
+    "hat_cat_grey",
+    "hat_cat_orange",
+    "hat_cat_pink",
+    "hat_cat_snow",
+    "hat_devilhorns_black",
+    "hat_devilhorns_crewcolor",
+    "hat_devilhorns_green",
+    "hat_devilhorns_murky",
+    "hat_devilhorns_white",
+    "hat_devilhorns_yellow",
+    "hat_mohawk_bubblegum",
+    "hat_mohawk_bumblebee",
+    "hat_mohawk_purple_green",
+    "hat_mohawk_rainbow",
+    "hat_mummy",
+    "hat_papermask",
+    "hat_witch_green",
+    "hat_witch_murky",
+    "hat_witch_pink",
+    "hat_witch_white",
+    "hat_wolf_grey",
+    "hat_wolf_murky",
+    "skin_mummy",
+    "visor_mummy"
+  ],
+  "date": "2021-10-30"
+}

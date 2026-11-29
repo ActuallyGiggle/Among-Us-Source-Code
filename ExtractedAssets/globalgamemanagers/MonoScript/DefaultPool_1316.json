@@ -1,0 +1,25 @@
+{
+  "m_Name": "DefaultPool",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 128,
+    "bytes[1]": 176,
+    "bytes[2]": 143,
+    "bytes[3]": 48,
+    "bytes[4]": 155,
+    "bytes[5]": 136,
+    "bytes[6]": 234,
+    "bytes[7]": 72,
+    "bytes[8]": 117,
+    "bytes[9]": 148,
+    "bytes[10]": 34,
+    "bytes[11]": 189,
+    "bytes[12]": 141,
+    "bytes[13]": 150,
+    "bytes[14]": 81,
+    "bytes[15]": 160
+  },
+  "m_ClassName": "DefaultPool",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

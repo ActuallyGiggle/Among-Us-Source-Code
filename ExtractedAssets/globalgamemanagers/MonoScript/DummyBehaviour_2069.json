@@ -1,0 +1,25 @@
+{
+  "m_Name": "DummyBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 25,
+    "bytes[1]": 224,
+    "bytes[2]": 19,
+    "bytes[3]": 135,
+    "bytes[4]": 231,
+    "bytes[5]": 15,
+    "bytes[6]": 144,
+    "bytes[7]": 241,
+    "bytes[8]": 93,
+    "bytes[9]": 166,
+    "bytes[10]": 51,
+    "bytes[11]": 120,
+    "bytes[12]": 34,
+    "bytes[13]": 135,
+    "bytes[14]": 49,
+    "bytes[15]": 184
+  },
+  "m_ClassName": "DummyBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

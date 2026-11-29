@@ -1,0 +1,25 @@
+{
+  "m_Name": "CopyPUIDAccount",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 227,
+    "bytes[1]": 51,
+    "bytes[2]": 110,
+    "bytes[3]": 179,
+    "bytes[4]": 149,
+    "bytes[5]": 220,
+    "bytes[6]": 9,
+    "bytes[7]": 9,
+    "bytes[8]": 201,
+    "bytes[9]": 45,
+    "bytes[10]": 21,
+    "bytes[11]": 12,
+    "bytes[12]": 164,
+    "bytes[13]": 7,
+    "bytes[14]": 66,
+    "bytes[15]": 211
+  },
+  "m_ClassName": "CopyPUIDAccount",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

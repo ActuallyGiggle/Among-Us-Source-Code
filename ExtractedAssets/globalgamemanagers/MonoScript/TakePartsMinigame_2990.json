@@ -1,0 +1,25 @@
+{
+  "m_Name": "TakePartsMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 55,
+    "bytes[1]": 147,
+    "bytes[2]": 12,
+    "bytes[3]": 224,
+    "bytes[4]": 4,
+    "bytes[5]": 159,
+    "bytes[6]": 108,
+    "bytes[7]": 236,
+    "bytes[8]": 140,
+    "bytes[9]": 165,
+    "bytes[10]": 57,
+    "bytes[11]": 56,
+    "bytes[12]": 238,
+    "bytes[13]": 111,
+    "bytes[14]": 206,
+    "bytes[15]": 211
+  },
+  "m_ClassName": "TakePartsMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

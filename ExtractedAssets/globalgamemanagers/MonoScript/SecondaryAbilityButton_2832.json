@@ -1,0 +1,25 @@
+{
+  "m_Name": "SecondaryAbilityButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 32,
+    "bytes[1]": 175,
+    "bytes[2]": 149,
+    "bytes[3]": 7,
+    "bytes[4]": 101,
+    "bytes[5]": 188,
+    "bytes[6]": 69,
+    "bytes[7]": 122,
+    "bytes[8]": 137,
+    "bytes[9]": 57,
+    "bytes[10]": 63,
+    "bytes[11]": 152,
+    "bytes[12]": 219,
+    "bytes[13]": 75,
+    "bytes[14]": 145,
+    "bytes[15]": 111
+  },
+  "m_ClassName": "SecondaryAbilityButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

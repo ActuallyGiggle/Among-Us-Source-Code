@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "shrapnelView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -3575038672799312894
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": -386790160257292708
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": -386790160257292708
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": -1126712131548651370
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 8689178788479011120
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 8852022702234892682
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

@@ -1,0 +1,84 @@
+{
+  "m_Name": "9e419ceb87a4c5f8f152ef764b3380b6.bundle",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2743989221936199420
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5672917474150320665
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2639653451281761062
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8844397624964111359
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1358422269364335539
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8453611728265299280
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2799065328534142304
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1880975112403718039
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7035630573174865209
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8935844746049974858
+    }
+  ],
+  "m_Container": [
+    [
+      "Assets/Cosmetics/Hats/2026_Birthday_Hat/guardView.asset",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 6,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1880975112403718039
+        }
+      }
+    ],
+    [
+      "Assets/Cosmetics/Previews/PreviewData/hat_bday_guardPreviewData.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 4,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5672917474150320665
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "9e419ceb87a4c5f8f152ef764b3380b6.bundle",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 1,
+  "m_PathFlags": 0,
+  "m_SceneHashes": []
+}

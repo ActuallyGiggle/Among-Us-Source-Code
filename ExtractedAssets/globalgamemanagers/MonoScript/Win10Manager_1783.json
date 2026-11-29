@@ -1,0 +1,25 @@
+{
+  "m_Name": "Win10Manager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 182,
+    "bytes[1]": 41,
+    "bytes[2]": 245,
+    "bytes[3]": 91,
+    "bytes[4]": 103,
+    "bytes[5]": 158,
+    "bytes[6]": 28,
+    "bytes[7]": 253,
+    "bytes[8]": 119,
+    "bytes[9]": 58,
+    "bytes[10]": 2,
+    "bytes[11]": 72,
+    "bytes[12]": 130,
+    "bytes[13]": 83,
+    "bytes[14]": 209,
+    "bytes[15]": 27
+  },
+  "m_ClassName": "Win10Manager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

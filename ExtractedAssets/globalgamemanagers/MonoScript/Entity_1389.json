@@ -1,0 +1,25 @@
+{
+  "m_Name": "Entity",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 201,
+    "bytes[1]": 234,
+    "bytes[2]": 127,
+    "bytes[3]": 198,
+    "bytes[4]": 229,
+    "bytes[5]": 132,
+    "bytes[6]": 169,
+    "bytes[7]": 31,
+    "bytes[8]": 153,
+    "bytes[9]": 226,
+    "bytes[10]": 67,
+    "bytes[11]": 105,
+    "bytes[12]": 169,
+    "bytes[13]": 4,
+    "bytes[14]": 198,
+    "bytes[15]": 7
+  },
+  "m_ClassName": "Entity",
+  "m_Namespace": "UnityEngine.ProBuilder",
+  "m_AssemblyName": "Unity.ProBuilder"
+}

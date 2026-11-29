@@ -1,0 +1,25 @@
+{
+  "m_Name": "TransitionFade",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 86,
+    "bytes[1]": 215,
+    "bytes[2]": 186,
+    "bytes[3]": 59,
+    "bytes[4]": 89,
+    "bytes[5]": 46,
+    "bytes[6]": 160,
+    "bytes[7]": 42,
+    "bytes[8]": 202,
+    "bytes[9]": 245,
+    "bytes[10]": 77,
+    "bytes[11]": 115,
+    "bytes[12]": 166,
+    "bytes[13]": 183,
+    "bytes[14]": 232,
+    "bytes[15]": 102
+  },
+  "m_ClassName": "TransitionFade",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

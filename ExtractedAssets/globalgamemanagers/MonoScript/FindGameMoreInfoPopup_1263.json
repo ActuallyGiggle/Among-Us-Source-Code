@@ -1,0 +1,25 @@
+{
+  "m_Name": "FindGameMoreInfoPopup",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 24,
+    "bytes[1]": 91,
+    "bytes[2]": 60,
+    "bytes[3]": 98,
+    "bytes[4]": 140,
+    "bytes[5]": 165,
+    "bytes[6]": 132,
+    "bytes[7]": 71,
+    "bytes[8]": 56,
+    "bytes[9]": 180,
+    "bytes[10]": 47,
+    "bytes[11]": 194,
+    "bytes[12]": 162,
+    "bytes[13]": 53,
+    "bytes[14]": 207,
+    "bytes[15]": 90
+  },
+  "m_ClassName": "FindGameMoreInfoPopup",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

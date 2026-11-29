@@ -1,0 +1,25 @@
+{
+  "m_Name": "InventoryTab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 92,
+    "bytes[1]": 154,
+    "bytes[2]": 137,
+    "bytes[3]": 146,
+    "bytes[4]": 137,
+    "bytes[5]": 227,
+    "bytes[6]": 115,
+    "bytes[7]": 47,
+    "bytes[8]": 90,
+    "bytes[9]": 130,
+    "bytes[10]": 18,
+    "bytes[11]": 45,
+    "bytes[12]": 209,
+    "bytes[13]": 207,
+    "bytes[14]": 119,
+    "bytes[15]": 62
+  },
+  "m_ClassName": "InventoryTab",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "UnityTelemetry",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 171,
+    "bytes[1]": 179,
+    "bytes[2]": 216,
+    "bytes[3]": 174,
+    "bytes[4]": 127,
+    "bytes[5]": 7,
+    "bytes[6]": 231,
+    "bytes[7]": 75,
+    "bytes[8]": 223,
+    "bytes[9]": 92,
+    "bytes[10]": 231,
+    "bytes[11]": 203,
+    "bytes[12]": 25,
+    "bytes[13]": 241,
+    "bytes[14]": 3,
+    "bytes[15]": 206
+  },
+  "m_ClassName": "UnityTelemetry",
+  "m_Namespace": "Assets.CoreScripts",
+  "m_AssemblyName": "Assembly-CSharp"
+}

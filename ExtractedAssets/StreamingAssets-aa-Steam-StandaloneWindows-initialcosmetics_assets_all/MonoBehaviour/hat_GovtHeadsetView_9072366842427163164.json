@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "hat_GovtHeadsetView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": 2159512441096541694
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 4158711797899856507
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 2891561570544337476
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": -3387273680182423616
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -9059697455663603349
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": -50756593474324968
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

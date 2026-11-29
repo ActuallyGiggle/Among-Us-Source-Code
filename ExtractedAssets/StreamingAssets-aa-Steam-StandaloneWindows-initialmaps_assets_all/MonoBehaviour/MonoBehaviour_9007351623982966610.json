@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4221673164551777735
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7587524636381513604
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LogText": {
+    "m_FileID": 0,
+    "m_PathID": -1577477113112755466
+  },
+  "ReadingText": {
+    "m_FileID": 0,
+    "m_PathID": 8914351770025340374
+  },
+  "LogRange": {
+    "min": 280,
+    "max": 300
+  },
+  "ReadingRange": {
+    "min": 310,
+    "max": 330
+  },
+  "ButtonSound": {
+    "m_FileID": 0,
+    "m_PathID": -4801651309412587098
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 6588450345628338948
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8232913848147755874
+  },
+  "m_Name": "",
+  "button": {
+    "m_FileID": 0,
+    "m_PathID": 7042138346839321515
+  },
+  "text": {
+    "m_FileID": 0,
+    "m_PathID": -5837924613819967050
+  },
+  "podIcon": {
+    "m_FileID": 0,
+    "m_PathID": -2785802793072956906
+  },
+  "buttonBackground": {
+    "m_FileID": 0,
+    "m_PathID": 1387716282056827834
+  }
+}

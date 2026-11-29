@@ -1,0 +1,82 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4164894607503593890
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7372779888464454389
+  },
+  "m_Name": "",
+  "Id": 3,
+  "Left": {
+    "m_FileID": 0,
+    "m_PathID": -4502446820052500384
+  },
+  "Right": {
+    "m_FileID": 0,
+    "m_PathID": -2939373704788955479
+  },
+  "Center": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Buttons": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1758799362491150989
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4445614830847343386
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 826979743871267729
+    }
+  ],
+  "CleaningIndicators": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8914954007314141835
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5462961636101693084
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8185052521301678193
+    }
+  ],
+  "EnterVentAnim": {
+    "m_FileID": 0,
+    "m_PathID": -1211080842805784790
+  },
+  "ExitVentAnim": {
+    "m_FileID": 0,
+    "m_PathID": 8051488416586739474
+  },
+  "Offset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "spreadAmount": 0.0,
+  "spreadShift": 0.0,
+  "myRend": {
+    "m_FileID": 0,
+    "m_PathID": -694392237922811657
+  },
+  "myAnim": {
+    "m_FileID": 0,
+    "m_PathID": 9083857489012871842
+  },
+  "numFramesUntilPlayerDisappearsOnEnter": 5,
+  "numFramesUntilPlayerReappearsOnExit": 8,
+  "additionalExitAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 6817347238946514818
+  }
+}

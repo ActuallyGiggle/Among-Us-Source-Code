@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "petalView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 599555168742678390
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -4120210858740358640
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 5325455849385708258
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": -5036562491576396936
+  },
+  "MatchPlayerColor": 0
+}

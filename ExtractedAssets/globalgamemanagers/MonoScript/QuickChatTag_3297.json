@@ -1,0 +1,25 @@
+{
+  "m_Name": "QuickChatTag",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 150,
+    "bytes[1]": 136,
+    "bytes[2]": 207,
+    "bytes[3]": 132,
+    "bytes[4]": 83,
+    "bytes[5]": 104,
+    "bytes[6]": 182,
+    "bytes[7]": 104,
+    "bytes[8]": 153,
+    "bytes[9]": 94,
+    "bytes[10]": 252,
+    "bytes[11]": 94,
+    "bytes[12]": 151,
+    "bytes[13]": 60,
+    "bytes[14]": 184,
+    "bytes[15]": 236
+  },
+  "m_ClassName": "QuickChatTag",
+  "m_Namespace": "AmongUs.QuickChat",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,32 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Arcane Cube",
+  "ids": [
+    "hat_caitlin",
+    "hat_clagger",
+    "hat_comper",
+    "hat_enforcer",
+    "hat_heim",
+    "hat_jayce",
+    "hat_jinx",
+    "hat_vi",
+    "pet_poro",
+    "skin_caitlin",
+    "skin_enforcer",
+    "skin_heim",
+    "skin_jayce",
+    "skin_jinx",
+    "skin_vi",
+    "visor_heim",
+    "visor_jinx"
+  ],
+  "date": "2021-11-01"
+}

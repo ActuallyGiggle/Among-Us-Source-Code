@@ -1,0 +1,25 @@
+{
+  "m_Name": "LogEntryBubble",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 5,
+    "bytes[1]": 222,
+    "bytes[2]": 20,
+    "bytes[3]": 40,
+    "bytes[4]": 89,
+    "bytes[5]": 5,
+    "bytes[6]": 186,
+    "bytes[7]": 122,
+    "bytes[8]": 191,
+    "bytes[9]": 113,
+    "bytes[10]": 46,
+    "bytes[11]": 150,
+    "bytes[12]": 178,
+    "bytes[13]": 156,
+    "bytes[14]": 152,
+    "bytes[15]": 182
+  },
+  "m_ClassName": "LogEntryBubble",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

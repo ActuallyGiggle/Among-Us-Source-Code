@@ -1,0 +1,25 @@
+{
+  "m_Name": "CustomNetworkTransform",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 235,
+    "bytes[1]": 176,
+    "bytes[2]": 124,
+    "bytes[3]": 80,
+    "bytes[4]": 161,
+    "bytes[5]": 33,
+    "bytes[6]": 180,
+    "bytes[7]": 232,
+    "bytes[8]": 16,
+    "bytes[9]": 26,
+    "bytes[10]": 180,
+    "bytes[11]": 61,
+    "bytes[12]": 153,
+    "bytes[13]": 142,
+    "bytes[14]": 81,
+    "bytes[15]": 82
+  },
+  "m_ClassName": "CustomNetworkTransform",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

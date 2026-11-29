@@ -1,0 +1,25 @@
+{
+  "m_Name": "TowelTask",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 203,
+    "bytes[1]": 50,
+    "bytes[2]": 154,
+    "bytes[3]": 240,
+    "bytes[4]": 153,
+    "bytes[5]": 124,
+    "bytes[6]": 220,
+    "bytes[7]": 149,
+    "bytes[8]": 70,
+    "bytes[9]": 169,
+    "bytes[10]": 59,
+    "bytes[11]": 154,
+    "bytes[12]": 254,
+    "bytes[13]": 90,
+    "bytes[14]": 254,
+    "bytes[15]": 138
+  },
+  "m_ClassName": "TowelTask",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

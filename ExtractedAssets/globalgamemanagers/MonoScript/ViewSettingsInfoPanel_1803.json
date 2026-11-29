@@ -1,0 +1,25 @@
+{
+  "m_Name": "ViewSettingsInfoPanel",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 4,
+    "bytes[1]": 105,
+    "bytes[2]": 104,
+    "bytes[3]": 230,
+    "bytes[4]": 72,
+    "bytes[5]": 173,
+    "bytes[6]": 180,
+    "bytes[7]": 116,
+    "bytes[8]": 43,
+    "bytes[9]": 59,
+    "bytes[10]": 164,
+    "bytes[11]": 38,
+    "bytes[12]": 213,
+    "bytes[13]": 82,
+    "bytes[14]": 74,
+    "bytes[15]": 186
+  },
+  "m_ClassName": "ViewSettingsInfoPanel",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

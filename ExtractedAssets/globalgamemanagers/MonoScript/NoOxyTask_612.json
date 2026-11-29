@@ -1,0 +1,25 @@
+{
+  "m_Name": "NoOxyTask",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 137,
+    "bytes[1]": 152,
+    "bytes[2]": 6,
+    "bytes[3]": 182,
+    "bytes[4]": 115,
+    "bytes[5]": 232,
+    "bytes[6]": 246,
+    "bytes[7]": 28,
+    "bytes[8]": 99,
+    "bytes[9]": 21,
+    "bytes[10]": 120,
+    "bytes[11]": 217,
+    "bytes[12]": 45,
+    "bytes[13]": 197,
+    "bytes[14]": 178,
+    "bytes[15]": 198
+  },
+  "m_ClassName": "NoOxyTask",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

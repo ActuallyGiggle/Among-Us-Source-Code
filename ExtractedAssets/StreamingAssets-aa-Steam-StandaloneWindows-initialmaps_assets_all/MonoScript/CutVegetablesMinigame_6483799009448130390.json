@@ -1,0 +1,25 @@
+{
+  "m_Name": "CutVegetablesMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 162,
+    "bytes[1]": 229,
+    "bytes[2]": 136,
+    "bytes[3]": 172,
+    "bytes[4]": 0,
+    "bytes[5]": 27,
+    "bytes[6]": 26,
+    "bytes[7]": 214,
+    "bytes[8]": 0,
+    "bytes[9]": 164,
+    "bytes[10]": 222,
+    "bytes[11]": 120,
+    "bytes[12]": 248,
+    "bytes[13]": 49,
+    "bytes[14]": 77,
+    "bytes[15]": 206
+  },
+  "m_ClassName": "CutVegetablesMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

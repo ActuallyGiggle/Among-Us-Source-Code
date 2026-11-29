@@ -1,0 +1,25 @@
+{
+  "m_Name": "QuickChatMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 155,
+    "bytes[1]": 142,
+    "bytes[2]": 58,
+    "bytes[3]": 30,
+    "bytes[4]": 100,
+    "bytes[5]": 243,
+    "bytes[6]": 78,
+    "bytes[7]": 188,
+    "bytes[8]": 227,
+    "bytes[9]": 180,
+    "bytes[10]": 48,
+    "bytes[11]": 75,
+    "bytes[12]": 187,
+    "bytes[13]": 60,
+    "bytes[14]": 199,
+    "bytes[15]": 231
+  },
+  "m_ClassName": "QuickChatMenu",
+  "m_Namespace": "AmongUs.QuickChat",
+  "m_AssemblyName": "Assembly-CSharp"
+}

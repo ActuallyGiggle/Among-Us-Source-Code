@@ -1,0 +1,35 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8751407477338215627
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4372151461187359050
+  },
+  "m_Name": "",
+  "NodeId": 0,
+  "Parent": {
+    "m_FileID": 0,
+    "m_PathID": -4596704149476756199
+  },
+  "ParentRenderer": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Renderer": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "flipOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "normalOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  }
+}

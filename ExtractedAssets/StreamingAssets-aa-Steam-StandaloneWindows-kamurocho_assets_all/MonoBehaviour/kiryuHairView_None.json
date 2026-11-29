@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "kiryuHairView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -6073610982851598420
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": -7902247710060005093
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 3878735632694138063
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 1729031528259199959
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

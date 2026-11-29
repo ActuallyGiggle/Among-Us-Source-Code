@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 784456856049889669
+  },
+  "m_Name": "CarpetFootsteps",
+  "Clips": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1357027355541492415
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2585390859624048303
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3595329379286069577
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -494641020603622231
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4900270124601896735
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 616217742015714496
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4699254548003807123
+    }
+  ]
+}

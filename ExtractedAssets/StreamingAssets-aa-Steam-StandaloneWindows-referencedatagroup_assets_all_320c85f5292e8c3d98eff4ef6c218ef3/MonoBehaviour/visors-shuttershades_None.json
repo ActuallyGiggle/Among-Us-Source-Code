@@ -1,0 +1,20 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "visors-shuttershades",
+    "ids": [
+        "visor_shuttershadesBlue",
+        "visor_shuttershadesLime",
+        "visor_shuttershadesPink",
+        "visor_shuttershadesPurple",
+        "visor_shuttershadesWhite",
+        "visor_shuttershadesYellow"
+    ]
+}

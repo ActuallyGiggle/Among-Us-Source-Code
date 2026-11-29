@@ -1,0 +1,56 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -48973991181466335
+    },
+    "m_Name": "slothmaskVisor",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 1,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "visor_slothMask",
+    "ChipOffset": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "beanCost": 0,
+    "starCost": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2025,
+            "limitedMonth": 1,
+            "limitedDay": 8,
+            "limitedHour": 18,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 2025,
+            "limitedMonth": 4,
+            "limitedDay": 8,
+            "limitedHour": 17,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 1,
+    "Free": 0,
+    "PreviewData": {
+        "m_AssetGUID": "1bbfd5b4fa509427eb2f4d732a787b4a",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 0,
+    "behindHats": 0,
+    "ViewDataRef": {
+        "m_AssetGUID": "3c62eefdf8e74405fb83b496977964bb",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    }
+}

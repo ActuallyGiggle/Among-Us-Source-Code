@@ -1,0 +1,25 @@
+{
+  "m_Name": "CrankGeneratorMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 246,
+    "bytes[1]": 139,
+    "bytes[2]": 87,
+    "bytes[3]": 90,
+    "bytes[4]": 235,
+    "bytes[5]": 111,
+    "bytes[6]": 175,
+    "bytes[7]": 213,
+    "bytes[8]": 180,
+    "bytes[9]": 193,
+    "bytes[10]": 42,
+    "bytes[11]": 135,
+    "bytes[12]": 12,
+    "bytes[13]": 165,
+    "bytes[14]": 32,
+    "bytes[15]": 196
+  },
+  "m_ClassName": "CrankGeneratorMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

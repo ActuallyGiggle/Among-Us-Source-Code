@@ -1,0 +1,25 @@
+{
+  "m_Name": "DetectiveNotesSuspectContainer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 110,
+    "bytes[1]": 104,
+    "bytes[2]": 7,
+    "bytes[3]": 70,
+    "bytes[4]": 203,
+    "bytes[5]": 143,
+    "bytes[6]": 16,
+    "bytes[7]": 84,
+    "bytes[8]": 230,
+    "bytes[9]": 138,
+    "bytes[10]": 194,
+    "bytes[11]": 93,
+    "bytes[12]": 170,
+    "bytes[13]": 253,
+    "bytes[14]": 199,
+    "bytes[15]": 71
+  },
+  "m_ClassName": "DetectiveNotesSuspectContainer",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

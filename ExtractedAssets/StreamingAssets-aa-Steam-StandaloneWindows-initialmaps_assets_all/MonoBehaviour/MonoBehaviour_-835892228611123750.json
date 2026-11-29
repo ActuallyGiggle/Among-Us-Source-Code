@@ -1,0 +1,41 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 273840770561403662
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8981897194139462614
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "BatteryText": {
+    "m_FileID": 0,
+    "m_PathID": -2628021275606785933
+  },
+  "PanelPrefab": {
+    "m_FileID": 0,
+    "m_PathID": -1946408404696567439
+  },
+  "SabText": {
+    "m_FileID": 0,
+    "m_PathID": -4019443510774951889
+  },
+  "XStart": -1.2200000286102295,
+  "YStart": 2.0,
+  "XOffset": 2.4000000953674316,
+  "YOffset": -0.800000011920929
+}

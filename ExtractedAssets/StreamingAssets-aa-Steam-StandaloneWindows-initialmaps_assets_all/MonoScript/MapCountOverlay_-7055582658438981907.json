@@ -1,0 +1,25 @@
+{
+  "m_Name": "MapCountOverlay",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 25,
+    "bytes[1]": 164,
+    "bytes[2]": 5,
+    "bytes[3]": 113,
+    "bytes[4]": 197,
+    "bytes[5]": 32,
+    "bytes[6]": 164,
+    "bytes[7]": 143,
+    "bytes[8]": 67,
+    "bytes[9]": 42,
+    "bytes[10]": 55,
+    "bytes[11]": 178,
+    "bytes[12]": 193,
+    "bytes[13]": 136,
+    "bytes[14]": 71,
+    "bytes[15]": 218
+  },
+  "m_ClassName": "MapCountOverlay",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,46 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1605114951369781005
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1873799130012639207
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "RefuelDuration": 3.0,
+  "redLight": {
+    "m_FileID": 0,
+    "m_PathID": 8735884871751106667
+  },
+  "greenLight": {
+    "m_FileID": 0,
+    "m_PathID": 3106307022472612157
+  },
+  "srcGauge": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "destGauge": {
+    "m_FileID": 0,
+    "m_PathID": 3472069119465561803
+  },
+  "RefuelSound": {
+    "m_FileID": 0,
+    "m_PathID": -4801050645856072226
+  }
+}

@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "rabbitView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -2937577012318215347
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": -2326151861578749749
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": -1940329702620478503
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": -1058877245557181511
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": -6730385822797747179
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 4743365612107124524
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 1
+}

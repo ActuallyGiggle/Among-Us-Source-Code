@@ -1,0 +1,25 @@
+{
+  "m_Name": "VirtualJoystick",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 107,
+    "bytes[1]": 191,
+    "bytes[2]": 94,
+    "bytes[3]": 193,
+    "bytes[4]": 142,
+    "bytes[5]": 77,
+    "bytes[6]": 60,
+    "bytes[7]": 197,
+    "bytes[8]": 111,
+    "bytes[9]": 8,
+    "bytes[10]": 237,
+    "bytes[11]": 80,
+    "bytes[12]": 45,
+    "bytes[13]": 50,
+    "bytes[14]": 133,
+    "bytes[15]": 156
+  },
+  "m_ClassName": "VirtualJoystick",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

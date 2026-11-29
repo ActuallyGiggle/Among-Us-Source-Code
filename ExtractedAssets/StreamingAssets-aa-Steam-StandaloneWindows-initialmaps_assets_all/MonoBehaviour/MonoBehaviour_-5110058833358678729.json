@@ -1,0 +1,79 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5422805514109134177
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5356595809459156670
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "XSpan": {
+    "min": -2.5,
+    "max": 2.5
+  },
+  "YSpan": {
+    "min": -2.25,
+    "max": 2.25
+  },
+  "TimeToSpawn": {
+    "min": 0.30000001192092896,
+    "max": 0.800000011920929
+  },
+  "asteroidPool": {
+    "m_FileID": 0,
+    "m_PathID": 2075098796579722477
+  },
+  "ScoreText": {
+    "m_FileID": 0,
+    "m_PathID": 5260229669882495997
+  },
+  "TargetReticle": {
+    "m_FileID": 0,
+    "m_PathID": -5374461596544951
+  },
+  "TargetLines": {
+    "m_FileID": 0,
+    "m_PathID": 7823582196607828775
+  },
+  "BackgroundCol": {
+    "m_FileID": 0,
+    "m_PathID": -8164203725287751609
+  },
+  "Background": {
+    "m_FileID": 0,
+    "m_PathID": -4480401990991615732
+  },
+  "ShootSound": {
+    "m_FileID": 0,
+    "m_PathID": 4794679785464843809
+  },
+  "ExplodeSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2213294351575328602
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3319897606434852649
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8306212067743316248
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3237052341428023088
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6508660491658581651
+  },
+  "m_Name": "",
+  "spriteRenderer": {
+    "m_FileID": 0,
+    "m_PathID": 5706934045241015689
+  },
+  "passiveButton": {
+    "m_FileID": 0,
+    "m_PathID": -4646929065592404504
+  }
+}

@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "fearneView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -2828153510719753737
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": 2753755860860823898
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": -7982203774143729152
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": -4063600614796080787
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": -1318361194126047781
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 2429873299535648816
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

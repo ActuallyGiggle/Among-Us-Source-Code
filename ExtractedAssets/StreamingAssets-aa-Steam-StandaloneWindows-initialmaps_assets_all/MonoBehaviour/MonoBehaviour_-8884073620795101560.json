@@ -1,0 +1,92 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8657510285191875652
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 9002253889206331755
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "CrystalPieces": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6271991130847414526
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -649153265170306487
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 797036622935055995
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1830197439789296328
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5974246291482851465
+    }
+  ],
+  "CrystalSlots": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5678390974576424349
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3232043150154504960
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8521575250978303590
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2460709817070496772
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5703365981570367517
+    }
+  ],
+  "XRange": {
+    "min": -3.0,
+    "max": 3.0
+  },
+  "TrayY": -2.2799999713897705,
+  "PickUpSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4483645075025947447
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6097155185349741590
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 364638874505971086
+    }
+  ],
+  "AttachSound": {
+    "m_FileID": 0,
+    "m_PathID": 303983277043292508
+  }
+}

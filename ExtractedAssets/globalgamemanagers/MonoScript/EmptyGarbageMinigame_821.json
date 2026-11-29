@@ -1,0 +1,25 @@
+{
+  "m_Name": "EmptyGarbageMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 139,
+    "bytes[1]": 192,
+    "bytes[2]": 3,
+    "bytes[3]": 207,
+    "bytes[4]": 4,
+    "bytes[5]": 78,
+    "bytes[6]": 167,
+    "bytes[7]": 43,
+    "bytes[8]": 78,
+    "bytes[9]": 121,
+    "bytes[10]": 85,
+    "bytes[11]": 125,
+    "bytes[12]": 216,
+    "bytes[13]": 64,
+    "bytes[14]": 136,
+    "bytes[15]": 169
+  },
+  "m_ClassName": "EmptyGarbageMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

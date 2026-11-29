@@ -1,0 +1,25 @@
+{
+  "m_Name": "HowToPlayScenePage",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 112,
+    "bytes[1]": 215,
+    "bytes[2]": 175,
+    "bytes[3]": 177,
+    "bytes[4]": 156,
+    "bytes[5]": 134,
+    "bytes[6]": 151,
+    "bytes[7]": 7,
+    "bytes[8]": 148,
+    "bytes[9]": 55,
+    "bytes[10]": 222,
+    "bytes[11]": 122,
+    "bytes[12]": 28,
+    "bytes[13]": 35,
+    "bytes[14]": 206,
+    "bytes[15]": 244
+  },
+  "m_ClassName": "HowToPlayScenePage",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

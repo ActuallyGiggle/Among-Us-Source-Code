@@ -1,0 +1,25 @@
+{
+  "m_Name": "MatchMakerGameButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 171,
+    "bytes[1]": 35,
+    "bytes[2]": 198,
+    "bytes[3]": 16,
+    "bytes[4]": 85,
+    "bytes[5]": 193,
+    "bytes[6]": 27,
+    "bytes[7]": 184,
+    "bytes[8]": 12,
+    "bytes[9]": 173,
+    "bytes[10]": 101,
+    "bytes[11]": 220,
+    "bytes[12]": 187,
+    "bytes[13]": 82,
+    "bytes[14]": 117,
+    "bytes[15]": 253
+  },
+  "m_ClassName": "MatchMakerGameButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "SpiritGuideImageButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 14,
+    "bytes[1]": 220,
+    "bytes[2]": 72,
+    "bytes[3]": 93,
+    "bytes[4]": 178,
+    "bytes[5]": 218,
+    "bytes[6]": 135,
+    "bytes[7]": 97,
+    "bytes[8]": 104,
+    "bytes[9]": 218,
+    "bytes[10]": 58,
+    "bytes[11]": 36,
+    "bytes[12]": 2,
+    "bytes[13]": 23,
+    "bytes[14]": 142,
+    "bytes[15]": 40
+  },
+  "m_ClassName": "SpiritGuideImageButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

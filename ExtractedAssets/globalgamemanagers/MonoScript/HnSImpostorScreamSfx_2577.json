@@ -1,0 +1,25 @@
+{
+  "m_Name": "HnSImpostorScreamSfx",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 31,
+    "bytes[1]": 123,
+    "bytes[2]": 22,
+    "bytes[3]": 7,
+    "bytes[4]": 9,
+    "bytes[5]": 99,
+    "bytes[6]": 36,
+    "bytes[7]": 32,
+    "bytes[8]": 203,
+    "bytes[9]": 214,
+    "bytes[10]": 193,
+    "bytes[11]": 73,
+    "bytes[12]": 205,
+    "bytes[13]": 86,
+    "bytes[14]": 189,
+    "bytes[15]": 5
+  },
+  "m_ClassName": "HnSImpostorScreamSfx",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

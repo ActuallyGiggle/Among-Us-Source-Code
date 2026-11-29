@@ -1,0 +1,25 @@
+{
+  "m_Name": "ResolutionSlider",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 202,
+    "bytes[1]": 175,
+    "bytes[2]": 54,
+    "bytes[3]": 218,
+    "bytes[4]": 172,
+    "bytes[5]": 170,
+    "bytes[6]": 249,
+    "bytes[7]": 151,
+    "bytes[8]": 84,
+    "bytes[9]": 181,
+    "bytes[10]": 67,
+    "bytes[11]": 24,
+    "bytes[12]": 251,
+    "bytes[13]": 235,
+    "bytes[14]": 241,
+    "bytes[15]": 153
+  },
+  "m_ClassName": "ResolutionSlider",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

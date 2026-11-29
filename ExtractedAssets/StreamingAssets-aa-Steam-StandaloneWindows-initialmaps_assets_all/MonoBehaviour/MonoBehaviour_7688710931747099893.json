@@ -1,0 +1,17 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7887634561346409795
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8716783410769666960
+  },
+  "m_Name": "",
+  "doVertical": 1,
+  "verticalAxis": 31,
+  "doHorizontal": 0,
+  "horizontalAxis": 0,
+  "scrollSpeed": 4.0
+}

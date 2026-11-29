@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "pk05_RHMView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -8090470384109450763
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 6629713423403086075
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": -3162154730789255521
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

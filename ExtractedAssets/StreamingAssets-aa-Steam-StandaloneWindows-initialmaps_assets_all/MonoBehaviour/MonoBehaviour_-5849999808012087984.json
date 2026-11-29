@@ -1,0 +1,137 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3580261576231070700
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8725981052088446113
+  },
+  "m_Name": "",
+  "MaskBg": {
+    "m_FileID": 0,
+    "m_PathID": 5733798819912814419
+  },
+  "MaskArea": {
+    "m_FileID": 0,
+    "m_PathID": -2226064130212893120
+  },
+  "quotaHeader": {
+    "m_FileID": 0,
+    "m_PathID": 3156506322502659741
+  },
+  "advHeader": {
+    "m_FileID": 0,
+    "m_PathID": 8131008568116760619
+  },
+  "roleSettingsTabButtonOrigin": {
+    "m_FileID": 0,
+    "m_PathID": -31112683207013227
+  },
+  "roleSettingsTabButtonOriginImpostor": {
+    "m_FileID": 0,
+    "m_PathID": 2703472582040356038
+  },
+  "roleSettingsTabParent": {
+    "m_FileID": 0,
+    "m_PathID": -2378413836968618222
+  },
+  "roleSettingsTabScroller": {
+    "m_FileID": 0,
+    "m_PathID": -9071016088687678878
+  },
+  "roleOptionSettingOrigin": {
+    "m_FileID": 0,
+    "m_PathID": -1672225265610496976
+  },
+  "RoleChancesSettings": {
+    "m_FileID": 0,
+    "m_PathID": 1494689814626913688
+  },
+  "categoryHeaderEditRoleOrigin": {
+    "m_FileID": 0,
+    "m_PathID": -8208538148948843278
+  },
+  "checkboxOrigin": {
+    "m_FileID": 0,
+    "m_PathID": 2694653720650300543
+  },
+  "numberOptionOrigin": {
+    "m_FileID": 0,
+    "m_PathID": 1224688415424796556
+  },
+  "stringOptionOrigin": {
+    "m_FileID": 0,
+    "m_PathID": -4158861134245800063
+  },
+  "roleTitleText": {
+    "m_FileID": 0,
+    "m_PathID": 8638590626761539905
+  },
+  "roleDescriptionText": {
+    "m_FileID": 0,
+    "m_PathID": 435792734285564039
+  },
+  "AdvancedRolesSettings": {
+    "m_FileID": 0,
+    "m_PathID": 2940713999394913733
+  },
+  "roleScreenshot": {
+    "m_FileID": 0,
+    "m_PathID": 2888798107210269481
+  },
+  "roleHeaderSprite": {
+    "m_FileID": 0,
+    "m_PathID": 3083219598591385557
+  },
+  "roleHeaderText": {
+    "m_FileID": 0,
+    "m_PathID": 8638590626761539905
+  },
+  "scrollBar": {
+    "m_FileID": 0,
+    "m_PathID": 596627206523081718
+  },
+  "ButtonClickMask": {
+    "m_FileID": 0,
+    "m_PathID": -668756295030085225
+  },
+  "roleTabsScroller": {
+    "m_FileID": 0,
+    "m_PathID": -9071016088687678878
+  },
+  "roleTabsGradient": {
+    "m_FileID": 0,
+    "m_PathID": 5096915712594837392
+  },
+  "roleTabsMinPos": {
+    "m_FileID": 0,
+    "m_PathID": 2721850539056479731
+  },
+  "roleTabsMaxPos": {
+    "m_FileID": 0,
+    "m_PathID": 479188827321335887
+  },
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": -7772655535313634769
+  },
+  "DefaultButtonSelected": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "AllButton": {
+    "m_FileID": 0,
+    "m_PathID": 7583762903482962414
+  },
+  "ControllerSelectable": [],
+  "glyphL": {
+    "m_FileID": 0,
+    "m_PathID": -5215308335803378138
+  },
+  "glyphR": {
+    "m_FileID": 0,
+    "m_PathID": -5667765817182062786
+  }
+}

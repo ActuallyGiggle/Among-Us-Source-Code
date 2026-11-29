@@ -1,0 +1,25 @@
+{
+  "m_Name": "PhotosMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 194,
+    "bytes[1]": 75,
+    "bytes[2]": 153,
+    "bytes[3]": 71,
+    "bytes[4]": 221,
+    "bytes[5]": 180,
+    "bytes[6]": 32,
+    "bytes[7]": 148,
+    "bytes[8]": 23,
+    "bytes[9]": 211,
+    "bytes[10]": 113,
+    "bytes[11]": 13,
+    "bytes[12]": 165,
+    "bytes[13]": 249,
+    "bytes[14]": 177,
+    "bytes[15]": 159
+  },
+  "m_ClassName": "PhotosMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

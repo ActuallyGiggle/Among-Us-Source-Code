@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5422805514109134177
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 893668886266464786
+  },
+  "m_Name": "",
+  "poolSize": 15,
+  "inactiveChildren": [],
+  "activeChildren": [],
+  "Prefab": {
+    "m_FileID": 0,
+    "m_PathID": 4995668950908582822
+  },
+  "AutoInit": 1,
+  "DetachOnGet": 0
+}

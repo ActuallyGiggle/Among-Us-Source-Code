@@ -1,0 +1,25 @@
+{
+  "m_Name": "SafeMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 150,
+    "bytes[1]": 117,
+    "bytes[2]": 159,
+    "bytes[3]": 181,
+    "bytes[4]": 62,
+    "bytes[5]": 197,
+    "bytes[6]": 104,
+    "bytes[7]": 154,
+    "bytes[8]": 127,
+    "bytes[9]": 60,
+    "bytes[10]": 20,
+    "bytes[11]": 147,
+    "bytes[12]": 94,
+    "bytes[13]": 164,
+    "bytes[14]": 65,
+    "bytes[15]": 14
+  },
+  "m_ClassName": "SafeMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

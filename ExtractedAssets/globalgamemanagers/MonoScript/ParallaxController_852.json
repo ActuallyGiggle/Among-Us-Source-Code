@@ -1,0 +1,25 @@
+{
+  "m_Name": "ParallaxController",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 205,
+    "bytes[1]": 16,
+    "bytes[2]": 84,
+    "bytes[3]": 49,
+    "bytes[4]": 246,
+    "bytes[5]": 115,
+    "bytes[6]": 36,
+    "bytes[7]": 156,
+    "bytes[8]": 204,
+    "bytes[9]": 114,
+    "bytes[10]": 123,
+    "bytes[11]": 78,
+    "bytes[12]": 166,
+    "bytes[13]": 187,
+    "bytes[14]": 198,
+    "bytes[15]": 28
+  },
+  "m_ClassName": "ParallaxController",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

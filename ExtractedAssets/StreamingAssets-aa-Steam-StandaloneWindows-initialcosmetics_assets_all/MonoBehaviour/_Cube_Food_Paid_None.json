@@ -1,0 +1,215 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -934515704532273169
+    },
+    "m_Name": "_Cube_Food_Paid",
+    "StoreImageRef": {
+        "m_AssetGUID": "b0b583a129fb80e4d95d6c78f3993a12",
+        "m_SubObjectName": "cosmicube_food_Paid",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "CosmicubePrefabRef": {
+        "m_AssetGUID": "c66756af5e1b0c442a90152dd6883105",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "podIconRef": {
+        "m_AssetGUID": "155d4f84f7d298946a78d0a15353d897",
+        "m_SubObjectName": "PaidFoodCubePods",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "DateCreated": "7/7/2022",
+    "allUnlockables": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 7383542055941195868
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3623529385366419654
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8047678532119977412
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5144903964144178120
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 894629266430646436
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7802109054116516253
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6828203356925601031
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2339024085980338393
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2846958637710797934
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2131450779844879993
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4034941797527603983
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2427021923715207620
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -279382847095908519
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 9087542427055950509
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2918336026905630351
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 853151113288762567
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5307790096267286803
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -26291724718079734
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2764621201590393370
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 497415362334153596
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 827755998416433564
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3719363684064616079
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1971049019951090587
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5070426483471297871
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8782396743708557385
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -261325325721837253
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3857512575911496251
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 975721898357563444
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7061332421934229074
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5606670326929894984
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6643107465610028132
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6996766308865967818
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7789541574080752475
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4970801694295861131
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3098953048721529337
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5088328146690727731
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6691383185747883382
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3632763798711932796
+        }
+    ],
+    "starCost": 110,
+    "beanCost": 0,
+    "Order": 0,
+    "Free": 0,
+    "NotInStore": 0,
+    "XRange": {
+        "min": -0.44999998807907104,
+        "max": 0.800000011920929
+    },
+    "YRange": {
+        "min": -0.5,
+        "max": 1.2999999523162842
+    },
+    "podId": "food_paid",
+    "productId": "cube_food_paid",
+    "cosmicubeName": "Feast",
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "epicId": ""
+}

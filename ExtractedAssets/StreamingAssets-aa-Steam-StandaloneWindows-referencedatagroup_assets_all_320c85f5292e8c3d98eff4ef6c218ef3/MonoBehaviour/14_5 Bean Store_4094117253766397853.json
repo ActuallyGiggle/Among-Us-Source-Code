@@ -1,0 +1,25 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "14_5 Bean Store",
+  "ids": [
+    "hat_mushmuffsHat",
+    "hat_shiitakeHat",
+    "hat_shrapnelHat",
+    "nameplate_binocularsNameplate",
+    "nameplate_DeadSunsetNameplate",
+    "skin_Skins14_5skin",
+    "visor_animesunglassesVisor",
+    "visor_heartsunglassesgoldVisor",
+    "visor_mushroomeyesVisor",
+    "visor_starsunglassesmintVisor"
+  ],
+  "date": "2023-11-27"
+}

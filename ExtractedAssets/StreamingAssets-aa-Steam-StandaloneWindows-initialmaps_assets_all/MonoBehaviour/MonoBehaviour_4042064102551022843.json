@@ -1,0 +1,33 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5833070755040385948
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5828079249400828521
+  },
+  "m_Name": "",
+  "openInOnEnable": 1,
+  "gridNavigation": 0,
+  "trySelectAny": 0,
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "DefaultButtonSelected": {
+    "m_FileID": 0,
+    "m_PathID": 1518492866635257842
+  },
+  "ControllerSelectable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4612988991996826840
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1518492866635257842
+    }
+  ]
+}

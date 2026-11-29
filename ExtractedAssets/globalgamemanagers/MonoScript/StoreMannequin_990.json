@@ -1,0 +1,25 @@
+{
+  "m_Name": "StoreMannequin",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 101,
+    "bytes[1]": 199,
+    "bytes[2]": 195,
+    "bytes[3]": 28,
+    "bytes[4]": 210,
+    "bytes[5]": 37,
+    "bytes[6]": 148,
+    "bytes[7]": 167,
+    "bytes[8]": 131,
+    "bytes[9]": 99,
+    "bytes[10]": 223,
+    "bytes[11]": 42,
+    "bytes[12]": 79,
+    "bytes[13]": 97,
+    "bytes[14]": 138,
+    "bytes[15]": 233
+  },
+  "m_ClassName": "StoreMannequin",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

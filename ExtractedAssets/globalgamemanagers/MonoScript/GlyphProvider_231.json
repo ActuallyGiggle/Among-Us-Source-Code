@@ -1,0 +1,25 @@
+{
+  "m_Name": "GlyphProvider",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 225,
+    "bytes[1]": 14,
+    "bytes[2]": 188,
+    "bytes[3]": 69,
+    "bytes[4]": 231,
+    "bytes[5]": 154,
+    "bytes[6]": 120,
+    "bytes[7]": 248,
+    "bytes[8]": 159,
+    "bytes[9]": 167,
+    "bytes[10]": 167,
+    "bytes[11]": 142,
+    "bytes[12]": 108,
+    "bytes[13]": 162,
+    "bytes[14]": 211,
+    "bytes[15]": 218
+  },
+  "m_ClassName": "GlyphProvider",
+  "m_Namespace": "Rewired.Glyphs",
+  "m_AssemblyName": "Assembly-CSharp"
+}

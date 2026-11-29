@@ -1,0 +1,25 @@
+{
+  "m_Name": "ArrowBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 81,
+    "bytes[1]": 213,
+    "bytes[2]": 158,
+    "bytes[3]": 15,
+    "bytes[4]": 119,
+    "bytes[5]": 20,
+    "bytes[6]": 225,
+    "bytes[7]": 89,
+    "bytes[8]": 156,
+    "bytes[9]": 18,
+    "bytes[10]": 195,
+    "bytes[11]": 215,
+    "bytes[12]": 227,
+    "bytes[13]": 209,
+    "bytes[14]": 138,
+    "bytes[15]": 142
+  },
+  "m_ClassName": "ArrowBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

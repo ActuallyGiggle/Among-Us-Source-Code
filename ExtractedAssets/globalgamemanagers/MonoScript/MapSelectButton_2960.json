@@ -1,0 +1,25 @@
+{
+  "m_Name": "MapSelectButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 157,
+    "bytes[1]": 222,
+    "bytes[2]": 236,
+    "bytes[3]": 82,
+    "bytes[4]": 49,
+    "bytes[5]": 192,
+    "bytes[6]": 123,
+    "bytes[7]": 198,
+    "bytes[8]": 171,
+    "bytes[9]": 204,
+    "bytes[10]": 153,
+    "bytes[11]": 238,
+    "bytes[12]": 46,
+    "bytes[13]": 227,
+    "bytes[14]": 52,
+    "bytes[15]": 215
+  },
+  "m_ClassName": "MapSelectButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

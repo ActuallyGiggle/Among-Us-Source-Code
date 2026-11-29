@@ -1,0 +1,107 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1799364867474616197
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7121968575667572696
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "Objects": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6213141491159768096
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4586458731807252758
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8381951846050590515
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 256993615543691927
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1093204265281253412
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7083243596392378764
+    }
+  ],
+  "AnimalBox": {
+    "m_FileID": 0,
+    "m_PathID": 6482698365030317722
+  },
+  "PlantBox": {
+    "m_FileID": 0,
+    "m_PathID": -2046665463966312769
+  },
+  "MineralBox": {
+    "m_FileID": 0,
+    "m_PathID": 4890663056227219709
+  },
+  "PickUpSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1174721429693088183
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9104095743134713485
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 988582674144035301
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5446182008747067542
+    }
+  ],
+  "DropSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8169226445213665057
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 29754584613543366
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4872388424051996692
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1631528367159791216
+    }
+  ],
+  "selectorObject": {
+    "m_FileID": 0,
+    "m_PathID": -5693465357289646570
+  },
+  "selectorHand": {
+    "m_FileID": 0,
+    "m_PathID": -1357591994106883562
+  }
+}

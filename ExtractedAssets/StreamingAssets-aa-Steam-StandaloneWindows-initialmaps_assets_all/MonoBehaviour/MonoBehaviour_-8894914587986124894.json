@@ -1,0 +1,125 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8423760435968259211
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2022584317393671210
+  },
+  "m_Name": "",
+  "RoomId": 3,
+  "survCamera": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "roomArea": {
+    "m_FileID": 0,
+    "m_PathID": 3049050143898050155
+  },
+  "AmbientSound": {
+    "m_FileID": 0,
+    "m_PathID": 6201559250381244416
+  },
+  "AmbientVolume": 0.5,
+  "AmbientMaxDist": 8.0,
+  "AmbientOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "FootStepSounds": {
+    "m_FileID": 0,
+    "m_PathID": -8997920665391565075
+  },
+  "normalManifolds": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "meltdownManifolds": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Manifolds": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "normalReactor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "meltdownReactor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Reactor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "normalHighFloor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "meltdownHighFloor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "HighFloor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "normalMidFloor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "meltdownMidFloor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MidFloor1": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MidFloor2": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "normalLowFloor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "meltdownLowFloor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LowFloor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "normalPipes": [],
+  "meltdownPipes": [],
+  "Pipes": [],
+  "Supressors": [],
+  "Orb": {
+    "m_FileID": 0,
+    "m_PathID": -9122035371817623956
+  },
+  "OrbGlass": {
+    "m_FileID": 0,
+    "m_PathID": 4814523882947831389
+  },
+  "Arms": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8631972358580856224
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -798771804588627113
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4732026157432447434
+    }
+  ]
+}

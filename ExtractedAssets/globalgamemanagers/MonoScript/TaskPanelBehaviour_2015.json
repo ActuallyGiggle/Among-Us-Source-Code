@@ -1,0 +1,25 @@
+{
+  "m_Name": "TaskPanelBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 16,
+    "bytes[1]": 184,
+    "bytes[2]": 234,
+    "bytes[3]": 241,
+    "bytes[4]": 206,
+    "bytes[5]": 143,
+    "bytes[6]": 255,
+    "bytes[7]": 71,
+    "bytes[8]": 110,
+    "bytes[9]": 56,
+    "bytes[10]": 94,
+    "bytes[11]": 240,
+    "bytes[12]": 179,
+    "bytes[13]": 215,
+    "bytes[14]": 25,
+    "bytes[15]": 4
+  },
+  "m_ClassName": "TaskPanelBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

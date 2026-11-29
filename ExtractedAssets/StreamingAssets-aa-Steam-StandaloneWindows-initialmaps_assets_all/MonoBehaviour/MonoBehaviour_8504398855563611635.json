@@ -1,0 +1,32 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5833070755040385948
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 9091837041779825596
+  },
+  "m_Name": "",
+  "waitingText": {
+    "m_FileID": 0,
+    "m_PathID": -5657135941301291970
+  },
+  "titleText": {
+    "m_FileID": 0,
+    "m_PathID": -7361981752133581390
+  },
+  "infoText": {
+    "m_FileID": 0,
+    "m_PathID": 5242969319347081337
+  },
+  "closeButton": {
+    "m_FileID": 0,
+    "m_PathID": -8123932651019576734
+  },
+  "controllerFocusHolder": {
+    "m_FileID": 0,
+    "m_PathID": -4657008575618877975
+  }
+}

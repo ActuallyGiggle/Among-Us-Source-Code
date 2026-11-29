@@ -1,0 +1,25 @@
+{
+  "m_Name": "ReactorShipRoom",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 12,
+    "bytes[1]": 255,
+    "bytes[2]": 90,
+    "bytes[3]": 80,
+    "bytes[4]": 118,
+    "bytes[5]": 146,
+    "bytes[6]": 104,
+    "bytes[7]": 189,
+    "bytes[8]": 132,
+    "bytes[9]": 149,
+    "bytes[10]": 41,
+    "bytes[11]": 190,
+    "bytes[12]": 72,
+    "bytes[13]": 81,
+    "bytes[14]": 241,
+    "bytes[15]": 239
+  },
+  "m_ClassName": "ReactorShipRoom",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

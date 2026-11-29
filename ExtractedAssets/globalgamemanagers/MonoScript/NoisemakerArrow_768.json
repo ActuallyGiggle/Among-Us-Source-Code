@@ -1,0 +1,25 @@
+{
+  "m_Name": "NoisemakerArrow",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 20,
+    "bytes[1]": 46,
+    "bytes[2]": 86,
+    "bytes[3]": 157,
+    "bytes[4]": 11,
+    "bytes[5]": 40,
+    "bytes[6]": 17,
+    "bytes[7]": 28,
+    "bytes[8]": 227,
+    "bytes[9]": 216,
+    "bytes[10]": 235,
+    "bytes[11]": 31,
+    "bytes[12]": 74,
+    "bytes[13]": 217,
+    "bytes[14]": 160,
+    "bytes[15]": 179
+  },
+  "m_ClassName": "NoisemakerArrow",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

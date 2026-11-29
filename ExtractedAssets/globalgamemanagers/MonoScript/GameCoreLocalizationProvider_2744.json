@@ -1,0 +1,25 @@
+{
+  "m_Name": "GameCoreLocalizationProvider",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 36,
+    "bytes[1]": 155,
+    "bytes[2]": 73,
+    "bytes[3]": 65,
+    "bytes[4]": 64,
+    "bytes[5]": 21,
+    "bytes[6]": 47,
+    "bytes[7]": 150,
+    "bytes[8]": 5,
+    "bytes[9]": 67,
+    "bytes[10]": 62,
+    "bytes[11]": 78,
+    "bytes[12]": 120,
+    "bytes[13]": 227,
+    "bytes[14]": 127,
+    "bytes[15]": 169
+  },
+  "m_ClassName": "GameCoreLocalizationProvider",
+  "m_Namespace": "GameCore",
+  "m_AssemblyName": "Assembly-CSharp"
+}

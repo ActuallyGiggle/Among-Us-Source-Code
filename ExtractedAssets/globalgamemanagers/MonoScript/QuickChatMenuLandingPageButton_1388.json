@@ -1,0 +1,25 @@
+{
+  "m_Name": "QuickChatMenuLandingPageButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 237,
+    "bytes[1]": 48,
+    "bytes[2]": 106,
+    "bytes[3]": 65,
+    "bytes[4]": 164,
+    "bytes[5]": 201,
+    "bytes[6]": 56,
+    "bytes[7]": 146,
+    "bytes[8]": 212,
+    "bytes[9]": 243,
+    "bytes[10]": 93,
+    "bytes[11]": 15,
+    "bytes[12]": 34,
+    "bytes[13]": 201,
+    "bytes[14]": 207,
+    "bytes[15]": 174
+  },
+  "m_ClassName": "QuickChatMenuLandingPageButton",
+  "m_Namespace": "AmongUs.QuickChat",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "CheckClassicText",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 98,
+    "bytes[1]": 196,
+    "bytes[2]": 52,
+    "bytes[3]": 87,
+    "bytes[4]": 9,
+    "bytes[5]": 7,
+    "bytes[6]": 100,
+    "bytes[7]": 79,
+    "bytes[8]": 140,
+    "bytes[9]": 18,
+    "bytes[10]": 128,
+    "bytes[11]": 129,
+    "bytes[12]": 81,
+    "bytes[13]": 86,
+    "bytes[14]": 74,
+    "bytes[15]": 160
+  },
+  "m_ClassName": "CheckClassicText",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

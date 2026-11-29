@@ -1,0 +1,179 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -934515704532273169
+    },
+    "m_Name": "_Cube_Stardew",
+    "StoreImageRef": {
+        "m_AssetGUID": "0a4e0b633bb244715bd62f1f48464f9f",
+        "m_SubObjectName": "",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "CosmicubePrefabRef": {
+        "m_AssetGUID": "9899dbecddfe4442c8f7f0c977bec66f",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "podIconRef": {
+        "m_AssetGUID": "5f100e322a9884f5a842c505f5b4eb10",
+        "m_SubObjectName": "",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "DateCreated": "9/25/25",
+    "allUnlockables": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 2176331466332412652
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5928568581452226014
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7503818862585218330
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5992751947579837865
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6180704256382521801
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8959729112328167628
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3058713636446086293
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1600747880804054708
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4031999771250712353
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6503319104546639533
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7644173142533820606
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7267766165007907313
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1362579459047758526
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6455791686248395844
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2608787677434580087
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4381269086893032133
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8526274943377516571
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2446431077185609017
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2653191358721397435
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2751056862308150023
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -9150392368902311884
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7825822366672862094
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -155906115886409458
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5763856197075820682
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7206018569177984874
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2325255967207245864
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4587805384854277020
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8254731507800239583
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7877903102625010445
+        }
+    ],
+    "starCost": 0,
+    "beanCost": 3300,
+    "Order": 0,
+    "Free": 0,
+    "NotInStore": 0,
+    "XRange": {
+        "min": -0.949999988079071,
+        "max": 0.0
+    },
+    "YRange": {
+        "min": -0.8999999761581421,
+        "max": 0.44999998807907104
+    },
+    "podId": "stardew",
+    "productId": "cube_stardew",
+    "cosmicubeName": "Stardew",
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2025,
+            "limitedMonth": 11,
+            "limitedDay": 18,
+            "limitedHour": 18,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 2026,
+            "limitedMonth": 2,
+            "limitedDay": 18,
+            "limitedHour": 18,
+            "limitedMinute": 0
+        }
+    },
+    "epicId": ""
+}

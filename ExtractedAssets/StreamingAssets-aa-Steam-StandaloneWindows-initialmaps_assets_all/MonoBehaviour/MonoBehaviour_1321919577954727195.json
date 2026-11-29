@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6756817888503179222
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5865543901393725841
+  },
+  "m_Name": "",
+  "RoomId": 38,
+  "survCamera": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "roomArea": {
+    "m_FileID": 0,
+    "m_PathID": -363523690024390735
+  }
+}

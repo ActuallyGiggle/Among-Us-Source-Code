@@ -1,0 +1,63 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4636570903856332553
+    },
+    "m_Name": "2024_bb1_lilShroomBlueHat",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 0,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "hat_bb1_lilShroomBlue",
+    "ChipOffset": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "beanCost": 500,
+    "starCost": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2024,
+            "limitedMonth": 6,
+            "limitedDay": 4,
+            "limitedHour": 17,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 0,
+    "Free": 0,
+    "PreviewData": {
+        "m_AssetGUID": "82a286cfdff2c45e397a4cccbe124860",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 0,
+    "ViewDataRef": {
+        "m_AssetGUID": "4c70f3a285ef143969298ebd47821054",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "InFront": 1,
+    "NoBounce": 0,
+    "BlocksVisors": 0,
+    "StoreName": "",
+    "RelatedSkin": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    }
+}

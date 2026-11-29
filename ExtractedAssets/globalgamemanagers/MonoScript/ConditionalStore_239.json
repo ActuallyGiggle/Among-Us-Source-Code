@@ -1,0 +1,25 @@
+{
+  "m_Name": "ConditionalStore",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 251,
+    "bytes[1]": 0,
+    "bytes[2]": 153,
+    "bytes[3]": 88,
+    "bytes[4]": 187,
+    "bytes[5]": 44,
+    "bytes[6]": 247,
+    "bytes[7]": 243,
+    "bytes[8]": 25,
+    "bytes[9]": 106,
+    "bytes[10]": 35,
+    "bytes[11]": 122,
+    "bytes[12]": 35,
+    "bytes[13]": 6,
+    "bytes[14]": 157,
+    "bytes[15]": 222
+  },
+  "m_ClassName": "ConditionalStore",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

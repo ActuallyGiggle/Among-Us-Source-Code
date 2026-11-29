@@ -1,0 +1,25 @@
+{
+  "m_Name": "MushroomWallDoor",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 232,
+    "bytes[1]": 0,
+    "bytes[2]": 125,
+    "bytes[3]": 136,
+    "bytes[4]": 42,
+    "bytes[5]": 243,
+    "bytes[6]": 187,
+    "bytes[7]": 35,
+    "bytes[8]": 11,
+    "bytes[9]": 46,
+    "bytes[10]": 7,
+    "bytes[11]": 5,
+    "bytes[12]": 85,
+    "bytes[13]": 132,
+    "bytes[14]": 241,
+    "bytes[15]": 210
+  },
+  "m_ClassName": "MushroomWallDoor",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "kuduHornsView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": 4809505287417727530
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 2418837785602742098
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 4809505287417727530
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 2418837785602742098
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 6855774881250299869
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": -9017747021824158553
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 812538687255466153
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3592236096911511125
+  },
+  "m_Name": "",
+  "actionTriggerType": 0,
+  "actionTriggers": [
+    {
+      "action": 14,
+      "actionType": 1,
+      "axisComparisonValue": -0.8999999761581421
+    }
+  ],
+  "requiredMenuObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

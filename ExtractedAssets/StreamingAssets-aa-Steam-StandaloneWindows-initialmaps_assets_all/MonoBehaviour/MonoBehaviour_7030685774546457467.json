@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7884772631476088789
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2282687476971382608
+  },
+  "m_Name": "",
+  "OwnerPool": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "PoolIndex": 0,
+  "target": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "perc": 0.925000011920929,
+  "MaxScale": 1.0,
+  "alwaysMaxSize": 0,
+  "image": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

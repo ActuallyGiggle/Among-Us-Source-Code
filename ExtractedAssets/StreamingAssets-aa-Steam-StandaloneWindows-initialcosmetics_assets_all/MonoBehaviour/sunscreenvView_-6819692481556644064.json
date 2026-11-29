@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "sunscreenvView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -5114506888389992184
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": -3025521558077788628
+  },
+  "MatchPlayerColor": 0
+}

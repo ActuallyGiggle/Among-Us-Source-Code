@@ -1,0 +1,25 @@
+{
+  "m_Name": "BundlePurchaseButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 181,
+    "bytes[1]": 87,
+    "bytes[2]": 97,
+    "bytes[3]": 215,
+    "bytes[4]": 197,
+    "bytes[5]": 165,
+    "bytes[6]": 103,
+    "bytes[7]": 119,
+    "bytes[8]": 149,
+    "bytes[9]": 17,
+    "bytes[10]": 54,
+    "bytes[11]": 199,
+    "bytes[12]": 251,
+    "bytes[13]": 208,
+    "bytes[14]": 227,
+    "bytes[15]": 41
+  },
+  "m_ClassName": "BundlePurchaseButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

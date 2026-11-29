@@ -1,0 +1,25 @@
+{
+  "m_Name": "ControllerUIEffect",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 145,
+    "bytes[1]": 156,
+    "bytes[2]": 50,
+    "bytes[3]": 147,
+    "bytes[4]": 131,
+    "bytes[5]": 254,
+    "bytes[6]": 53,
+    "bytes[7]": 230,
+    "bytes[8]": 48,
+    "bytes[9]": 129,
+    "bytes[10]": 223,
+    "bytes[11]": 201,
+    "bytes[12]": 206,
+    "bytes[13]": 242,
+    "bytes[14]": 105,
+    "bytes[15]": 167
+  },
+  "m_ClassName": "ControllerUIEffect",
+  "m_Namespace": "Rewired.Demos.GamepadTemplateUI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

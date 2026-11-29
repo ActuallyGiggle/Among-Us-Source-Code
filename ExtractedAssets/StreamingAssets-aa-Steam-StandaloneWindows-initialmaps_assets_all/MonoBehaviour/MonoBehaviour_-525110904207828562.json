@@ -1,0 +1,48 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -9002345345285664426
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1028872304176254633
+  },
+  "m_Name": "",
+  "ActiveBase": {
+    "m_FileID": 0,
+    "m_PathID": 1610188016116010188
+  },
+  "InactiveBase": {
+    "m_FileID": 0,
+    "m_PathID": 144401164105151784
+  },
+  "BaseImage": {
+    "m_FileID": 0,
+    "m_PathID": -7134238360852066329
+  },
+  "ElectricActive": {
+    "m_FileID": 0,
+    "m_PathID": -8621130963875470321
+  },
+  "ElectricInactive": {
+    "m_FileID": 0,
+    "m_PathID": 482424230596829636
+  },
+  "Electric": {
+    "m_FileID": 0,
+    "m_PathID": -3786844704245557982
+  },
+  "LightsActive": {
+    "m_FileID": 0,
+    "m_PathID": 7832594482992635996
+  },
+  "LightsInactive": {
+    "m_FileID": 0,
+    "m_PathID": -8727606270351996887
+  },
+  "Lights": {
+    "m_FileID": 0,
+    "m_PathID": -1708182118303332773
+  }
+}

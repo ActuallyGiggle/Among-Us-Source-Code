@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "pandaEarsView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -7932081160219464082
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 442330160977032145
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": -7932081160219464082
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 442330160977032145
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 8223486349952786611
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 6919010122061758307
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

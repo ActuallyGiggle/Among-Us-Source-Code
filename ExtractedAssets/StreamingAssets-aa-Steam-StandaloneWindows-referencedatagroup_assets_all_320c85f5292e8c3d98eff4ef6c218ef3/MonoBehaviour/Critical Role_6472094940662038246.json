@@ -1,0 +1,44 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Critical Role",
+  "ids": [
+    "nameplate_cupcake",
+    "nameplate_eyes",
+    "nameplate_moons",
+    "nameplate_tea",
+    "hat_artagan",
+    "hat_chetney",
+    "hat_fcg",
+    "hat_fearne",
+    "hat_jester",
+    "hat_laudna",
+    "hat_molly",
+    "hat_nott",
+    "hat_orthax",
+    "hat_scanlan",
+    "hat_sprinkle",
+    "hat_vax",
+    "pet_Pate",
+    "pet_Mister",
+    "visor_artagan",
+    "visor_chetney",
+    "visor_nott",
+    "skin_artagan",
+    "skin_Chetney",
+    "skin_Fearne",
+    "skin_Jester",
+    "skin_Laudna",
+    "skin_Molly",
+    "skin_Nott",
+    "skin_Vax"
+  ],
+  "date": "2024-08-31"
+}

@@ -1,0 +1,70 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1493263660177666009
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8035164716462700870
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "StarPrefab": {
+    "m_FileID": 0,
+    "m_PathID": -6551354941263146242
+  },
+  "Stars": [],
+  "DotPrefab": {
+    "m_FileID": 0,
+    "m_PathID": -4441035143595038973
+  },
+  "DotLight": {
+    "m_FileID": 0,
+    "m_PathID": -4865220157412681491
+  },
+  "Dots": [],
+  "Ship": {
+    "m_FileID": 0,
+    "m_PathID": -2777523594311872244
+  },
+  "Destination": {
+    "m_FileID": 0,
+    "m_PathID": 8487852341150064339
+  },
+  "PathPoints": [],
+  "NumPoints": 5,
+  "XRange": {
+    "min": -1.75,
+    "max": 1.75
+  },
+  "YRange": {
+    "min": -0.8999999761581421,
+    "max": 0.8999999761581421
+  },
+  "Path": {
+    "m_FileID": 0,
+    "m_PathID": 3799425685206226479
+  },
+  "lineTimer": 0.0,
+  "SetCourseSound": {
+    "m_FileID": 0,
+    "m_PathID": -2179775713131323049
+  },
+  "SetCourseLastSound": {
+    "m_FileID": 0,
+    "m_PathID": 386948930139848655
+  }
+}

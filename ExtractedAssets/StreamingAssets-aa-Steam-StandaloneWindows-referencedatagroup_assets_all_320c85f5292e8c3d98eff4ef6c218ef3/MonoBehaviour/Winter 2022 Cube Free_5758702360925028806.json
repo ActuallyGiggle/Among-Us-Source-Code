@@ -1,0 +1,32 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Winter 2022 Cube Free",
+  "ids": [
+    "hat_Igloo",
+    "hat_Present",
+    "hat_Scrudge",
+    "hat_Snowman",
+    "hat_StarTopper",
+    "nameplate_candyCanePlate",
+    "nameplate_SnowmiesPlate",
+    "nameplate_winterForestPlate",
+    "nameplate_WrappingPaperPlate",
+    "pet_coaltonpet",
+    "skin_greedygrampaskin",
+    "skin_presentskin",
+    "skin_scarfskin",
+    "skin_uglysweaterskin",
+    "visor_Candycane",
+    "visor_IceBeard",
+    "visor_Rudolph"
+  ],
+  "date": "2022-12-12"
+}

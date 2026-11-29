@@ -1,0 +1,25 @@
+{
+  "m_Name": "UIScrollbarHelper",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 253,
+    "bytes[1]": 95,
+    "bytes[2]": 96,
+    "bytes[3]": 88,
+    "bytes[4]": 159,
+    "bytes[5]": 165,
+    "bytes[6]": 97,
+    "bytes[7]": 119,
+    "bytes[8]": 0,
+    "bytes[9]": 36,
+    "bytes[10]": 117,
+    "bytes[11]": 112,
+    "bytes[12]": 105,
+    "bytes[13]": 253,
+    "bytes[14]": 44,
+    "bytes[15]": 202
+  },
+  "m_ClassName": "UIScrollbarHelper",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

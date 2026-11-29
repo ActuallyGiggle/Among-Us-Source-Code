@@ -1,0 +1,25 @@
+{
+  "m_Name": "MainMenuManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 107,
+    "bytes[1]": 186,
+    "bytes[2]": 200,
+    "bytes[3]": 157,
+    "bytes[4]": 45,
+    "bytes[5]": 255,
+    "bytes[6]": 130,
+    "bytes[7]": 19,
+    "bytes[8]": 228,
+    "bytes[9]": 26,
+    "bytes[10]": 251,
+    "bytes[11]": 240,
+    "bytes[12]": 131,
+    "bytes[13]": 255,
+    "bytes[14]": 6,
+    "bytes[15]": 126
+  },
+  "m_ClassName": "MainMenuManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

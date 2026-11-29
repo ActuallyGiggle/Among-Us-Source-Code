@@ -1,0 +1,25 @@
+{
+  "m_Name": "WireNode",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 39,
+    "bytes[1]": 79,
+    "bytes[2]": 48,
+    "bytes[3]": 144,
+    "bytes[4]": 128,
+    "bytes[5]": 101,
+    "bytes[6]": 41,
+    "bytes[7]": 35,
+    "bytes[8]": 254,
+    "bytes[9]": 22,
+    "bytes[10]": 42,
+    "bytes[11]": 104,
+    "bytes[12]": 95,
+    "bytes[13]": 137,
+    "bytes[14]": 136,
+    "bytes[15]": 231
+  },
+  "m_ClassName": "WireNode",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

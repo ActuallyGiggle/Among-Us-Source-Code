@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 693547950995995632
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2572505146856685306
+  },
+  "m_Name": "",
+  "Value": 0.5,
+  "MaxValue": 1.0,
+  "YRange": {
+    "min": -1.2164429426193237,
+    "max": 1.4986430406570435
+  },
+  "Mask": {
+    "m_FileID": 0,
+    "m_PathID": -1399240988228315814
+  }
+}

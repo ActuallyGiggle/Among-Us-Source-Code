@@ -1,0 +1,25 @@
+{
+  "m_Name": "CrewmatesKilledTracker",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 43,
+    "bytes[1]": 212,
+    "bytes[2]": 51,
+    "bytes[3]": 243,
+    "bytes[4]": 195,
+    "bytes[5]": 97,
+    "bytes[6]": 144,
+    "bytes[7]": 96,
+    "bytes[8]": 116,
+    "bytes[9]": 152,
+    "bytes[10]": 156,
+    "bytes[11]": 248,
+    "bytes[12]": 34,
+    "bytes[13]": 27,
+    "bytes[14]": 245,
+    "bytes[15]": 17
+  },
+  "m_ClassName": "CrewmatesKilledTracker",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

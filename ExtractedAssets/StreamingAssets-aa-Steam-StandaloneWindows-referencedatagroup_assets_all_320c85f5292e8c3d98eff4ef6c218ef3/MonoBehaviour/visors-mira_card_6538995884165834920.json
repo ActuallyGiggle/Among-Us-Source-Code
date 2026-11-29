@@ -1,0 +1,16 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7704424156806447227
+  },
+  "m_Name": "visors-mira_card",
+  "ids": [
+    "visor_mira_card_blue",
+    "visor_mira_card_red"
+  ]
+}

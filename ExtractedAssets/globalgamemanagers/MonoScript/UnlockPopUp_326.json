@@ -1,0 +1,25 @@
+{
+  "m_Name": "UnlockPopUp",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 41,
+    "bytes[1]": 56,
+    "bytes[2]": 204,
+    "bytes[3]": 122,
+    "bytes[4]": 187,
+    "bytes[5]": 159,
+    "bytes[6]": 106,
+    "bytes[7]": 96,
+    "bytes[8]": 174,
+    "bytes[9]": 63,
+    "bytes[10]": 129,
+    "bytes[11]": 141,
+    "bytes[12]": 67,
+    "bytes[13]": 53,
+    "bytes[14]": 131,
+    "bytes[15]": 98
+  },
+  "m_ClassName": "UnlockPopUp",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

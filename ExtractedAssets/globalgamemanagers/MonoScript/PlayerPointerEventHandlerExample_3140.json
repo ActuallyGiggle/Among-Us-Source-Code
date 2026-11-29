@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayerPointerEventHandlerExample",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 67,
+    "bytes[1]": 5,
+    "bytes[2]": 158,
+    "bytes[3]": 178,
+    "bytes[4]": 37,
+    "bytes[5]": 86,
+    "bytes[6]": 33,
+    "bytes[7]": 73,
+    "bytes[8]": 98,
+    "bytes[9]": 213,
+    "bytes[10]": 104,
+    "bytes[11]": 25,
+    "bytes[12]": 26,
+    "bytes[13]": 189,
+    "bytes[14]": 13,
+    "bytes[15]": 212
+  },
+  "m_ClassName": "PlayerPointerEventHandlerExample",
+  "m_Namespace": "Rewired.Demos",
+  "m_AssemblyName": "Assembly-CSharp"
+}

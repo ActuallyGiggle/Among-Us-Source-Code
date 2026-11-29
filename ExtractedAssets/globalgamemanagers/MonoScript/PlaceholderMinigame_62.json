@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlaceholderMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 97,
+    "bytes[1]": 74,
+    "bytes[2]": 255,
+    "bytes[3]": 127,
+    "bytes[4]": 59,
+    "bytes[5]": 152,
+    "bytes[6]": 70,
+    "bytes[7]": 138,
+    "bytes[8]": 123,
+    "bytes[9]": 166,
+    "bytes[10]": 39,
+    "bytes[11]": 163,
+    "bytes[12]": 13,
+    "bytes[13]": 213,
+    "bytes[14]": 74,
+    "bytes[15]": 54
+  },
+  "m_ClassName": "PlaceholderMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

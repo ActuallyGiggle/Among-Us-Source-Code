@@ -1,0 +1,33 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -9160765845028583506
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6274841449699850183
+  },
+  "m_Name": "",
+  "OwnerPool": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "PoolIndex": 0,
+  "background": {
+    "m_FileID": 0,
+    "m_PathID": 6523770550158472813
+  },
+  "maskArea": {
+    "m_FileID": 0,
+    "m_PathID": -3069199240638229916
+  },
+  "player": {
+    "m_FileID": 0,
+    "m_PathID": -2508696230167965547
+  },
+  "text": {
+    "m_FileID": 0,
+    "m_PathID": -2949228582341377538
+  }
+}

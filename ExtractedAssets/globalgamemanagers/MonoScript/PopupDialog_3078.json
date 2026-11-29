@@ -1,0 +1,25 @@
+{
+  "m_Name": "PopupDialog",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 78,
+    "bytes[1]": 201,
+    "bytes[2]": 68,
+    "bytes[3]": 209,
+    "bytes[4]": 235,
+    "bytes[5]": 14,
+    "bytes[6]": 77,
+    "bytes[7]": 24,
+    "bytes[8]": 72,
+    "bytes[9]": 68,
+    "bytes[10]": 127,
+    "bytes[11]": 241,
+    "bytes[12]": 68,
+    "bytes[13]": 86,
+    "bytes[14]": 128,
+    "bytes[15]": 105
+  },
+  "m_ClassName": "PopupDialog",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

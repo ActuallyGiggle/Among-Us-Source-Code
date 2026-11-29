@@ -1,0 +1,25 @@
+{
+  "m_Name": "MushroomWallMushroom",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 132,
+    "bytes[1]": 90,
+    "bytes[2]": 180,
+    "bytes[3]": 203,
+    "bytes[4]": 226,
+    "bytes[5]": 156,
+    "bytes[6]": 249,
+    "bytes[7]": 147,
+    "bytes[8]": 17,
+    "bytes[9]": 31,
+    "bytes[10]": 16,
+    "bytes[11]": 77,
+    "bytes[12]": 213,
+    "bytes[13]": 60,
+    "bytes[14]": 150,
+    "bytes[15]": 56
+  },
+  "m_ClassName": "MushroomWallMushroom",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

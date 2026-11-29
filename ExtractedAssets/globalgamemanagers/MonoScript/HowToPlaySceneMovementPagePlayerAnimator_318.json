@@ -1,0 +1,25 @@
+{
+  "m_Name": "HowToPlaySceneMovementPagePlayerAnimator",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 4,
+    "bytes[1]": 27,
+    "bytes[2]": 148,
+    "bytes[3]": 53,
+    "bytes[4]": 53,
+    "bytes[5]": 196,
+    "bytes[6]": 226,
+    "bytes[7]": 177,
+    "bytes[8]": 163,
+    "bytes[9]": 195,
+    "bytes[10]": 70,
+    "bytes[11]": 87,
+    "bytes[12]": 200,
+    "bytes[13]": 79,
+    "bytes[14]": 175,
+    "bytes[15]": 48
+  },
+  "m_ClassName": "HowToPlaySceneMovementPagePlayerAnimator",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

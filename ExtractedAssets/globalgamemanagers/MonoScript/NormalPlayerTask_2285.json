@@ -1,0 +1,25 @@
+{
+  "m_Name": "NormalPlayerTask",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 209,
+    "bytes[1]": 68,
+    "bytes[2]": 134,
+    "bytes[3]": 118,
+    "bytes[4]": 183,
+    "bytes[5]": 53,
+    "bytes[6]": 54,
+    "bytes[7]": 90,
+    "bytes[8]": 200,
+    "bytes[9]": 142,
+    "bytes[10]": 85,
+    "bytes[11]": 41,
+    "bytes[12]": 153,
+    "bytes[13]": 65,
+    "bytes[14]": 248,
+    "bytes[15]": 111
+  },
+  "m_ClassName": "NormalPlayerTask",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "AutoParallaxController",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 87,
+    "bytes[1]": 220,
+    "bytes[2]": 215,
+    "bytes[3]": 255,
+    "bytes[4]": 242,
+    "bytes[5]": 169,
+    "bytes[6]": 98,
+    "bytes[7]": 12,
+    "bytes[8]": 133,
+    "bytes[9]": 250,
+    "bytes[10]": 76,
+    "bytes[11]": 52,
+    "bytes[12]": 16,
+    "bytes[13]": 242,
+    "bytes[14]": 25,
+    "bytes[15]": 246
+  },
+  "m_ClassName": "AutoParallaxController",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

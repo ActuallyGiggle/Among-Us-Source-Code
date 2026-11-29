@@ -1,0 +1,25 @@
+{
+  "m_Name": "AuthManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 186,
+    "bytes[1]": 119,
+    "bytes[2]": 205,
+    "bytes[3]": 214,
+    "bytes[4]": 182,
+    "bytes[5]": 237,
+    "bytes[6]": 65,
+    "bytes[7]": 132,
+    "bytes[8]": 189,
+    "bytes[9]": 236,
+    "bytes[10]": 21,
+    "bytes[11]": 248,
+    "bytes[12]": 132,
+    "bytes[13]": 175,
+    "bytes[14]": 5,
+    "bytes[15]": 202
+  },
+  "m_ClassName": "AuthManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

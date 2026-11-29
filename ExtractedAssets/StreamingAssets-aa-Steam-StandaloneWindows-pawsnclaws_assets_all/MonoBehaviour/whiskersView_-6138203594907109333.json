@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "whiskersView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 7427893176192938868
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": -7815214430490362802
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 6707264514430576449
+  },
+  "MatchPlayerColor": 0
+}

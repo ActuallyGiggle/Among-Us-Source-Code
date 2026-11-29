@@ -1,0 +1,25 @@
+{
+  "m_Name": "Bullet",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 86,
+    "bytes[1]": 190,
+    "bytes[2]": 81,
+    "bytes[3]": 215,
+    "bytes[4]": 5,
+    "bytes[5]": 141,
+    "bytes[6]": 21,
+    "bytes[7]": 105,
+    "bytes[8]": 162,
+    "bytes[9]": 29,
+    "bytes[10]": 55,
+    "bytes[11]": 107,
+    "bytes[12]": 77,
+    "bytes[13]": 234,
+    "bytes[14]": 124,
+    "bytes[15]": 20
+  },
+  "m_ClassName": "Bullet",
+  "m_Namespace": "Rewired.Demos",
+  "m_AssemblyName": "Assembly-CSharp"
+}

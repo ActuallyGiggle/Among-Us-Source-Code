@@ -1,0 +1,25 @@
+{
+  "m_Name": "MapFilterButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 192,
+    "bytes[1]": 7,
+    "bytes[2]": 100,
+    "bytes[3]": 22,
+    "bytes[4]": 113,
+    "bytes[5]": 160,
+    "bytes[6]": 138,
+    "bytes[7]": 224,
+    "bytes[8]": 196,
+    "bytes[9]": 214,
+    "bytes[10]": 178,
+    "bytes[11]": 76,
+    "bytes[12]": 4,
+    "bytes[13]": 76,
+    "bytes[14]": 244,
+    "bytes[15]": 0
+  },
+  "m_ClassName": "MapFilterButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

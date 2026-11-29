@@ -1,0 +1,34 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2719503551111174981
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3425056969911820094
+  },
+  "m_Name": "",
+  "timer": 0.0,
+  "frameTime": 0.30000001192092896,
+  "circle": {
+    "m_FileID": 0,
+    "m_PathID": -1811268732542984114
+  },
+  "middle1": {
+    "m_FileID": 0,
+    "m_PathID": -8570793642753424632
+  },
+  "middle2": {
+    "m_FileID": 0,
+    "m_PathID": -7730968774135953455
+  },
+  "outer1": {
+    "m_FileID": 0,
+    "m_PathID": -4112824986538036362
+  },
+  "outer2": {
+    "m_FileID": 0,
+    "m_PathID": 5504020582170249969
+  }
+}

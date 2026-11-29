@@ -1,0 +1,50 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4979231130800035441
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5101538390304131795
+  },
+  "m_Name": "",
+  "Helicopter": {
+    "m_FileID": 0,
+    "m_PathID": -6278435498910345142
+  },
+  "ScaleCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.3944922387599945,
+        "outSlope": 0.3944922387599945,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.13119979202747345
+      },
+      {
+        "time": 0.9026081562042236,
+        "value": 0.5165051221847534,
+        "inSlope": 2.114093780517578,
+        "outSlope": 2.114093780517578,
+        "weightedMode": 0,
+        "inWeight": 0.03460511565208435,
+        "outWeight": 0.2165331244468689
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 4.572525978088379,
+        "outSlope": 4.572525978088379,
+        "weightedMode": 0,
+        "inWeight": 0.02321082353591919,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  }
+}

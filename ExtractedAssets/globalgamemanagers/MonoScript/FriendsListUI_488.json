@@ -1,0 +1,25 @@
+{
+  "m_Name": "FriendsListUI",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 117,
+    "bytes[1]": 54,
+    "bytes[2]": 91,
+    "bytes[3]": 163,
+    "bytes[4]": 167,
+    "bytes[5]": 228,
+    "bytes[6]": 61,
+    "bytes[7]": 43,
+    "bytes[8]": 151,
+    "bytes[9]": 23,
+    "bytes[10]": 224,
+    "bytes[11]": 182,
+    "bytes[12]": 121,
+    "bytes[13]": 178,
+    "bytes[14]": 127,
+    "bytes[15]": 101
+  },
+  "m_ClassName": "FriendsListUI",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

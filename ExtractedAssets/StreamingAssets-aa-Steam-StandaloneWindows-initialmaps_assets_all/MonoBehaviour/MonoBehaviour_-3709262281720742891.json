@@ -1,0 +1,50 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7672609103396231163
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2216141856017083319
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 8225048963597745475
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 8225048963597745475
+  },
+  "Wheel": {
+    "m_FileID": 0,
+    "m_PathID": -6757386719618624342
+  },
+  "WaterLevel": {
+    "m_FileID": 0,
+    "m_PathID": -6704751940598385508
+  },
+  "Watertop": {
+    "m_FileID": 0,
+    "m_PathID": 4995111987354538943
+  },
+  "WheelScale": 6,
+  "FillStart": {
+    "m_FileID": 0,
+    "m_PathID": -7623164853108315978
+  },
+  "FillLoop": {
+    "m_FileID": 0,
+    "m_PathID": 1788719077059806089
+  },
+  "WheelTurn": {
+    "m_FileID": 0,
+    "m_PathID": -1621152115441345530
+  }
+}

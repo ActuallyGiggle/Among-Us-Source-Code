@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1332933063736072389
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7514585626813404535
+  },
+  "m_Name": "",
+  "Hitbox": {
+    "m_FileID": 0,
+    "m_PathID": 8348591719429305046
+  },
+  "Gauge": {
+    "m_FileID": 0,
+    "m_PathID": 8468828996366383860
+  }
+}

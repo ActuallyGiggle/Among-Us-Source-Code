@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5487854987178315055
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2568159230192708370
+  },
+  "m_Name": "",
+  "Hands": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1979099621802787507
+    }
+  ],
+  "OtherBodySprites": [],
+  "cosmetics": {
+    "m_FileID": 0,
+    "m_PathID": -6277102975962138711
+  },
+  "ignoreLongMode": 0
+}

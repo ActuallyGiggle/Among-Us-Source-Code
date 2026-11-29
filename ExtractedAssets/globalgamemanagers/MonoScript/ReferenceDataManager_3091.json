@@ -1,0 +1,25 @@
+{
+  "m_Name": "ReferenceDataManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 76,
+    "bytes[1]": 86,
+    "bytes[2]": 130,
+    "bytes[3]": 3,
+    "bytes[4]": 150,
+    "bytes[5]": 84,
+    "bytes[6]": 225,
+    "bytes[7]": 101,
+    "bytes[8]": 219,
+    "bytes[9]": 78,
+    "bytes[10]": 168,
+    "bytes[11]": 164,
+    "bytes[12]": 76,
+    "bytes[13]": 154,
+    "bytes[14]": 65,
+    "bytes[15]": 55
+  },
+  "m_ClassName": "ReferenceDataManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

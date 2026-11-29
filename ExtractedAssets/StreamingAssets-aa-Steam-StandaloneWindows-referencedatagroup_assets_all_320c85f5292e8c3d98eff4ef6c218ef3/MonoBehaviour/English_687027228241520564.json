@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1457591204016696233
+  },
+  "m_Name": "English",
+  "Name": "English",
+  "languageID": 0,
+  "Data": {
+    "m_FileID": 0,
+    "m_PathID": -7047814057675642401
+  },
+  "CensorSet": {
+    "m_FileID": 0,
+    "m_PathID": -4589124288984394681
+  }
+}

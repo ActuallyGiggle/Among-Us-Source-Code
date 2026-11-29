@@ -1,0 +1,25 @@
+{
+  "m_Name": "NumberButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 64,
+    "bytes[1]": 163,
+    "bytes[2]": 173,
+    "bytes[3]": 88,
+    "bytes[4]": 219,
+    "bytes[5]": 35,
+    "bytes[6]": 182,
+    "bytes[7]": 250,
+    "bytes[8]": 30,
+    "bytes[9]": 175,
+    "bytes[10]": 173,
+    "bytes[11]": 205,
+    "bytes[12]": 69,
+    "bytes[13]": 201,
+    "bytes[14]": 213,
+    "bytes[15]": 177
+  },
+  "m_ClassName": "NumberButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

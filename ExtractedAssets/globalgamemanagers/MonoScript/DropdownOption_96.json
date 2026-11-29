@@ -1,0 +1,25 @@
+{
+  "m_Name": "DropdownOption",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 7,
+    "bytes[1]": 109,
+    "bytes[2]": 119,
+    "bytes[3]": 149,
+    "bytes[4]": 207,
+    "bytes[5]": 240,
+    "bytes[6]": 68,
+    "bytes[7]": 149,
+    "bytes[8]": 254,
+    "bytes[9]": 234,
+    "bytes[10]": 136,
+    "bytes[11]": 9,
+    "bytes[12]": 18,
+    "bytes[13]": 89,
+    "bytes[14]": 1,
+    "bytes[15]": 203
+  },
+  "m_ClassName": "DropdownOption",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

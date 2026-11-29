@@ -1,0 +1,34 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1844310436816241641
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6317155875856195118
+  },
+  "m_Name": "",
+  "Opening": 0,
+  "myCollider": {
+    "m_FileID": 0,
+    "m_PathID": 5576331531488865372
+  },
+  "shadowCollider": {
+    "m_FileID": 0,
+    "m_PathID": -3097491426181257499
+  },
+  "image": {
+    "m_FileID": 0,
+    "m_PathID": 1559202403862075541
+  },
+  "OpenDuration": 0.4000000059604645,
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8491042343603303045
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 8444002124476625285
+  }
+}

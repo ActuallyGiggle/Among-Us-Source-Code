@@ -1,0 +1,98 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -123909352443765266
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2115748854685300872
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "Gauge": {
+    "m_FileID": 0,
+    "m_PathID": -612258988332292097
+  },
+  "StartButton": {
+    "m_FileID": 0,
+    "m_PathID": 1037899639632321630
+  },
+  "TimePerStep": 90.0,
+  "Text": {
+    "m_FileID": 0,
+    "m_PathID": 1518737228518097568
+  },
+  "Targets": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1645140083997232597
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6844142894581862507
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -252230585949901521
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2542932018462029944
+    }
+  ],
+  "StartSound": {
+    "m_FileID": 0,
+    "m_PathID": -4372748806536152299
+  },
+  "CorrectSound": {
+    "m_FileID": 0,
+    "m_PathID": -1662465851328671707
+  },
+  "TickSound": {
+    "m_FileID": 0,
+    "m_PathID": -8432569136587590775
+  },
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": 7424170378363408071
+  },
+  "DefaultButtonSelected": {
+    "m_FileID": 0,
+    "m_PathID": 8767189862389154420
+  },
+  "ControllerSelectable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8767189862389154420
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7195694487120443381
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2001315465882764154
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 872172503306836517
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -311863220634753841
+    }
+  ]
+}

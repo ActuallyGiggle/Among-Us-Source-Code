@@ -1,0 +1,25 @@
+{
+  "m_Name": "HudOverrideTask",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 211,
+    "bytes[1]": 77,
+    "bytes[2]": 64,
+    "bytes[3]": 44,
+    "bytes[4]": 227,
+    "bytes[5]": 162,
+    "bytes[6]": 29,
+    "bytes[7]": 163,
+    "bytes[8]": 219,
+    "bytes[9]": 13,
+    "bytes[10]": 9,
+    "bytes[11]": 87,
+    "bytes[12]": 136,
+    "bytes[13]": 243,
+    "bytes[14]": 168,
+    "bytes[15]": 240
+  },
+  "m_ClassName": "HudOverrideTask",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

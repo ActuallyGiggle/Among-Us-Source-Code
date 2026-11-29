@@ -1,0 +1,25 @@
+{
+  "m_Name": "OverlayKillAnimation",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 182,
+    "bytes[1]": 8,
+    "bytes[2]": 229,
+    "bytes[3]": 3,
+    "bytes[4]": 34,
+    "bytes[5]": 99,
+    "bytes[6]": 206,
+    "bytes[7]": 36,
+    "bytes[8]": 113,
+    "bytes[9]": 153,
+    "bytes[10]": 116,
+    "bytes[11]": 176,
+    "bytes[12]": 69,
+    "bytes[13]": 226,
+    "bytes[14]": 120,
+    "bytes[15]": 147
+  },
+  "m_ClassName": "OverlayKillAnimation",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

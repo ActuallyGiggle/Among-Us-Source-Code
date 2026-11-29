@@ -1,0 +1,25 @@
+{
+  "m_Name": "LogoAnimFinish",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 197,
+    "bytes[1]": 34,
+    "bytes[2]": 192,
+    "bytes[3]": 221,
+    "bytes[4]": 106,
+    "bytes[5]": 214,
+    "bytes[6]": 222,
+    "bytes[7]": 72,
+    "bytes[8]": 75,
+    "bytes[9]": 30,
+    "bytes[10]": 154,
+    "bytes[11]": 216,
+    "bytes[12]": 134,
+    "bytes[13]": 112,
+    "bytes[14]": 34,
+    "bytes[15]": 137
+  },
+  "m_ClassName": "LogoAnimFinish",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayerCustomizationMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 120,
+    "bytes[1]": 208,
+    "bytes[2]": 45,
+    "bytes[3]": 187,
+    "bytes[4]": 80,
+    "bytes[5]": 12,
+    "bytes[6]": 146,
+    "bytes[7]": 116,
+    "bytes[8]": 79,
+    "bytes[9]": 156,
+    "bytes[10]": 135,
+    "bytes[11]": 118,
+    "bytes[12]": 144,
+    "bytes[13]": 10,
+    "bytes[14]": 107,
+    "bytes[15]": 1
+  },
+  "m_ClassName": "PlayerCustomizationMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

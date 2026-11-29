@@ -1,0 +1,17 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2872395110659206857
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8056979243315605364
+  },
+  "m_Name": "",
+  "RoomCollider": {
+    "m_FileID": 0,
+    "m_PathID": 4310020242261024871
+  },
+  "IgnoreImpostor": 0
+}

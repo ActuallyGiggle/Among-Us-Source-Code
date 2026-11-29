@@ -1,0 +1,126 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7021872618233492310
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7171544294564204773
+  },
+  "m_Name": "",
+  "SpritesToDesaturate": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 6200202671284553739
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2680782813423259988
+    }
+  ],
+  "StandardPresetButton": {
+    "m_FileID": 0,
+    "m_PathID": -5930785350970895656
+  },
+  "SecondPresetButton": {
+    "m_FileID": 0,
+    "m_PathID": -7575669392964786048
+  },
+  "GameOptionsMenu": {
+    "m_FileID": 0,
+    "m_PathID": -6996994893914224792
+  },
+  "StandardRulesSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1392224873575537684
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6200202671284553739
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4796384811040639345
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1541976719500207120
+    }
+  ],
+  "AlternateRulesSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3866334830227667266
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2680782813423259988
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4551475206661615216
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3916509033564632283
+    }
+  ],
+  "StandardRulesText": {
+    "m_FileID": 0,
+    "m_PathID": 1795100173397803711
+  },
+  "AlternateRulesText": {
+    "m_FileID": 0,
+    "m_PathID": 8748808443954643988
+  },
+  "PresetDescriptionText": {
+    "m_FileID": 0,
+    "m_PathID": 3071325905819576978
+  },
+  "ConfirmPresetPopUp": {
+    "m_FileID": 0,
+    "m_PathID": 5492758126150301007
+  },
+  "PresetConfirmButton": {
+    "m_FileID": 0,
+    "m_PathID": 1860700079955472213
+  },
+  "PresetCancelButtons": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5099266282401805161
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4094396892031791902
+    }
+  ],
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": 6323067610748825875
+  },
+  "DefaultButtonSelected": {
+    "m_FileID": 0,
+    "m_PathID": -5930785350970895656
+  },
+  "ControllerSelectable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5930785350970895656
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7575669392964786048
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  ]
+}

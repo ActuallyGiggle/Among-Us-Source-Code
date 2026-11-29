@@ -1,0 +1,25 @@
+{
+  "m_Name": "DialogueBox",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 245,
+    "bytes[1]": 151,
+    "bytes[2]": 176,
+    "bytes[3]": 125,
+    "bytes[4]": 58,
+    "bytes[5]": 156,
+    "bytes[6]": 68,
+    "bytes[7]": 30,
+    "bytes[8]": 116,
+    "bytes[9]": 118,
+    "bytes[10]": 19,
+    "bytes[11]": 231,
+    "bytes[12]": 88,
+    "bytes[13]": 223,
+    "bytes[14]": 80,
+    "bytes[15]": 232
+  },
+  "m_ClassName": "DialogueBox",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

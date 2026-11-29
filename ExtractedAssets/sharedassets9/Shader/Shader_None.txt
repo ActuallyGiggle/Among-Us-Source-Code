@@ -1,0 +1,31 @@
+//////////////////////////////////////////
+//
+// NOTE: This is *not* a valid shader file
+//
+///////////////////////////////////////////
+Shader "Unlit/SpeedLines" {
+Properties {
+
+_MainTex ("Texture", 2D) = "white" { }
+
+_BackgroungColor ("Background Color", Color) = (0,0,0,1)
+
+_BaseColor ("Base Color", Color) = (1,0,0,1)
+
+_LineColor ("Line Color", Color) = (0,0,1,1)
+
+_LineColor2 ("Line Color 2", Color) = (0,0,1,1)
+
+_AdditiveGradient ("AdditiveGradient", Color) = (0,0,0,0)
+
+_Speed ("Speed", Float) = -10.0
+
+}
+SubShader {
+ Tags { "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+ Pass {
+  Tags { "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+  GpuProgramID 47562
+}
+}
+}

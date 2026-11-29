@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "hat_mira_gemView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -2423664073468751365
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": -7547484046926916556
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -6601103220597496443
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 6111729173775649858
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "ChatModeToggle",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 166,
+    "bytes[1]": 16,
+    "bytes[2]": 173,
+    "bytes[3]": 49,
+    "bytes[4]": 130,
+    "bytes[5]": 63,
+    "bytes[6]": 86,
+    "bytes[7]": 84,
+    "bytes[8]": 115,
+    "bytes[9]": 139,
+    "bytes[10]": 235,
+    "bytes[11]": 182,
+    "bytes[12]": 92,
+    "bytes[13]": 14,
+    "bytes[14]": 18,
+    "bytes[15]": 2
+  },
+  "m_ClassName": "ChatModeToggle",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

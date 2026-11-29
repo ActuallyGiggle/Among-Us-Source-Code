@@ -1,0 +1,25 @@
+{
+  "m_Name": "AirshipGarbageGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 190,
+    "bytes[1]": 129,
+    "bytes[2]": 184,
+    "bytes[3]": 154,
+    "bytes[4]": 4,
+    "bytes[5]": 89,
+    "bytes[6]": 179,
+    "bytes[7]": 110,
+    "bytes[8]": 5,
+    "bytes[9]": 32,
+    "bytes[10]": 210,
+    "bytes[11]": 158,
+    "bytes[12]": 110,
+    "bytes[13]": 25,
+    "bytes[14]": 230,
+    "bytes[15]": 184
+  },
+  "m_ClassName": "AirshipGarbageGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

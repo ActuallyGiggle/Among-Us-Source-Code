@@ -1,0 +1,25 @@
+{
+  "m_Name": "NoisemakerRole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 121,
+    "bytes[1]": 64,
+    "bytes[2]": 41,
+    "bytes[3]": 20,
+    "bytes[4]": 160,
+    "bytes[5]": 140,
+    "bytes[6]": 160,
+    "bytes[7]": 164,
+    "bytes[8]": 2,
+    "bytes[9]": 135,
+    "bytes[10]": 93,
+    "bytes[11]": 124,
+    "bytes[12]": 226,
+    "bytes[13]": 178,
+    "bytes[14]": 213,
+    "bytes[15]": 230
+  },
+  "m_ClassName": "NoisemakerRole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

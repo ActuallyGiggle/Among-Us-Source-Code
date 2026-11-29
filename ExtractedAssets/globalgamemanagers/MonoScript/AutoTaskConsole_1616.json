@@ -1,0 +1,25 @@
+{
+  "m_Name": "AutoTaskConsole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 251,
+    "bytes[1]": 105,
+    "bytes[2]": 64,
+    "bytes[3]": 4,
+    "bytes[4]": 243,
+    "bytes[5]": 20,
+    "bytes[6]": 66,
+    "bytes[7]": 90,
+    "bytes[8]": 226,
+    "bytes[9]": 95,
+    "bytes[10]": 19,
+    "bytes[11]": 15,
+    "bytes[12]": 125,
+    "bytes[13]": 25,
+    "bytes[14]": 21,
+    "bytes[15]": 2
+  },
+  "m_ClassName": "AutoTaskConsole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

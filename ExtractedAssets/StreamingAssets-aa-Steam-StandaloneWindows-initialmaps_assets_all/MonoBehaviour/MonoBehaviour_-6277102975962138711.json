@@ -1,0 +1,83 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5487854987178315055
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2707008376500348870
+  },
+  "m_Name": "",
+  "alwaysDrawNormalPlayer": 1,
+  "uiPet": 1,
+  "zIndexSpacing": 9.99999993922529e-09,
+  "showColorBlindText": 0,
+  "bodySprites": [
+    {
+      "BodySprite": {
+        "m_FileID": 0,
+        "m_PathID": -227652187307720660
+      },
+      "LongModeParts": [],
+      "PettingHand": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "HandHat": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "GhostSprite": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "ExtraGhostSprites": [],
+      "Type": 0,
+      "flippedCosmeticOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "normalCosmeticOffset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    }
+  ],
+  "colorBlindText": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "hat": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "nameText": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "nameTextContainer": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "petParent": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "skin": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "visor": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "defaultHatVisorPosition": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "petHiddenByViper": 0
+}

@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Indie Cube 2023 - Undertale",
+  "ids": [
+    "hat_bone",
+    "hat_boneUndertale",
+    "hat_duck",
+    "hat_floweyBad",
+    "hat_floweyGood",
+    "hat_spear",
+    "hat_undyne",
+    "nameplate_fight",
+    "nameplate_flowers",
+    "pet_napstamate",
+    "skin_Papyrusskin",
+    "skin_Sanskin",
+    "skin_Undyneskin"
+  ],
+  "date": "2023-11-28-2"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "TransitionOpen",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 67,
+    "bytes[1]": 49,
+    "bytes[2]": 107,
+    "bytes[3]": 24,
+    "bytes[4]": 107,
+    "bytes[5]": 153,
+    "bytes[6]": 58,
+    "bytes[7]": 217,
+    "bytes[8]": 129,
+    "bytes[9]": 131,
+    "bytes[10]": 212,
+    "bytes[11]": 177,
+    "bytes[12]": 182,
+    "bytes[13]": 143,
+    "bytes[14]": 159,
+    "bytes[15]": 162
+  },
+  "m_ClassName": "TransitionOpen",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

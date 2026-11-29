@@ -1,0 +1,145 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5763629408516620435
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4004181705481479136
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "SliderOrder": [
+    19,
+    10,
+    14,
+    23,
+    21,
+    24,
+    6,
+    2
+  ],
+  "Sliders": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3490994908044011988
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4189240735153152783
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1682752142872501510
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5302435037393027266
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4849173352349110907
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3240773911485389711
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 905554077681029116
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1458571431781211066
+    }
+  ],
+  "Wires": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7306320549046931647
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1400600203690819620
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3989467079164584558
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6987444824330207709
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7927546393520795418
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3892673644140319407
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1915286715126105422
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3154192651065497118
+    }
+  ],
+  "Gauges": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2657812627060409139
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3633939830424061481
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 536304407637824286
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3043134512460648677
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1885993013497700971
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5644155897411135163
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1897492004806520951
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3203255000660744272
+    }
+  ],
+  "SliderY": {
+    "min": -2.0,
+    "max": -0.800000011920929
+  },
+  "glyphDisplay": {
+    "m_FileID": 0,
+    "m_PathID": 2167446761809822766
+  }
+}

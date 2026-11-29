@@ -1,0 +1,25 @@
+{
+  "m_Name": "AutoScroll",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 115,
+    "bytes[1]": 146,
+    "bytes[2]": 63,
+    "bytes[3]": 163,
+    "bytes[4]": 65,
+    "bytes[5]": 189,
+    "bytes[6]": 51,
+    "bytes[7]": 228,
+    "bytes[8]": 86,
+    "bytes[9]": 162,
+    "bytes[10]": 89,
+    "bytes[11]": 77,
+    "bytes[12]": 22,
+    "bytes[13]": 160,
+    "bytes[14]": 209,
+    "bytes[15]": 160
+  },
+  "m_ClassName": "AutoScroll",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "EditName",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 211,
+    "bytes[1]": 229,
+    "bytes[2]": 111,
+    "bytes[3]": 194,
+    "bytes[4]": 84,
+    "bytes[5]": 62,
+    "bytes[6]": 145,
+    "bytes[7]": 3,
+    "bytes[8]": 56,
+    "bytes[9]": 216,
+    "bytes[10]": 48,
+    "bytes[11]": 96,
+    "bytes[12]": 164,
+    "bytes[13]": 68,
+    "bytes[14]": 171,
+    "bytes[15]": 209
+  },
+  "m_ClassName": "EditName",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

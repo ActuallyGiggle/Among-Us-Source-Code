@@ -1,0 +1,25 @@
+{
+  "m_Name": "BugReportPopup",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 205,
+    "bytes[1]": 100,
+    "bytes[2]": 166,
+    "bytes[3]": 141,
+    "bytes[4]": 63,
+    "bytes[5]": 29,
+    "bytes[6]": 171,
+    "bytes[7]": 218,
+    "bytes[8]": 200,
+    "bytes[9]": 239,
+    "bytes[10]": 183,
+    "bytes[11]": 185,
+    "bytes[12]": 183,
+    "bytes[13]": 45,
+    "bytes[14]": 224,
+    "bytes[15]": 244
+  },
+  "m_ClassName": "BugReportPopup",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

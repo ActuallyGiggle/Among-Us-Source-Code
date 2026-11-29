@@ -1,0 +1,25 @@
+{
+  "m_Name": "CreateGameOptions",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 80,
+    "bytes[1]": 150,
+    "bytes[2]": 189,
+    "bytes[3]": 214,
+    "bytes[4]": 173,
+    "bytes[5]": 132,
+    "bytes[6]": 210,
+    "bytes[7]": 226,
+    "bytes[8]": 149,
+    "bytes[9]": 79,
+    "bytes[10]": 91,
+    "bytes[11]": 221,
+    "bytes[12]": 206,
+    "bytes[13]": 183,
+    "bytes[14]": 72,
+    "bytes[15]": 159
+  },
+  "m_ClassName": "CreateGameOptions",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

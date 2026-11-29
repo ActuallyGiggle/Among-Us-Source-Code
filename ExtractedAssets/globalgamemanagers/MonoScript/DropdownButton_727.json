@@ -1,0 +1,25 @@
+{
+  "m_Name": "DropdownButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 243,
+    "bytes[1]": 235,
+    "bytes[2]": 111,
+    "bytes[3]": 124,
+    "bytes[4]": 212,
+    "bytes[5]": 105,
+    "bytes[6]": 122,
+    "bytes[7]": 90,
+    "bytes[8]": 97,
+    "bytes[9]": 21,
+    "bytes[10]": 81,
+    "bytes[11]": 168,
+    "bytes[12]": 53,
+    "bytes[13]": 44,
+    "bytes[14]": 23,
+    "bytes[15]": 23
+  },
+  "m_ClassName": "DropdownButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "TouchJoystick",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 97,
+    "bytes[1]": 252,
+    "bytes[2]": 173,
+    "bytes[3]": 130,
+    "bytes[4]": 146,
+    "bytes[5]": 115,
+    "bytes[6]": 44,
+    "bytes[7]": 228,
+    "bytes[8]": 216,
+    "bytes[9]": 117,
+    "bytes[10]": 76,
+    "bytes[11]": 82,
+    "bytes[12]": 247,
+    "bytes[13]": 229,
+    "bytes[14]": 29,
+    "bytes[15]": 123
+  },
+  "m_ClassName": "TouchJoystick",
+  "m_Namespace": "Rewired.ComponentControls",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

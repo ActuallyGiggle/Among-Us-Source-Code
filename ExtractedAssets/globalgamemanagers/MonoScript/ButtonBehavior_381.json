@@ -1,0 +1,25 @@
+{
+  "m_Name": "ButtonBehavior",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 193,
+    "bytes[1]": 220,
+    "bytes[2]": 17,
+    "bytes[3]": 237,
+    "bytes[4]": 231,
+    "bytes[5]": 38,
+    "bytes[6]": 238,
+    "bytes[7]": 60,
+    "bytes[8]": 96,
+    "bytes[9]": 180,
+    "bytes[10]": 201,
+    "bytes[11]": 49,
+    "bytes[12]": 189,
+    "bytes[13]": 223,
+    "bytes[14]": 224,
+    "bytes[15]": 57
+  },
+  "m_ClassName": "ButtonBehavior",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

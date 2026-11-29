@@ -1,0 +1,18 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7586397936140597920
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4715950827966320390
+  },
+  "m_Name": "",
+  "rend": {
+    "m_FileID": 0,
+    "m_PathID": 7005968063253390187
+  },
+  "XRate": 0.15000000596046448,
+  "YRate": 0.10000000149011612
+}

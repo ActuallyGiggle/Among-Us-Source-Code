@@ -1,0 +1,132 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5783432882933309402
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1980028592724237343
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "Buttons": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -20276934195246386
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2912676103338715447
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5191855293942502357
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1276628198779746723
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -448723700302007308
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4929987218552860262
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7092187836285751359
+    }
+  ],
+  "Sparkles": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7846874566459823574
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4859443401852321746
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3657882387524503035
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5535291581074942607
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1379555420134883513
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3286276866424213103
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5314293771491825736
+    }
+  ],
+  "swipes": [],
+  "directions": [],
+  "swipesToClean": 6,
+  "rubSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1720805798007967870
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2369976701476304668
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3049284412257930516
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5459916229915487096
+    }
+  ],
+  "sparkleSound": {
+    "m_FileID": 0,
+    "m_PathID": 3439175802074962012
+  },
+  "cursorObject": {
+    "m_FileID": 0,
+    "m_PathID": 1568322882954801230
+  },
+  "handWipeObject": {
+    "m_FileID": 0,
+    "m_PathID": -9047582088335811865
+  },
+  "handSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7967562123413010033
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8441422197269481037
+    }
+  ],
+  "rubyCursorBounds": {
+    "m_FileID": 0,
+    "m_PathID": 5969169498564832715
+  }
+}

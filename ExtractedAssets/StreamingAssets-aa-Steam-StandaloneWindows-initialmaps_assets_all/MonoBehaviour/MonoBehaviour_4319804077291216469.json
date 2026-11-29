@@ -1,0 +1,81 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1012711051660048188
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 53984496130872217
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Needle": {
+    "m_FileID": 0,
+    "m_PathID": -796492051450815163
+  },
+  "Pipes": {
+    "m_FileID": 0,
+    "m_PathID": -6265474657359527019
+  },
+  "StickRange": {
+    "min": -0.8500000238418579,
+    "max": -0.4000000059604645
+  },
+  "Stick": {
+    "m_FileID": 0,
+    "m_PathID": 2000027434773043147
+  },
+  "Plunger": {
+    "m_FileID": 0,
+    "m_PathID": 7106802658905707907
+  },
+  "PlungerUp": {
+    "m_FileID": 0,
+    "m_PathID": 16393708323258057
+  },
+  "PlungerDown": {
+    "m_FileID": 0,
+    "m_PathID": 7566365312301062568
+  },
+  "lastY": 0.0,
+  "plungeScale": 0.25,
+  "flushSound": {
+    "m_FileID": 0,
+    "m_PathID": -1548886462650889352
+  },
+  "plungeSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4594802816764995957
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2242045092584060818
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6354042514702993782
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5971768551474974988
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1475522667169578985
+    }
+  ]
+}

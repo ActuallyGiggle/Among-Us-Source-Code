@@ -1,0 +1,25 @@
+{
+  "m_Name": "RecordsMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 23,
+    "bytes[1]": 46,
+    "bytes[2]": 149,
+    "bytes[3]": 121,
+    "bytes[4]": 150,
+    "bytes[5]": 31,
+    "bytes[6]": 175,
+    "bytes[7]": 178,
+    "bytes[8]": 232,
+    "bytes[9]": 243,
+    "bytes[10]": 224,
+    "bytes[11]": 27,
+    "bytes[12]": 179,
+    "bytes[13]": 55,
+    "bytes[14]": 135,
+    "bytes[15]": 117
+  },
+  "m_ClassName": "RecordsMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

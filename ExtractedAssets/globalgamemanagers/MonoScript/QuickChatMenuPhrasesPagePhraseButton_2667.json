@@ -1,0 +1,25 @@
+{
+  "m_Name": "QuickChatMenuPhrasesPagePhraseButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 58,
+    "bytes[1]": 85,
+    "bytes[2]": 87,
+    "bytes[3]": 7,
+    "bytes[4]": 91,
+    "bytes[5]": 125,
+    "bytes[6]": 150,
+    "bytes[7]": 135,
+    "bytes[8]": 5,
+    "bytes[9]": 84,
+    "bytes[10]": 224,
+    "bytes[11]": 69,
+    "bytes[12]": 165,
+    "bytes[13]": 156,
+    "bytes[14]": 174,
+    "bytes[15]": 68
+  },
+  "m_ClassName": "QuickChatMenuPhrasesPagePhraseButton",
+  "m_Namespace": "AmongUs.QuickChat",
+  "m_AssemblyName": "Assembly-CSharp"
+}

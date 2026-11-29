@@ -1,0 +1,25 @@
+{
+  "m_Name": "UnityUIDefaultControllerElementGlyphSettings",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 86,
+    "bytes[1]": 130,
+    "bytes[2]": 38,
+    "bytes[3]": 61,
+    "bytes[4]": 75,
+    "bytes[5]": 250,
+    "bytes[6]": 217,
+    "bytes[7]": 54,
+    "bytes[8]": 184,
+    "bytes[9]": 233,
+    "bytes[10]": 185,
+    "bytes[11]": 18,
+    "bytes[12]": 39,
+    "bytes[13]": 7,
+    "bytes[14]": 253,
+    "bytes[15]": 164
+  },
+  "m_ClassName": "UnityUIDefaultControllerElementGlyphSettings",
+  "m_Namespace": "Rewired.Glyphs.UnityUI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "NoShadowBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 100,
+    "bytes[1]": 66,
+    "bytes[2]": 174,
+    "bytes[3]": 138,
+    "bytes[4]": 193,
+    "bytes[5]": 240,
+    "bytes[6]": 49,
+    "bytes[7]": 82,
+    "bytes[8]": 127,
+    "bytes[9]": 238,
+    "bytes[10]": 84,
+    "bytes[11]": 72,
+    "bytes[12]": 74,
+    "bytes[13]": 142,
+    "bytes[14]": 227,
+    "bytes[15]": 212
+  },
+  "m_ClassName": "NoShadowBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

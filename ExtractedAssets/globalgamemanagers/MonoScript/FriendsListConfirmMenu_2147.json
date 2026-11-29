@@ -1,0 +1,25 @@
+{
+  "m_Name": "FriendsListConfirmMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 184,
+    "bytes[1]": 135,
+    "bytes[2]": 246,
+    "bytes[3]": 99,
+    "bytes[4]": 213,
+    "bytes[5]": 218,
+    "bytes[6]": 110,
+    "bytes[7]": 98,
+    "bytes[8]": 25,
+    "bytes[9]": 175,
+    "bytes[10]": 186,
+    "bytes[11]": 188,
+    "bytes[12]": 198,
+    "bytes[13]": 198,
+    "bytes[14]": 119,
+    "bytes[15]": 25
+  },
+  "m_ClassName": "FriendsListConfirmMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

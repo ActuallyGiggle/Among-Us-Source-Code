@@ -1,0 +1,25 @@
+{
+  "m_Name": "EndGameNavigation",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 176,
+    "bytes[1]": 155,
+    "bytes[2]": 186,
+    "bytes[3]": 209,
+    "bytes[4]": 40,
+    "bytes[5]": 193,
+    "bytes[6]": 227,
+    "bytes[7]": 116,
+    "bytes[8]": 203,
+    "bytes[9]": 107,
+    "bytes[10]": 141,
+    "bytes[11]": 71,
+    "bytes[12]": 132,
+    "bytes[13]": 235,
+    "bytes[14]": 247,
+    "bytes[15]": 237
+  },
+  "m_ClassName": "EndGameNavigation",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

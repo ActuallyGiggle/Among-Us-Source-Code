@@ -1,0 +1,25 @@
+{
+  "m_Name": "SplashManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 52,
+    "bytes[1]": 111,
+    "bytes[2]": 8,
+    "bytes[3]": 57,
+    "bytes[4]": 95,
+    "bytes[5]": 190,
+    "bytes[6]": 149,
+    "bytes[7]": 248,
+    "bytes[8]": 120,
+    "bytes[9]": 136,
+    "bytes[10]": 41,
+    "bytes[11]": 81,
+    "bytes[12]": 157,
+    "bytes[13]": 139,
+    "bytes[14]": 136,
+    "bytes[15]": 32
+  },
+  "m_ClassName": "SplashManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

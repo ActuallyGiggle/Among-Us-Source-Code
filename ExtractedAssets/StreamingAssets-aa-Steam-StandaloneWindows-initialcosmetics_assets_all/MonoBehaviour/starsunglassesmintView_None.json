@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "starsunglassesmintView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -4754783869038849822
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 2735306438846362787
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 2375208916996965370
+    },
+    "MatchPlayerColor": 0
+}

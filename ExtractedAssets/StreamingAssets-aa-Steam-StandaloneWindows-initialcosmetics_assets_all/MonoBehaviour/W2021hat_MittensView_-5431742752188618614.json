@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "W2021hat_MittensView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": 5531372921252716512
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": -550479733402617898
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 4853764342929999575
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 6654089650052564649
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

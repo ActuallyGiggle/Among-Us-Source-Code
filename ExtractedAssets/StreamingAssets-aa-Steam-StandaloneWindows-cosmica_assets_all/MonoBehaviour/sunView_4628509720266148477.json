@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "sunView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -3929678524604056344
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -1609190304665947458
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": -4550062244545366055
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

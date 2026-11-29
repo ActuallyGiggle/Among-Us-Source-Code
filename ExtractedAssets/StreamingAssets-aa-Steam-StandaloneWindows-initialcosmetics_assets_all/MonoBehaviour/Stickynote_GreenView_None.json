@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "Stickynote_GreenView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 5218177650273526818
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 5652653518003820898
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 7469648001613937950
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 6697094740870628257
+    },
+    "MatchPlayerColor": 0
+}

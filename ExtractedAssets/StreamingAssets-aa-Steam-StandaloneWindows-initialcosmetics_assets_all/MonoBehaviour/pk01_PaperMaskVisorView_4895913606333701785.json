@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "pk01_PaperMaskVisorView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -6193477527293906127
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": -4153274007960183150
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 7162833920811510521
+  },
+  "MatchPlayerColor": 0
+}

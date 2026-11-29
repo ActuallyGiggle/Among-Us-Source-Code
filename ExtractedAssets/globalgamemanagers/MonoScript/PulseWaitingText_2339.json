@@ -1,0 +1,25 @@
+{
+  "m_Name": "PulseWaitingText",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 184,
+    "bytes[1]": 18,
+    "bytes[2]": 85,
+    "bytes[3]": 28,
+    "bytes[4]": 64,
+    "bytes[5]": 7,
+    "bytes[6]": 221,
+    "bytes[7]": 159,
+    "bytes[8]": 129,
+    "bytes[9]": 112,
+    "bytes[10]": 92,
+    "bytes[11]": 197,
+    "bytes[12]": 155,
+    "bytes[13]": 150,
+    "bytes[14]": 164,
+    "bytes[15]": 54
+  },
+  "m_ClassName": "PulseWaitingText",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "LanguageSetter",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 59,
+    "bytes[1]": 147,
+    "bytes[2]": 239,
+    "bytes[3]": 60,
+    "bytes[4]": 64,
+    "bytes[5]": 139,
+    "bytes[6]": 99,
+    "bytes[7]": 165,
+    "bytes[8]": 215,
+    "bytes[9]": 188,
+    "bytes[10]": 129,
+    "bytes[11]": 205,
+    "bytes[12]": 116,
+    "bytes[13]": 10,
+    "bytes[14]": 130,
+    "bytes[15]": 185
+  },
+  "m_ClassName": "LanguageSetter",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

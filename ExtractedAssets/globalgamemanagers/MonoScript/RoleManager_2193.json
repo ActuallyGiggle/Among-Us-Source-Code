@@ -1,0 +1,25 @@
+{
+  "m_Name": "RoleManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 143,
+    "bytes[1]": 69,
+    "bytes[2]": 93,
+    "bytes[3]": 59,
+    "bytes[4]": 91,
+    "bytes[5]": 153,
+    "bytes[6]": 16,
+    "bytes[7]": 54,
+    "bytes[8]": 106,
+    "bytes[9]": 107,
+    "bytes[10]": 146,
+    "bytes[11]": 194,
+    "bytes[12]": 126,
+    "bytes[13]": 21,
+    "bytes[14]": 133,
+    "bytes[15]": 146
+  },
+  "m_ClassName": "RoleManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

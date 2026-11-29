@@ -1,0 +1,25 @@
+{
+  "m_Name": "CanvasScalerFitter",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 24,
+    "bytes[1]": 58,
+    "bytes[2]": 100,
+    "bytes[3]": 64,
+    "bytes[4]": 168,
+    "bytes[5]": 159,
+    "bytes[6]": 182,
+    "bytes[7]": 239,
+    "bytes[8]": 240,
+    "bytes[9]": 254,
+    "bytes[10]": 241,
+    "bytes[11]": 12,
+    "bytes[12]": 20,
+    "bytes[13]": 161,
+    "bytes[14]": 107,
+    "bytes[15]": 102
+  },
+  "m_ClassName": "CanvasScalerFitter",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

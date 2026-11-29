@@ -1,0 +1,25 @@
+{
+  "m_Name": "SpecialInputHandler",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 95,
+    "bytes[1]": 10,
+    "bytes[2]": 60,
+    "bytes[3]": 20,
+    "bytes[4]": 158,
+    "bytes[5]": 147,
+    "bytes[6]": 131,
+    "bytes[7]": 255,
+    "bytes[8]": 60,
+    "bytes[9]": 121,
+    "bytes[10]": 229,
+    "bytes[11]": 193,
+    "bytes[12]": 74,
+    "bytes[13]": 2,
+    "bytes[14]": 159,
+    "bytes[15]": 55
+  },
+  "m_ClassName": "SpecialInputHandler",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

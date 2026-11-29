@@ -1,0 +1,25 @@
+{
+  "m_Name": "MushroomMixupPlayerAnimation",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 246,
+    "bytes[1]": 197,
+    "bytes[2]": 214,
+    "bytes[3]": 110,
+    "bytes[4]": 172,
+    "bytes[5]": 127,
+    "bytes[6]": 229,
+    "bytes[7]": 164,
+    "bytes[8]": 8,
+    "bytes[9]": 87,
+    "bytes[10]": 2,
+    "bytes[11]": 214,
+    "bytes[12]": 142,
+    "bytes[13]": 8,
+    "bytes[14]": 29,
+    "bytes[15]": 100
+  },
+  "m_ClassName": "MushroomMixupPlayerAnimation",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

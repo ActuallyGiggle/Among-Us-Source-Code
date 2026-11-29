@@ -1,0 +1,25 @@
+{
+  "m_Name": "PreviewViewData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 143,
+    "bytes[1]": 23,
+    "bytes[2]": 161,
+    "bytes[3]": 67,
+    "bytes[4]": 221,
+    "bytes[5]": 83,
+    "bytes[6]": 116,
+    "bytes[7]": 115,
+    "bytes[8]": 109,
+    "bytes[9]": 69,
+    "bytes[10]": 99,
+    "bytes[11]": 178,
+    "bytes[12]": 248,
+    "bytes[13]": 147,
+    "bytes[14]": 213,
+    "bytes[15]": 55
+  },
+  "m_ClassName": "PreviewViewData",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "UserDataStore_PlayerPrefs",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 12,
+    "bytes[1]": 24,
+    "bytes[2]": 99,
+    "bytes[3]": 213,
+    "bytes[4]": 25,
+    "bytes[5]": 93,
+    "bytes[6]": 196,
+    "bytes[7]": 226,
+    "bytes[8]": 24,
+    "bytes[9]": 197,
+    "bytes[10]": 107,
+    "bytes[11]": 218,
+    "bytes[12]": 73,
+    "bytes[13]": 124,
+    "bytes[14]": 15,
+    "bytes[15]": 190
+  },
+  "m_ClassName": "UserDataStore_PlayerPrefs",
+  "m_Namespace": "Rewired.Data",
+  "m_AssemblyName": "Assembly-CSharp"
+}

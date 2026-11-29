@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -615450347769531153
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2886125388273658004
+  },
+  "m_Name": "",
+  "coll": {
+    "m_FileID": 0,
+    "m_PathID": -6740048441958828436
+  },
+  "isMushroom": 0,
+  "distanceAboveJar": 1.7000000476837158,
+  "pickUpSfx": {
+    "m_FileID": 0,
+    "m_PathID": 8565434043892312073
+  },
+  "placeCorrectSfx": {
+    "m_FileID": 0,
+    "m_PathID": 4203045451171012404
+  }
+}

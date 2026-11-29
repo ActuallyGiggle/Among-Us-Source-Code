@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeleteAccountPopupBox",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 13,
+    "bytes[1]": 83,
+    "bytes[2]": 91,
+    "bytes[3]": 167,
+    "bytes[4]": 111,
+    "bytes[5]": 55,
+    "bytes[6]": 223,
+    "bytes[7]": 254,
+    "bytes[8]": 54,
+    "bytes[9]": 126,
+    "bytes[10]": 21,
+    "bytes[11]": 219,
+    "bytes[12]": 155,
+    "bytes[13]": 242,
+    "bytes[14]": 112,
+    "bytes[15]": 187
+  },
+  "m_ClassName": "DeleteAccountPopupBox",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

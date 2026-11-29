@@ -1,0 +1,25 @@
+{
+  "m_Name": "AirshipAuthGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 65,
+    "bytes[1]": 110,
+    "bytes[2]": 18,
+    "bytes[3]": 213,
+    "bytes[4]": 108,
+    "bytes[5]": 115,
+    "bytes[6]": 195,
+    "bytes[7]": 131,
+    "bytes[8]": 144,
+    "bytes[9]": 195,
+    "bytes[10]": 36,
+    "bytes[11]": 240,
+    "bytes[12]": 48,
+    "bytes[13]": 98,
+    "bytes[14]": 214,
+    "bytes[15]": 74
+  },
+  "m_ClassName": "AirshipAuthGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

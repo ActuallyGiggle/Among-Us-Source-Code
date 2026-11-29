@@ -1,0 +1,25 @@
+{
+  "m_Name": "UpdateGuardianEmail",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 217,
+    "bytes[1]": 136,
+    "bytes[2]": 168,
+    "bytes[3]": 170,
+    "bytes[4]": 237,
+    "bytes[5]": 48,
+    "bytes[6]": 201,
+    "bytes[7]": 245,
+    "bytes[8]": 86,
+    "bytes[9]": 117,
+    "bytes[10]": 88,
+    "bytes[11]": 19,
+    "bytes[12]": 99,
+    "bytes[13]": 184,
+    "bytes[14]": 83,
+    "bytes[15]": 74
+  },
+  "m_ClassName": "UpdateGuardianEmail",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

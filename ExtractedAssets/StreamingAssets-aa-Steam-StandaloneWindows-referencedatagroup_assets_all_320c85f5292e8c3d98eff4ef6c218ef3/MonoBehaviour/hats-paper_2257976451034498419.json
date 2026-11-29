@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7704424156806447227
+  },
+  "m_Name": "hats-paper",
+  "ids": [
+    "hat_paperhat",
+    "hat_Paperhat_Pink",
+    "hat_Paperhat_Yellow",
+    "hat_Paperhat_Lightblue",
+    "hat_Paperhat_Cyan",
+    "hat_Paperhat_Blue",
+    "hat_Paperhat_Black"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "visors-dum",
+    "ids": [
+        "visor_pk01_DumStickerVisor",
+        "visor_Stickynote_Purple",
+        "visor_Stickynote_Cyan",
+        "visor_Stickynote_Green",
+        "visor_Stickynote_Orange",
+        "visor_Stickynote_Pink"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "ScreenShake",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 200,
+    "bytes[1]": 144,
+    "bytes[2]": 158,
+    "bytes[3]": 72,
+    "bytes[4]": 19,
+    "bytes[5]": 86,
+    "bytes[6]": 5,
+    "bytes[7]": 204,
+    "bytes[8]": 153,
+    "bytes[9]": 49,
+    "bytes[10]": 125,
+    "bytes[11]": 209,
+    "bytes[12]": 30,
+    "bytes[13]": 223,
+    "bytes[14]": 127,
+    "bytes[15]": 68
+  },
+  "m_ClassName": "ScreenShake",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

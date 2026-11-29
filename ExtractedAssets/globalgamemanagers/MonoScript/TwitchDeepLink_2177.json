@@ -1,0 +1,25 @@
+{
+  "m_Name": "TwitchDeepLink",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 58,
+    "bytes[1]": 93,
+    "bytes[2]": 64,
+    "bytes[3]": 70,
+    "bytes[4]": 105,
+    "bytes[5]": 185,
+    "bytes[6]": 162,
+    "bytes[7]": 33,
+    "bytes[8]": 224,
+    "bytes[9]": 207,
+    "bytes[10]": 221,
+    "bytes[11]": 135,
+    "bytes[12]": 14,
+    "bytes[13]": 202,
+    "bytes[14]": 98,
+    "bytes[15]": 119
+  },
+  "m_ClassName": "TwitchDeepLink",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

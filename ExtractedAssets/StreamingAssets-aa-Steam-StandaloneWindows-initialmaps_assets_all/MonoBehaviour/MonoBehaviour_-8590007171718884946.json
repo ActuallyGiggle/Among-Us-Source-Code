@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4021423587670807518
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8106065560186347883
+  },
+  "m_Name": "",
+  "button": {
+    "m_FileID": 0,
+    "m_PathID": -3673662342467439825
+  },
+  "collectSfx": {
+    "m_FileID": 0,
+    "m_PathID": -847913223398159794
+  }
+}

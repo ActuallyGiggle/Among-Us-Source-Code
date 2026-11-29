@@ -1,0 +1,61 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3029527464149414121
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1994280612729552667
+  },
+  "m_Name": "",
+  "ColorTabPrefab": {
+    "m_FileID": 0,
+    "m_PathID": 145500967200828336
+  },
+  "PlayerPreview": {
+    "m_FileID": 0,
+    "m_PathID": 2724799116020236121
+  },
+  "XRange": {
+    "min": 1.5,
+    "max": 3.0
+  },
+  "YStart": -1.600000023841858,
+  "YOffset": 1.7999999523162842,
+  "NumPerRow": 1,
+  "scroller": {
+    "m_FileID": 0,
+    "m_PathID": 6589614372990707186
+  },
+  "ColorChips": [],
+  "ignoreLongMode": 0,
+  "cosmicubeMenu": {
+    "m_FileID": 0,
+    "m_PathID": 7604139135083788038
+  },
+  "viewButton": {
+    "m_FileID": 0,
+    "m_PathID": -5383504934197474966
+  },
+  "activateButton": {
+    "m_FileID": 0,
+    "m_PathID": 765483414595499327
+  },
+  "activateText": {
+    "m_FileID": 0,
+    "m_PathID": -3718428321817599475
+  },
+  "itemName": {
+    "m_FileID": 0,
+    "m_PathID": 6446492329469183456
+  },
+  "podIcon": {
+    "m_FileID": 0,
+    "m_PathID": -3505068746920829759
+  },
+  "maskArea": {
+    "m_FileID": 0,
+    "m_PathID": -3781519204036725240
+  }
+}

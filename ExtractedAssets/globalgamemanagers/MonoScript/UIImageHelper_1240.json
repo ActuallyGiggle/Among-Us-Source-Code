@@ -1,0 +1,25 @@
+{
+  "m_Name": "UIImageHelper",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 149,
+    "bytes[1]": 232,
+    "bytes[2]": 94,
+    "bytes[3]": 114,
+    "bytes[4]": 16,
+    "bytes[5]": 62,
+    "bytes[6]": 160,
+    "bytes[7]": 183,
+    "bytes[8]": 96,
+    "bytes[9]": 189,
+    "bytes[10]": 153,
+    "bytes[11]": 232,
+    "bytes[12]": 255,
+    "bytes[13]": 171,
+    "bytes[14]": 147,
+    "bytes[15]": 194
+  },
+  "m_ClassName": "UIImageHelper",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

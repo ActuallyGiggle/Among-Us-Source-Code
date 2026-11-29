@@ -1,0 +1,25 @@
+{
+  "m_Name": "TwitterLink",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 221,
+    "bytes[1]": 161,
+    "bytes[2]": 175,
+    "bytes[3]": 20,
+    "bytes[4]": 200,
+    "bytes[5]": 49,
+    "bytes[6]": 225,
+    "bytes[7]": 121,
+    "bytes[8]": 93,
+    "bytes[9]": 101,
+    "bytes[10]": 100,
+    "bytes[11]": 255,
+    "bytes[12]": 10,
+    "bytes[13]": 204,
+    "bytes[14]": 5,
+    "bytes[15]": 199
+  },
+  "m_ClassName": "TwitterLink",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

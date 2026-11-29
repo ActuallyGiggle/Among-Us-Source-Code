@@ -1,0 +1,25 @@
+{
+  "m_Name": "ScientistRole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 226,
+    "bytes[1]": 151,
+    "bytes[2]": 59,
+    "bytes[3]": 194,
+    "bytes[4]": 22,
+    "bytes[5]": 111,
+    "bytes[6]": 139,
+    "bytes[7]": 87,
+    "bytes[8]": 237,
+    "bytes[9]": 237,
+    "bytes[10]": 190,
+    "bytes[11]": 16,
+    "bytes[12]": 110,
+    "bytes[13]": 104,
+    "bytes[14]": 36,
+    "bytes[15]": 118
+  },
+  "m_ClassName": "ScientistRole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

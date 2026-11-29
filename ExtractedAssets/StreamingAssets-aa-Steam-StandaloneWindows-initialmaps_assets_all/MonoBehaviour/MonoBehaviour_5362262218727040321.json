@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8611301515108690812
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 152714964228771535
+  },
+  "m_Name": "",
+  "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 5116650111730239120
+  },
+  "ren": {
+    "m_FileID": 0,
+    "m_PathID": 1384555935392367905
+  }
+}

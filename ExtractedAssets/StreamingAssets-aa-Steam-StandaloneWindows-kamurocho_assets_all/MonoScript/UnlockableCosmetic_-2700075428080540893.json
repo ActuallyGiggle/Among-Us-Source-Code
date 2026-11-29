@@ -1,0 +1,25 @@
+{
+  "m_Name": "UnlockableCosmetic",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 58,
+    "bytes[1]": 199,
+    "bytes[2]": 177,
+    "bytes[3]": 143,
+    "bytes[4]": 49,
+    "bytes[5]": 65,
+    "bytes[6]": 190,
+    "bytes[7]": 31,
+    "bytes[8]": 75,
+    "bytes[9]": 102,
+    "bytes[10]": 73,
+    "bytes[11]": 178,
+    "bytes[12]": 21,
+    "bytes[13]": 110,
+    "bytes[14]": 91,
+    "bytes[15]": 147
+  },
+  "m_ClassName": "UnlockableCosmetic",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "SaveDataInitialization",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 160,
+    "bytes[1]": 89,
+    "bytes[2]": 135,
+    "bytes[3]": 2,
+    "bytes[4]": 94,
+    "bytes[5]": 21,
+    "bytes[6]": 222,
+    "bytes[7]": 184,
+    "bytes[8]": 217,
+    "bytes[9]": 163,
+    "bytes[10]": 136,
+    "bytes[11]": 45,
+    "bytes[12]": 37,
+    "bytes[13]": 28,
+    "bytes[14]": 231,
+    "bytes[15]": 107
+  },
+  "m_ClassName": "SaveDataInitialization",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

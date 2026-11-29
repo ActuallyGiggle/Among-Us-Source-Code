@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "starStickersView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -1693079908189188249
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 8966478210648467964
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 8524418908180478543
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 6281162373122395917
+    },
+    "MatchPlayerColor": 0
+}

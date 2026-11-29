@@ -1,0 +1,25 @@
+{
+  "m_Name": "StatsPopup",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 31,
+    "bytes[1]": 223,
+    "bytes[2]": 197,
+    "bytes[3]": 22,
+    "bytes[4]": 92,
+    "bytes[5]": 120,
+    "bytes[6]": 92,
+    "bytes[7]": 29,
+    "bytes[8]": 74,
+    "bytes[9]": 25,
+    "bytes[10]": 1,
+    "bytes[11]": 195,
+    "bytes[12]": 155,
+    "bytes[13]": 200,
+    "bytes[14]": 239,
+    "bytes[15]": 5
+  },
+  "m_ClassName": "StatsPopup",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

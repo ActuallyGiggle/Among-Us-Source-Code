@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2044026483182028196
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4486307472961038082
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "PathText": {
+    "m_FileID": 0,
+    "m_PathID": -4506132160274986020
+  },
+  "RootFolderPrefab": {
+    "m_FileID": 0,
+    "m_PathID": 9213249744992735997
+  },
+  "TaskPrefab": {
+    "m_FileID": 0,
+    "m_PathID": -4676118802029282917
+  },
+  "TaskParent": {
+    "m_FileID": 0,
+    "m_PathID": 3100364909649372154
+  },
+  "Hierarchy": [],
+  "ActiveItems": [],
+  "RoleButton": {
+    "m_FileID": 0,
+    "m_PathID": -684307131489349559
+  },
+  "folderWidth": 1.149999976158142,
+  "fileWidth": 1.149999976158142,
+  "lineWidth": 6.0,
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": 7150236005069220551
+  },
+  "FolderBackButton": {
+    "m_FileID": 0,
+    "m_PathID": 3913052442583234580
+  },
+  "ControllerSelectable": []
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "VerticalGauge",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 249,
+    "bytes[1]": 79,
+    "bytes[2]": 51,
+    "bytes[3]": 81,
+    "bytes[4]": 236,
+    "bytes[5]": 15,
+    "bytes[6]": 75,
+    "bytes[7]": 110,
+    "bytes[8]": 22,
+    "bytes[9]": 180,
+    "bytes[10]": 244,
+    "bytes[11]": 237,
+    "bytes[12]": 61,
+    "bytes[13]": 244,
+    "bytes[14]": 32,
+    "bytes[15]": 44
+  },
+  "m_ClassName": "VerticalGauge",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

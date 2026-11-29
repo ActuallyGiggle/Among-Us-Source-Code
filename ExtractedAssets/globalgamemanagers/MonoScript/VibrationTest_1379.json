@@ -1,0 +1,25 @@
+{
+  "m_Name": "VibrationTest",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 179,
+    "bytes[1]": 2,
+    "bytes[2]": 90,
+    "bytes[3]": 182,
+    "bytes[4]": 30,
+    "bytes[5]": 26,
+    "bytes[6]": 191,
+    "bytes[7]": 94,
+    "bytes[8]": 10,
+    "bytes[9]": 150,
+    "bytes[10]": 150,
+    "bytes[11]": 94,
+    "bytes[12]": 2,
+    "bytes[13]": 127,
+    "bytes[14]": 19,
+    "bytes[15]": 160
+  },
+  "m_ClassName": "VibrationTest",
+  "m_Namespace": "Rewired.Demos.CustomPlatform",
+  "m_AssemblyName": "Assembly-CSharp"
+}

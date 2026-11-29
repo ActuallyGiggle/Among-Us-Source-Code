@@ -1,0 +1,25 @@
+{
+  "m_Name": "RewiredEventSystem",
+  "m_ExecutionOrder": -1000,
+  "m_PropertiesHash": {
+    "bytes[0]": 229,
+    "bytes[1]": 136,
+    "bytes[2]": 113,
+    "bytes[3]": 24,
+    "bytes[4]": 214,
+    "bytes[5]": 86,
+    "bytes[6]": 179,
+    "bytes[7]": 190,
+    "bytes[8]": 194,
+    "bytes[9]": 253,
+    "bytes[10]": 139,
+    "bytes[11]": 105,
+    "bytes[12]": 30,
+    "bytes[13]": 143,
+    "bytes[14]": 5,
+    "bytes[15]": 54
+  },
+  "m_ClassName": "RewiredEventSystem",
+  "m_Namespace": "Rewired.Integration.UnityUI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "MapDecor",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 30,
+    "bytes[1]": 113,
+    "bytes[2]": 136,
+    "bytes[3]": 144,
+    "bytes[4]": 225,
+    "bytes[5]": 207,
+    "bytes[6]": 241,
+    "bytes[7]": 3,
+    "bytes[8]": 98,
+    "bytes[9]": 32,
+    "bytes[10]": 142,
+    "bytes[11]": 199,
+    "bytes[12]": 162,
+    "bytes[13]": 108,
+    "bytes[14]": 70,
+    "bytes[15]": 215
+  },
+  "m_ClassName": "MapDecor",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

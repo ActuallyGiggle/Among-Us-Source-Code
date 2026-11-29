@@ -1,0 +1,25 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6622783762745689539
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1977279172369337205
+  },
+  "m_Name": "",
+  "NumPoints": 128,
+  "Width": {
+    "min": -0.15000000596046448,
+    "max": 0.15000000596046448
+  },
+  "Height": {
+    "min": 0.0,
+    "max": 1.350000023841858
+  },
+  "Duration": 4.0,
+  "Offset": 25,
+  "beats": 8,
+  "beatPadding": 7
+}

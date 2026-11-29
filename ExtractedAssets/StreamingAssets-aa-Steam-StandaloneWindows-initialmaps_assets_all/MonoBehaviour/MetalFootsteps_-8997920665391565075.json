@@ -1,0 +1,46 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 784456856049889669
+  },
+  "m_Name": "MetalFootsteps",
+  "Clips": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 724172939219560048
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9035383371151856547
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6576203295388206158
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6822507631175896994
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7773116069534756859
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4098825419628433869
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5707011112533339595
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2061800654415020114
+    }
+  ]
+}

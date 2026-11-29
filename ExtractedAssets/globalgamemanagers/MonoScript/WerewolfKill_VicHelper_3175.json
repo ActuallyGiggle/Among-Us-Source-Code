@@ -1,0 +1,25 @@
+{
+  "m_Name": "WerewolfKill_VicHelper",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 200,
+    "bytes[1]": 228,
+    "bytes[2]": 19,
+    "bytes[3]": 86,
+    "bytes[4]": 13,
+    "bytes[5]": 104,
+    "bytes[6]": 176,
+    "bytes[7]": 91,
+    "bytes[8]": 225,
+    "bytes[9]": 112,
+    "bytes[10]": 151,
+    "bytes[11]": 250,
+    "bytes[12]": 96,
+    "bytes[13]": 98,
+    "bytes[14]": 62,
+    "bytes[15]": 42
+  },
+  "m_ClassName": "WerewolfKill_VicHelper",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

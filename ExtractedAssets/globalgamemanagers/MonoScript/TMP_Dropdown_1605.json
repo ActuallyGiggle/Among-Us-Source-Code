@@ -1,0 +1,25 @@
+{
+  "m_Name": "TMP_Dropdown",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 82,
+    "bytes[1]": 219,
+    "bytes[2]": 72,
+    "bytes[3]": 227,
+    "bytes[4]": 190,
+    "bytes[5]": 10,
+    "bytes[6]": 43,
+    "bytes[7]": 79,
+    "bytes[8]": 139,
+    "bytes[9]": 6,
+    "bytes[10]": 249,
+    "bytes[11]": 24,
+    "bytes[12]": 253,
+    "bytes[13]": 30,
+    "bytes[14]": 191,
+    "bytes[15]": 188
+  },
+  "m_ClassName": "TMP_Dropdown",
+  "m_Namespace": "TMPro",
+  "m_AssemblyName": "Unity.TextMeshPro"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "PingBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 2,
+    "bytes[1]": 50,
+    "bytes[2]": 80,
+    "bytes[3]": 209,
+    "bytes[4]": 34,
+    "bytes[5]": 184,
+    "bytes[6]": 11,
+    "bytes[7]": 251,
+    "bytes[8]": 218,
+    "bytes[9]": 102,
+    "bytes[10]": 4,
+    "bytes[11]": 99,
+    "bytes[12]": 17,
+    "bytes[13]": 8,
+    "bytes[14]": 242,
+    "bytes[15]": 6
+  },
+  "m_ClassName": "PingBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlainDoor",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 19,
+    "bytes[1]": 215,
+    "bytes[2]": 158,
+    "bytes[3]": 35,
+    "bytes[4]": 232,
+    "bytes[5]": 180,
+    "bytes[6]": 210,
+    "bytes[7]": 249,
+    "bytes[8]": 89,
+    "bytes[9]": 26,
+    "bytes[10]": 68,
+    "bytes[11]": 4,
+    "bytes[12]": 247,
+    "bytes[13]": 183,
+    "bytes[14]": 106,
+    "bytes[15]": 158
+  },
+  "m_ClassName": "PlainDoor",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

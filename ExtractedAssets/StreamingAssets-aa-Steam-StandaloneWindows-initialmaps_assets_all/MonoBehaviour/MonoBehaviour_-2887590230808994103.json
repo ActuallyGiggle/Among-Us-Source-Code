@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -867279639176993290
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6224341071063622166
+  },
+  "m_Name": "",
+  "content": {
+    "m_FileID": 0,
+    "m_PathID": 3771084800935259774
+  },
+  "parallaxRoot": {
+    "m_FileID": 0,
+    "m_PathID": 7183940006384926718
+  },
+  "parallaxMultiplier": {
+    "x": 0.4000000059604645,
+    "y": 0.4000000059604645
+  }
+}

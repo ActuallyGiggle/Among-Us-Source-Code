@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "cinderellaBandanaView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -1036402364697798702
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": -2283891019627094933
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": -6507059636855590847
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": 891717872115512037
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 8884079419656269579
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": -9173883783426818452
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

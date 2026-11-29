@@ -1,0 +1,25 @@
+{
+  "m_Name": "LightSource",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 74,
+    "bytes[1]": 166,
+    "bytes[2]": 137,
+    "bytes[3]": 160,
+    "bytes[4]": 139,
+    "bytes[5]": 25,
+    "bytes[6]": 222,
+    "bytes[7]": 49,
+    "bytes[8]": 59,
+    "bytes[9]": 16,
+    "bytes[10]": 170,
+    "bytes[11]": 223,
+    "bytes[12]": 64,
+    "bytes[13]": 205,
+    "bytes[14]": 66,
+    "bytes[15]": 122
+  },
+  "m_ClassName": "LightSource",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2551649573969778981
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8393992460704101073
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "pickUpAnalogThresshold": 0.949999988079071,
+  "stuckFrisbee": {
+    "m_FileID": 0,
+    "m_PathID": -6418261614716130592
+  },
+  "throwableFrisbee": {
+    "m_FileID": 0,
+    "m_PathID": 6012893717316229409
+  },
+  "sparkle": {
+    "m_FileID": 0,
+    "m_PathID": -6697190462288935932
+  },
+  "throwControllerGlyph": {
+    "m_FileID": 0,
+    "m_PathID": 4449097929721917718
+  },
+  "totalSeconds": 0.5,
+  "finalFrisbeePosition": {
+    "m_FileID": 0,
+    "m_PathID": -2262055883678214829
+  },
+  "grabSound": {
+    "m_FileID": 0,
+    "m_PathID": -2438678010743417763
+  },
+  "throwSound": {
+    "m_FileID": 0,
+    "m_PathID": 4572868827167926369
+  },
+  "twinkleSound": {
+    "m_FileID": 0,
+    "m_PathID": -124470561747793820
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "CookableFish",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 66,
+    "bytes[1]": 97,
+    "bytes[2]": 44,
+    "bytes[3]": 93,
+    "bytes[4]": 147,
+    "bytes[5]": 83,
+    "bytes[6]": 117,
+    "bytes[7]": 22,
+    "bytes[8]": 197,
+    "bytes[9]": 1,
+    "bytes[10]": 161,
+    "bytes[11]": 180,
+    "bytes[12]": 139,
+    "bytes[13]": 46,
+    "bytes[14]": 148,
+    "bytes[15]": 27
+  },
+  "m_ClassName": "CookableFish",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

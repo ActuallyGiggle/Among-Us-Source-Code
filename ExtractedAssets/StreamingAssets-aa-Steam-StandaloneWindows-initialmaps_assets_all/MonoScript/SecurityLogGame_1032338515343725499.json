@@ -1,0 +1,25 @@
+{
+  "m_Name": "SecurityLogGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 183,
+    "bytes[1]": 48,
+    "bytes[2]": 26,
+    "bytes[3]": 246,
+    "bytes[4]": 67,
+    "bytes[5]": 158,
+    "bytes[6]": 133,
+    "bytes[7]": 95,
+    "bytes[8]": 206,
+    "bytes[9]": 33,
+    "bytes[10]": 52,
+    "bytes[11]": 67,
+    "bytes[12]": 139,
+    "bytes[13]": 122,
+    "bytes[14]": 229,
+    "bytes[15]": 240
+  },
+  "m_ClassName": "SecurityLogGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

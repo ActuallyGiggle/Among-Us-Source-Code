@@ -1,0 +1,25 @@
+{
+  "m_Name": "KeySlotBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 224,
+    "bytes[1]": 179,
+    "bytes[2]": 241,
+    "bytes[3]": 19,
+    "bytes[4]": 180,
+    "bytes[5]": 63,
+    "bytes[6]": 74,
+    "bytes[7]": 185,
+    "bytes[8]": 73,
+    "bytes[9]": 34,
+    "bytes[10]": 50,
+    "bytes[11]": 68,
+    "bytes[12]": 25,
+    "bytes[13]": 145,
+    "bytes[14]": 53,
+    "bytes[15]": 157
+  },
+  "m_ClassName": "KeySlotBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

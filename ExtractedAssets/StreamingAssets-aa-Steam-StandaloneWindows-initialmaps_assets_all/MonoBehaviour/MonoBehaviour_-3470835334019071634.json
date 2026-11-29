@@ -1,0 +1,77 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1327011844596602528
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1616046783840180451
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -5384511978433868552
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -3328314703780986695
+  },
+  "Specimens": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 9030886396796269370
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2135349203617085432
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1688738403944388430
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9217244576991069953
+    }
+  ],
+  "Slots": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7052355892154925800
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5347614149526786354
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4527134357102352488
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5795746143677967997
+    }
+  ],
+  "PlaceSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5659180179309384324
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8279028363124871406
+    }
+  ],
+  "highlightColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+  }
+}

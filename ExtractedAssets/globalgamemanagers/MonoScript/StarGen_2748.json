@@ -1,0 +1,25 @@
+{
+  "m_Name": "StarGen",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 237,
+    "bytes[1]": 149,
+    "bytes[2]": 41,
+    "bytes[3]": 184,
+    "bytes[4]": 93,
+    "bytes[5]": 3,
+    "bytes[6]": 210,
+    "bytes[7]": 84,
+    "bytes[8]": 226,
+    "bytes[9]": 75,
+    "bytes[10]": 154,
+    "bytes[11]": 79,
+    "bytes[12]": 124,
+    "bytes[13]": 13,
+    "bytes[14]": 13,
+    "bytes[15]": 109
+  },
+  "m_ClassName": "StarGen",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

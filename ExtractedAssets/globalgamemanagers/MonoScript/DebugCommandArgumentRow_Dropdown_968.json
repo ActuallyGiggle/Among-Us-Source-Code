@@ -1,0 +1,25 @@
+{
+  "m_Name": "DebugCommandArgumentRow_Dropdown",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 195,
+    "bytes[1]": 168,
+    "bytes[2]": 96,
+    "bytes[3]": 109,
+    "bytes[4]": 43,
+    "bytes[5]": 135,
+    "bytes[6]": 168,
+    "bytes[7]": 47,
+    "bytes[8]": 126,
+    "bytes[9]": 177,
+    "bytes[10]": 91,
+    "bytes[11]": 100,
+    "bytes[12]": 138,
+    "bytes[13]": 56,
+    "bytes[14]": 20,
+    "bytes[15]": 26
+  },
+  "m_ClassName": "DebugCommandArgumentRow_Dropdown",
+  "m_Namespace": "Innersloth.DebugTool",
+  "m_AssemblyName": "Assembly-CSharp"
+}

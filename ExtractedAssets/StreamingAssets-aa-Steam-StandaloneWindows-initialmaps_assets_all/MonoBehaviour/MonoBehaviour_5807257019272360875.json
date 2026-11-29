@@ -1,0 +1,48 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5385187460291218324
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2921753183515266930
+  },
+  "m_Name": "",
+  "button": {
+    "m_FileID": 0,
+    "m_PathID": -3246726386656903778
+  },
+  "outline": {
+    "m_FileID": 0,
+    "m_PathID": -6802058449124276553
+  },
+  "cookingFish": {
+    "m_FileID": 0,
+    "m_PathID": 244854765659458859
+  },
+  "rawFish": {
+    "m_FileID": 0,
+    "m_PathID": -7482731195195955237
+  },
+  "cookedFish": {
+    "m_FileID": 0,
+    "m_PathID": -1002241074653884546
+  },
+  "glyphActionGO": {
+    "m_FileID": 0,
+    "m_PathID": -5616577692878455956
+  },
+  "onGrillSfx": {
+    "m_FileID": 0,
+    "m_PathID": 1916142637450857659
+  },
+  "onFlipSfx": {
+    "m_FileID": 0,
+    "m_PathID": 5751277245460509817
+  },
+  "onFinishCookingSfx": {
+    "m_FileID": 0,
+    "m_PathID": -4519880699926031951
+  }
+}

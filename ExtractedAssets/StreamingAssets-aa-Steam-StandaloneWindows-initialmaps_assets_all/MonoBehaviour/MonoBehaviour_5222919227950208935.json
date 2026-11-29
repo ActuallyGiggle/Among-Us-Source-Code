@@ -1,0 +1,17 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -481212199822475186
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1831075686701233125
+  },
+  "m_Name": "",
+  "Multiplier": 0.30000001192092896,
+  "Hitbox": {
+    "m_FileID": 0,
+    "m_PathID": -9161842488738699290
+  }
+}

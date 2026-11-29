@@ -1,0 +1,143 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_LNY24",
+  "StoreImageRef": {
+    "m_AssetGUID": "ef31348efe37a48159b844c7edb456cb",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "462f88749f7b74fbd92a2a4bc3fc48f3",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "e2390e6d4ac2343f89319a0f97f18926",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "DateCreated": "01/09/2024",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5291033427090756928
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8337505476423658679
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1746375220462539268
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3908557123503479733
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8722096107463907793
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3012831022091553035
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5310863790154456447
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6894414125328507037
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7486206397168761311
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7346845172857565137
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4066984113117296373
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3240242006236766532
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5069273217317245617
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3993709546269054268
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7797963927587366661
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7545310717107416189
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6040574278933644405
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3285418520986652673
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 676892260625282404
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1547268774838182239
+    }
+  ],
+  "starCost": 20,
+  "beanCost": 0,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -1.0,
+    "max": 1.0
+  },
+  "YRange": {
+    "min": -1.0,
+    "max": 1.0
+  },
+  "podId": "lny24",
+  "productId": "cube_lny24",
+  "cosmicubeName": "Lunar New Year",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2025,
+      "limitedMonth": 1,
+      "limitedDay": 27,
+      "limitedHour": 18,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2025,
+      "limitedMonth": 2,
+      "limitedDay": 27,
+      "limitedHour": 18,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

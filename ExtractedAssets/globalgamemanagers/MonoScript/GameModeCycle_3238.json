@@ -1,0 +1,25 @@
+{
+  "m_Name": "GameModeCycle",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 91,
+    "bytes[1]": 29,
+    "bytes[2]": 128,
+    "bytes[3]": 44,
+    "bytes[4]": 102,
+    "bytes[5]": 190,
+    "bytes[6]": 168,
+    "bytes[7]": 184,
+    "bytes[8]": 10,
+    "bytes[9]": 60,
+    "bytes[10]": 212,
+    "bytes[11]": 191,
+    "bytes[12]": 147,
+    "bytes[13]": 213,
+    "bytes[14]": 144,
+    "bytes[15]": 145
+  },
+  "m_ClassName": "GameModeCycle",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

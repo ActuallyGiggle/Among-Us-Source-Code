@@ -1,0 +1,25 @@
+{
+  "m_Name": "RuntimeData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 225,
+    "bytes[1]": 100,
+    "bytes[2]": 215,
+    "bytes[3]": 199,
+    "bytes[4]": 101,
+    "bytes[5]": 6,
+    "bytes[6]": 76,
+    "bytes[7]": 172,
+    "bytes[8]": 250,
+    "bytes[9]": 118,
+    "bytes[10]": 252,
+    "bytes[11]": 123,
+    "bytes[12]": 148,
+    "bytes[13]": 102,
+    "bytes[14]": 199,
+    "bytes[15]": 215
+  },
+  "m_ClassName": "RuntimeData",
+  "m_Namespace": "Rewired.Data",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

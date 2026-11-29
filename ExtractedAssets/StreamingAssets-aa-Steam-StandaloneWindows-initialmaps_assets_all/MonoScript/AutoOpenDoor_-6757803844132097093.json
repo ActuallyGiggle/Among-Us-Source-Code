@@ -1,0 +1,25 @@
+{
+  "m_Name": "AutoOpenDoor",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 166,
+    "bytes[1]": 51,
+    "bytes[2]": 185,
+    "bytes[3]": 26,
+    "bytes[4]": 194,
+    "bytes[5]": 52,
+    "bytes[6]": 114,
+    "bytes[7]": 202,
+    "bytes[8]": 158,
+    "bytes[9]": 60,
+    "bytes[10]": 0,
+    "bytes[11]": 203,
+    "bytes[12]": 190,
+    "bytes[13]": 79,
+    "bytes[14]": 75,
+    "bytes[15]": 152
+  },
+  "m_ClassName": "AutoOpenDoor",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

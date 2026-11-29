@@ -1,0 +1,25 @@
+{
+  "m_Name": "MushroomMixupScreenTint",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 15,
+    "bytes[1]": 198,
+    "bytes[2]": 248,
+    "bytes[3]": 61,
+    "bytes[4]": 101,
+    "bytes[5]": 128,
+    "bytes[6]": 158,
+    "bytes[7]": 85,
+    "bytes[8]": 96,
+    "bytes[9]": 38,
+    "bytes[10]": 155,
+    "bytes[11]": 210,
+    "bytes[12]": 198,
+    "bytes[13]": 117,
+    "bytes[14]": 243,
+    "bytes[15]": 130
+  },
+  "m_ClassName": "MushroomMixupScreenTint",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

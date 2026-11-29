@@ -1,0 +1,93 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6793422277836113539
+  },
+  "m_Enabled": 1,
+  "m_Density": 1.0,
+  "m_Material": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_IncludeLayers": {
+    "m_Bits": 0
+  },
+  "m_ExcludeLayers": {
+    "m_Bits": 0
+  },
+  "m_LayerOverridePriority": 0,
+  "m_ForceSendLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ForceReceiveLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ContactCaptureLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_CallbackLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_IsTrigger": false,
+  "m_UsedByEffector": false,
+  "m_UsedByComposite": false,
+  "m_Offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "m_SpriteTilingProperty": {
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "oldSize": {
+      "x": 0.6899999976158142,
+      "y": 1.0099999904632568
+    },
+    "newSize": {
+      "x": 0.6899999976158142,
+      "y": 1.0099999904632568
+    },
+    "adaptiveTilingThreshold": 0.5,
+    "drawMode": 0,
+    "adaptiveTiling": false
+  },
+  "m_AutoTiling": false,
+  "m_Points": {
+    "m_Paths": [
+      [
+        {
+          "x": 0.07256612181663513,
+          "y": 0.4294358491897583
+        },
+        {
+          "x": -0.10378305613994598,
+          "y": 0.39508843421936035
+        },
+        {
+          "x": -0.27630525827407837,
+          "y": 0.12447988986968994
+        },
+        {
+          "x": -0.06943592429161072,
+          "y": -0.40195780992507935
+        },
+        {
+          "x": 0.12004406750202179,
+          "y": -0.4088272452354431
+        },
+        {
+          "x": 0.2744801938533783,
+          "y": 0.008461296558380127
+        }
+      ]
+    ]
+  },
+  "m_UseDelaunayMesh": false
+}

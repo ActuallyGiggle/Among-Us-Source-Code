@@ -1,0 +1,25 @@
+{
+  "m_Name": "HideAndSeekDeathPopupNameplate",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 10,
+    "bytes[1]": 83,
+    "bytes[2]": 37,
+    "bytes[3]": 202,
+    "bytes[4]": 188,
+    "bytes[5]": 151,
+    "bytes[6]": 18,
+    "bytes[7]": 121,
+    "bytes[8]": 80,
+    "bytes[9]": 29,
+    "bytes[10]": 159,
+    "bytes[11]": 153,
+    "bytes[12]": 48,
+    "bytes[13]": 108,
+    "bytes[14]": 10,
+    "bytes[15]": 182
+  },
+  "m_ClassName": "HideAndSeekDeathPopupNameplate",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

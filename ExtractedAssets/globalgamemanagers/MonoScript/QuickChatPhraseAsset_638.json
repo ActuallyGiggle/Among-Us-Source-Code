@@ -1,0 +1,25 @@
+{
+  "m_Name": "QuickChatPhraseAsset",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 5,
+    "bytes[1]": 102,
+    "bytes[2]": 64,
+    "bytes[3]": 186,
+    "bytes[4]": 211,
+    "bytes[5]": 243,
+    "bytes[6]": 53,
+    "bytes[7]": 76,
+    "bytes[8]": 111,
+    "bytes[9]": 76,
+    "bytes[10]": 153,
+    "bytes[11]": 105,
+    "bytes[12]": 153,
+    "bytes[13]": 193,
+    "bytes[14]": 180,
+    "bytes[15]": 219
+  },
+  "m_ClassName": "QuickChatPhraseAsset",
+  "m_Namespace": "AmongUs.QuickChat",
+  "m_AssemblyName": "Assembly-CSharp"
+}

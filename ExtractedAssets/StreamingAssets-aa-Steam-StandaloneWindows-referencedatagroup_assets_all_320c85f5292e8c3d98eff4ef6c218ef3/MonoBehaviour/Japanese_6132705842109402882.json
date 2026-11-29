@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1457591204016696233
+  },
+  "m_Name": "Japanese",
+  "Name": "日本語",
+  "languageID": 11,
+  "Data": {
+    "m_FileID": 0,
+    "m_PathID": -6701773356237137297
+  },
+  "CensorSet": {
+    "m_FileID": 0,
+    "m_PathID": -1260086200994860310
+  }
+}

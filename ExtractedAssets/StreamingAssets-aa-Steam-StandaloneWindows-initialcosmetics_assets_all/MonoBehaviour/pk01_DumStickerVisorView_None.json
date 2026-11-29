@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "pk01_DumStickerVisorView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -4370240396895441492
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -8103476933463931312
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": -5665186353040513047
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": -5665186353040513047
+    },
+    "MatchPlayerColor": 0
+}

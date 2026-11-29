@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7704424156806447227
+  },
+  "m_Name": "hats-brain_slugs",
+  "ids": [
+    "hat_brainslug",
+    "hat_headslug_White",
+    "hat_headslug_Yellow",
+    "hat_headslug_Red",
+    "hat_headslug_Purple"
+  ]
+}

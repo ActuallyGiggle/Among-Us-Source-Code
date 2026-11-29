@@ -1,0 +1,25 @@
+{
+  "m_Name": "GameModeMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 201,
+    "bytes[1]": 105,
+    "bytes[2]": 196,
+    "bytes[3]": 59,
+    "bytes[4]": 86,
+    "bytes[5]": 97,
+    "bytes[6]": 251,
+    "bytes[7]": 201,
+    "bytes[8]": 4,
+    "bytes[9]": 140,
+    "bytes[10]": 82,
+    "bytes[11]": 232,
+    "bytes[12]": 206,
+    "bytes[13]": 234,
+    "bytes[14]": 236,
+    "bytes[15]": 234
+  },
+  "m_ClassName": "GameModeMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

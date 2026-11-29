@@ -1,0 +1,25 @@
+{
+  "m_Name": "CrewVisualizer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 12,
+    "bytes[1]": 143,
+    "bytes[2]": 210,
+    "bytes[3]": 54,
+    "bytes[4]": 168,
+    "bytes[5]": 100,
+    "bytes[6]": 191,
+    "bytes[7]": 155,
+    "bytes[8]": 73,
+    "bytes[9]": 129,
+    "bytes[10]": 170,
+    "bytes[11]": 152,
+    "bytes[12]": 24,
+    "bytes[13]": 159,
+    "bytes[14]": 120,
+    "bytes[15]": 206
+  },
+  "m_ClassName": "CrewVisualizer",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

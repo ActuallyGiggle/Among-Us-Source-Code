@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayerOption",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 106,
+    "bytes[1]": 32,
+    "bytes[2]": 16,
+    "bytes[3]": 58,
+    "bytes[4]": 237,
+    "bytes[5]": 11,
+    "bytes[6]": 22,
+    "bytes[7]": 204,
+    "bytes[8]": 229,
+    "bytes[9]": 99,
+    "bytes[10]": 189,
+    "bytes[11]": 73,
+    "bytes[12]": 47,
+    "bytes[13]": 86,
+    "bytes[14]": 69,
+    "bytes[15]": 221
+  },
+  "m_ClassName": "PlayerOption",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

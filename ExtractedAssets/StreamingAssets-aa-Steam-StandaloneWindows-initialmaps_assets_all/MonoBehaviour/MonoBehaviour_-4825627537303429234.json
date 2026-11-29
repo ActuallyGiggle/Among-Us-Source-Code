@@ -1,0 +1,63 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4396549187663853661
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -38251149019727607
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -7011071216954644991
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -3433443537899664641
+  },
+  "securityCamera": {
+    "m_FileID": 0,
+    "m_PathID": -7636470147095444752
+  },
+  "viewport": {
+    "m_FileID": 0,
+    "m_PathID": -952673216910744412
+  },
+  "initialOffset": {
+    "x": -2.0,
+    "y": -8.0,
+    "z": -1.100000023841858
+  },
+  "cameraOrthographicSize": 4.0,
+  "keyboardMoveSpeed": 0.10000000149011612,
+  "buttonMoveSpeed": 0.10000000149011612,
+  "joystickMoveSpeed": 0.10000000149011612,
+  "mobileJoystickMoveSpeed": 0.10000000149011612,
+  "arrowUp": {
+    "m_FileID": 0,
+    "m_PathID": -2984143290961517426
+  },
+  "arrowDown": {
+    "m_FileID": 0,
+    "m_PathID": 8504075934165920566
+  },
+  "arrowLeft": {
+    "m_FileID": 0,
+    "m_PathID": -1336295056757126191
+  },
+  "arrowRight": {
+    "m_FileID": 0,
+    "m_PathID": -626813775917446681
+  },
+  "virtualJoystick": {
+    "m_FileID": 0,
+    "m_PathID": 8672880856574669869
+  }
+}

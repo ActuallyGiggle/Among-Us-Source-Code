@@ -1,0 +1,25 @@
+{
+  "m_Name": "SpiritGuideReceivedImage",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 13,
+    "bytes[1]": 160,
+    "bytes[2]": 169,
+    "bytes[3]": 244,
+    "bytes[4]": 151,
+    "bytes[5]": 8,
+    "bytes[6]": 69,
+    "bytes[7]": 208,
+    "bytes[8]": 174,
+    "bytes[9]": 6,
+    "bytes[10]": 59,
+    "bytes[11]": 210,
+    "bytes[12]": 131,
+    "bytes[13]": 84,
+    "bytes[14]": 178,
+    "bytes[15]": 77
+  },
+  "m_ClassName": "SpiritGuideReceivedImage",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

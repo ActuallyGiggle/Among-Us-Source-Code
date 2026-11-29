@@ -1,0 +1,25 @@
+{
+  "m_Name": "Viper_KillAnim_Helper",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 0,
+    "bytes[1]": 158,
+    "bytes[2]": 191,
+    "bytes[3]": 137,
+    "bytes[4]": 140,
+    "bytes[5]": 25,
+    "bytes[6]": 213,
+    "bytes[7]": 21,
+    "bytes[8]": 169,
+    "bytes[9]": 115,
+    "bytes[10]": 216,
+    "bytes[11]": 246,
+    "bytes[12]": 165,
+    "bytes[13]": 212,
+    "bytes[14]": 34,
+    "bytes[15]": 251
+  },
+  "m_ClassName": "Viper_KillAnim_Helper",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

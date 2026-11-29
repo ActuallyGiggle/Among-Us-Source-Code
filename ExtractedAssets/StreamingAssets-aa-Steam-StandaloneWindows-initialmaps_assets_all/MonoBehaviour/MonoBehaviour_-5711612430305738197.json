@@ -1,0 +1,93 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -808941766516559200
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7817207771526988274
+  },
+  "m_Name": "",
+  "ImpostorText": {
+    "m_FileID": 0,
+    "m_PathID": 6646766261259018947
+  },
+  "Text": {
+    "m_FileID": 0,
+    "m_PathID": -7481203094925932950
+  },
+  "Player": {
+    "m_FileID": 0,
+    "m_PathID": 7325802841812607149
+  },
+  "LerpCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 0.2712704539299011,
+        "value": 1.0047179460525513,
+        "inSlope": 1.7832516431808472,
+        "outSlope": 1.7832516431808472,
+        "weightedMode": 0,
+        "inWeight": 0.12936003506183624,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "Duration": 3.0,
+  "TextSound": {
+    "m_FileID": 0,
+    "m_PathID": -4420766886085441077
+  },
+  "EjectSound": {
+    "m_FileID": 0,
+    "m_PathID": 1252824526929860916
+  },
+  "useIdleAnim": 1,
+  "exileHatPosition": {
+    "x": -0.2160000056028366,
+    "y": 0.527999997138977,
+    "z": 0.0
+  },
+  "exileVisorPosition": {
+    "x": -0.14800000190734863,
+    "y": 0.6470000147819519,
+    "z": -0.0020000000949949026
+  },
+  "judgeText": {
+    "m_FileID": 0,
+    "m_PathID": 643313206214283709
+  },
+  "raftSprite": {
+    "m_FileID": 0,
+    "m_PathID": -3273102846270535655
+  },
+  "raftAnimation": {
+    "m_FileID": 0,
+    "m_PathID": -1561743915679129599
+  },
+  "fire": {
+    "m_FileID": 0,
+    "m_PathID": -4921511292271342382
+  },
+  "ambience": {
+    "m_FileID": 0,
+    "m_PathID": -3747342412646769270
+  },
+  "fireSound": {
+    "m_FileID": 0,
+    "m_PathID": 3933697267878510619
+  }
+}

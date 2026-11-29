@@ -1,0 +1,25 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "hats-beanies",
+    "ids": [
+        "hat_pk04_Beanie",
+        "hat_Beanie_Black",
+        "hat_Beanie_Blue",
+        "hat_Beanie_Green",
+        "hat_Beanie_Lightblue",
+        "hat_Beanie_LightGreen",
+        "hat_Beanie_LightPurple",
+        "hat_Beanie_Pink",
+        "hat_Beanie_Purple",
+        "hat_Beanie_White",
+        "hat_Beanie_Yellow"
+    ]
+}

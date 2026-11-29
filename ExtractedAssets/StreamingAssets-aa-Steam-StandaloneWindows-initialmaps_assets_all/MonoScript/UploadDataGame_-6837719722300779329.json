@@ -1,0 +1,25 @@
+{
+  "m_Name": "UploadDataGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 85,
+    "bytes[1]": 161,
+    "bytes[2]": 44,
+    "bytes[3]": 81,
+    "bytes[4]": 62,
+    "bytes[5]": 255,
+    "bytes[6]": 126,
+    "bytes[7]": 70,
+    "bytes[8]": 12,
+    "bytes[9]": 2,
+    "bytes[10]": 34,
+    "bytes[11]": 62,
+    "bytes[12]": 194,
+    "bytes[13]": 208,
+    "bytes[14]": 14,
+    "bytes[15]": 186
+  },
+  "m_ClassName": "UploadDataGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

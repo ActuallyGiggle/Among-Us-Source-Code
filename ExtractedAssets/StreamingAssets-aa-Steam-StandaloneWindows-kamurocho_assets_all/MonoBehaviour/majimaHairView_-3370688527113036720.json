@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "majimaHairView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": 6194152512068691834
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 7573407831313964070
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 7817675051047069169
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 6163384415264454682
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": -7615106189723073785
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

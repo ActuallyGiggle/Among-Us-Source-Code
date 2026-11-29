@@ -1,0 +1,25 @@
+{
+  "m_Name": "AnimationTestSceneColorsPageBuilder",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 52,
+    "bytes[1]": 89,
+    "bytes[2]": 247,
+    "bytes[3]": 3,
+    "bytes[4]": 65,
+    "bytes[5]": 60,
+    "bytes[6]": 176,
+    "bytes[7]": 165,
+    "bytes[8]": 170,
+    "bytes[9]": 68,
+    "bytes[10]": 94,
+    "bytes[11]": 6,
+    "bytes[12]": 215,
+    "bytes[13]": 173,
+    "bytes[14]": 16,
+    "bytes[15]": 188
+  },
+  "m_ClassName": "AnimationTestSceneColorsPageBuilder",
+  "m_Namespace": "AmongUs.AnimationTestScene",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "RegionTextMonitor",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 26,
+    "bytes[1]": 22,
+    "bytes[2]": 186,
+    "bytes[3]": 251,
+    "bytes[4]": 197,
+    "bytes[5]": 203,
+    "bytes[6]": 19,
+    "bytes[7]": 55,
+    "bytes[8]": 44,
+    "bytes[9]": 54,
+    "bytes[10]": 241,
+    "bytes[11]": 123,
+    "bytes[12]": 209,
+    "bytes[13]": 196,
+    "bytes[14]": 31,
+    "bytes[15]": 148
+  },
+  "m_ClassName": "RegionTextMonitor",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

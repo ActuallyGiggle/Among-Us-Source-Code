@@ -1,0 +1,23 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Winter 2018 Bundle",
+  "ids": [
+    "hat_pk06_Candycanes",
+    "hat_pk06_ElfHat",
+    "hat_pk06_Lights",
+    "hat_pk06_Present",
+    "hat_pk06_Reindeer",
+    "hat_pk06_Santa",
+    "hat_pk06_Snowman",
+    "hat_pk06_tree"
+  ],
+  "date": "2018-12-25"
+}

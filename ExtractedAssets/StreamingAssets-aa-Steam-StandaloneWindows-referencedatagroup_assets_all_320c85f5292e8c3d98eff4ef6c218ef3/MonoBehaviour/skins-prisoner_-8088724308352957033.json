@@ -1,0 +1,17 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7704424156806447227
+  },
+  "m_Name": "skins-prisoner",
+  "ids": [
+    "skin_prisoner",
+    "skin_PrisonerTanskin",
+    "skin_PrisonerBlue"
+  ]
+}

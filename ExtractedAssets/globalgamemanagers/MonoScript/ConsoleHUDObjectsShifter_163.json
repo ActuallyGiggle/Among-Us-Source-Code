@@ -1,0 +1,25 @@
+{
+  "m_Name": "ConsoleHUDObjectsShifter",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 207,
+    "bytes[1]": 46,
+    "bytes[2]": 49,
+    "bytes[3]": 101,
+    "bytes[4]": 212,
+    "bytes[5]": 75,
+    "bytes[6]": 91,
+    "bytes[7]": 24,
+    "bytes[8]": 85,
+    "bytes[9]": 100,
+    "bytes[10]": 9,
+    "bytes[11]": 144,
+    "bytes[12]": 249,
+    "bytes[13]": 100,
+    "bytes[14]": 33,
+    "bytes[15]": 208
+  },
+  "m_ClassName": "ConsoleHUDObjectsShifter",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

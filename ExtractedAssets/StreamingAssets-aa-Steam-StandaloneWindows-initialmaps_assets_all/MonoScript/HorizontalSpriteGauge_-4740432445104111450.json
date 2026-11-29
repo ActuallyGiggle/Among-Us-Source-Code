@@ -1,0 +1,25 @@
+{
+  "m_Name": "HorizontalSpriteGauge",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 22,
+    "bytes[1]": 87,
+    "bytes[2]": 148,
+    "bytes[3]": 14,
+    "bytes[4]": 164,
+    "bytes[5]": 22,
+    "bytes[6]": 250,
+    "bytes[7]": 35,
+    "bytes[8]": 140,
+    "bytes[9]": 154,
+    "bytes[10]": 80,
+    "bytes[11]": 12,
+    "bytes[12]": 98,
+    "bytes[13]": 62,
+    "bytes[14]": 73,
+    "bytes[15]": 107
+  },
+  "m_ClassName": "HorizontalSpriteGauge",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

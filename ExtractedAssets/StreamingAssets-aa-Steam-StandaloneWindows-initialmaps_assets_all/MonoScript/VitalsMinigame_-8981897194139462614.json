@@ -1,0 +1,25 @@
+{
+  "m_Name": "VitalsMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 182,
+    "bytes[1]": 190,
+    "bytes[2]": 195,
+    "bytes[3]": 76,
+    "bytes[4]": 131,
+    "bytes[5]": 60,
+    "bytes[6]": 74,
+    "bytes[7]": 205,
+    "bytes[8]": 216,
+    "bytes[9]": 212,
+    "bytes[10]": 252,
+    "bytes[11]": 69,
+    "bytes[12]": 9,
+    "bytes[13]": 190,
+    "bytes[14]": 10,
+    "bytes[15]": 159
+  },
+  "m_ClassName": "VitalsMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

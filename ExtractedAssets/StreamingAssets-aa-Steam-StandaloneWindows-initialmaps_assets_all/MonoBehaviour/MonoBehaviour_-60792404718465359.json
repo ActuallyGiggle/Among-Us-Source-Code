@@ -1,0 +1,131 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4455259536171275325
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2694170911215817435
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "renderer": {
+    "m_FileID": 0,
+    "m_PathID": 5581915351421539727
+  },
+  "pass": {
+    "m_FileID": 0,
+    "m_PathID": -7728766024963888946
+  },
+  "passBack": {
+    "m_FileID": 0,
+    "m_PathID": 3679117903518850080
+  },
+  "NameText": {
+    "m_FileID": 0,
+    "m_PathID": 5246884611008365751
+  },
+  "ImageBg": {
+    "m_FileID": 0,
+    "m_PathID": 227408023918299872
+  },
+  "Image": {
+    "m_FileID": 0,
+    "m_PathID": -7515762289587274210
+  },
+  "Photos": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5086947192729113497
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2885792888653768712
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1850292993734813144
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -993540102272380329
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4998663446330068982
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7186423916267598463
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9173408231367362291
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8637051704842846128
+    }
+  ],
+  "pullButton": {
+    "m_FileID": 0,
+    "m_PathID": -8520195602068764380
+  },
+  "flipButton": {
+    "m_FileID": 0,
+    "m_PathID": 8427865746776037136
+  },
+  "Scanner": {
+    "m_FileID": 0,
+    "m_PathID": -430012223505092481
+  },
+  "ScannerAccept": {
+    "m_FileID": 0,
+    "m_PathID": -9069985538530651606
+  },
+  "ScannerScanning": {
+    "m_FileID": 0,
+    "m_PathID": 1275931326146661742
+  },
+  "ScannerWaiting": {
+    "m_FileID": 0,
+    "m_PathID": -5490291429585917690
+  },
+  "Sensor": {
+    "m_FileID": 0,
+    "m_PathID": -5743261193527670612
+  },
+  "BarCode": {
+    "m_FileID": 0,
+    "m_PathID": 4938549197760559789
+  },
+  "slideinSound": {
+    "m_FileID": 0,
+    "m_PathID": -3191162454125762947
+  },
+  "flipSound": {
+    "m_FileID": 0,
+    "m_PathID": -4009770037645338206
+  },
+  "scanStartSound": {
+    "m_FileID": 0,
+    "m_PathID": -380613640240331293
+  },
+  "scanSound": {
+    "m_FileID": 0,
+    "m_PathID": -8151747062494934870
+  }
+}

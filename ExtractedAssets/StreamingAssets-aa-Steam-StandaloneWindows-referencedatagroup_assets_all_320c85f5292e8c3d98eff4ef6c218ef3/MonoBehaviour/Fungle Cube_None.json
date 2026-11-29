@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Fungle Cube",
+    "ids": [
+        "hat_anchor",
+        "hat_antenna",
+        "hat_beachball",
+        "hat_bucket",
+        "hat_bucketHat",
+        "hat_fishingHat",
+        "hat_fungleFlower",
+        "hat_killerplant",
+        "hat_lilShroom",
+        "hat_mushbuns",
+        "hat_mushroomBeret",
+        "hat_mysteryBones",
+        "hat_pickaxe",
+        "hat_sharkfin",
+        "hat_shovel",
+        "nameplate_cliffs",
+        "nameplate_grill",
+        "nameplate_plant",
+        "nameplate_sandcastle",
+        "nameplate_zipline",
+        "pet_Creb",
+        "skin_FishingSkinskin",
+        "skin_FishSkinskin",
+        "skin_InnerTubeSkinskin",
+        "skin_LifeVestSkinskin",
+        "visor_doubleeyepatch",
+        "visor_fishhook",
+        "visor_marshmallow",
+        "visor_starfish",
+        "visor_sunscreenv"
+    ],
+    "date": "2023-10-23"
+}

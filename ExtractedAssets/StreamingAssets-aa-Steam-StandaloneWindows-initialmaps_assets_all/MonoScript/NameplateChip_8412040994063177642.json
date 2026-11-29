@@ -1,0 +1,25 @@
+{
+  "m_Name": "NameplateChip",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 218,
+    "bytes[1]": 131,
+    "bytes[2]": 35,
+    "bytes[3]": 159,
+    "bytes[4]": 240,
+    "bytes[5]": 154,
+    "bytes[6]": 143,
+    "bytes[7]": 158,
+    "bytes[8]": 47,
+    "bytes[9]": 166,
+    "bytes[10]": 28,
+    "bytes[11]": 167,
+    "bytes[12]": 165,
+    "bytes[13]": 236,
+    "bytes[14]": 91,
+    "bytes[15]": 208
+  },
+  "m_ClassName": "NameplateChip",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

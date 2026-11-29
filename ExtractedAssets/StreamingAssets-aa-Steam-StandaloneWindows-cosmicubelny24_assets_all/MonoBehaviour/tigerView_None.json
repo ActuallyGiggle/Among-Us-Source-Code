@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "tigerView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -7927638370024280612
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 2662319318600017223
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 2589651989287429823
+    },
+    "MatchPlayerColor": 0
+}

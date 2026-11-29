@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeeplinkHandler",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 188,
+    "bytes[1]": 28,
+    "bytes[2]": 54,
+    "bytes[3]": 231,
+    "bytes[4]": 161,
+    "bytes[5]": 48,
+    "bytes[6]": 223,
+    "bytes[7]": 50,
+    "bytes[8]": 65,
+    "bytes[9]": 85,
+    "bytes[10]": 21,
+    "bytes[11]": 198,
+    "bytes[12]": 169,
+    "bytes[13]": 104,
+    "bytes[14]": 51,
+    "bytes[15]": 145
+  },
+  "m_ClassName": "DeeplinkHandler",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

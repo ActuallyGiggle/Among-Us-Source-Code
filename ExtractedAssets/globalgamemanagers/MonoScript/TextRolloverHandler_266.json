@@ -1,0 +1,25 @@
+{
+  "m_Name": "TextRolloverHandler",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 74,
+    "bytes[1]": 98,
+    "bytes[2]": 150,
+    "bytes[3]": 103,
+    "bytes[4]": 80,
+    "bytes[5]": 15,
+    "bytes[6]": 42,
+    "bytes[7]": 246,
+    "bytes[8]": 64,
+    "bytes[9]": 190,
+    "bytes[10]": 18,
+    "bytes[11]": 187,
+    "bytes[12]": 77,
+    "bytes[13]": 222,
+    "bytes[14]": 10,
+    "bytes[15]": 184
+  },
+  "m_ClassName": "TextRolloverHandler",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

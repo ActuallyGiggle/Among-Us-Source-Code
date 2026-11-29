@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "hat_mira_headset_pinkView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": 1737398880686224208
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": -8028272725540704543
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": 2801533500656967132
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": 5136005479824337989
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 4914185732867131196
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": -2504338292090042215
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

@@ -1,0 +1,179 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -934515704532273169
+    },
+    "m_Name": "_Cube_CritRole",
+    "StoreImageRef": {
+        "m_AssetGUID": "500e629819fef4772997d106331adfb4",
+        "m_SubObjectName": "Cosmicube_CritRole",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "CosmicubePrefabRef": {
+        "m_AssetGUID": "00bc8a137c5b4874ea8642fff695ce95",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "podIconRef": {
+        "m_AssetGUID": "906aa898e62544921a0194dd598a4342",
+        "m_SubObjectName": "Currency_CritRole",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "DateCreated": "8/13/2024",
+    "allUnlockables": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 361887788382125899
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8330189843606218838
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5914639152781298966
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1723037665365093868
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8265956315288899590
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6527792964899899472
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4897761480002454361
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6134150699565391513
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7324923652495917857
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1450317676312070331
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 9126205418584445889
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7124060805646571034
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -474281001166942584
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -262619978640740960
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6372191970734523199
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2230132661158715023
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6525164278055973982
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1354927239768777621
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -90301385394260429
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7280352672596082494
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6462216745625774142
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6440805270645992306
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4335591916456151445
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7619490982282574223
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1984157646625570979
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7914762210151580266
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4241585973958032052
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -889951083197284792
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2356519907679874955
+        }
+    ],
+    "starCost": 110,
+    "beanCost": 0,
+    "Order": 0,
+    "Free": 0,
+    "NotInStore": 0,
+    "XRange": {
+        "min": -0.25,
+        "max": 0.675000011920929
+    },
+    "YRange": {
+        "min": -0.5,
+        "max": 0.800000011920929
+    },
+    "podId": "critrole",
+    "productId": "cube_critrole",
+    "cosmicubeName": "Gilmore's Curious",
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2024,
+            "limitedMonth": 8,
+            "limitedDay": 13,
+            "limitedHour": 7,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 2024,
+            "limitedMonth": 11,
+            "limitedDay": 12,
+            "limitedHour": 7,
+            "limitedMinute": 0
+        }
+    },
+    "epicId": ""
+}

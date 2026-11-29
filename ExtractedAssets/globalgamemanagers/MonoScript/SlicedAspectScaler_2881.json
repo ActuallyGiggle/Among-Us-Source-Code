@@ -1,0 +1,25 @@
+{
+  "m_Name": "SlicedAspectScaler",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 179,
+    "bytes[1]": 111,
+    "bytes[2]": 210,
+    "bytes[3]": 125,
+    "bytes[4]": 130,
+    "bytes[5]": 81,
+    "bytes[6]": 93,
+    "bytes[7]": 102,
+    "bytes[8]": 167,
+    "bytes[9]": 37,
+    "bytes[10]": 95,
+    "bytes[11]": 139,
+    "bytes[12]": 104,
+    "bytes[13]": 109,
+    "bytes[14]": 91,
+    "bytes[15]": 193
+  },
+  "m_ClassName": "SlicedAspectScaler",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

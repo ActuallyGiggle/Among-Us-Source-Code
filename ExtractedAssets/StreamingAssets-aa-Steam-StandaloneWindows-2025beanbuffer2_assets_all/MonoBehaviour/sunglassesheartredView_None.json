@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "sunglassesheartredView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 4856477149395844257
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 8809313915703162811
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 2164128918863767396
+    },
+    "MatchPlayerColor": 0
+}

@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "nottView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -8399229511330902810
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -6171964043521424760
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 4284547636165005399
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 2790840297878303856
+    },
+    "MatchPlayerColor": 0
+}

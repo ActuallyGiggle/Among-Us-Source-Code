@@ -1,0 +1,25 @@
+{
+  "m_Name": "BuildSettingsConsole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 236,
+    "bytes[1]": 86,
+    "bytes[2]": 247,
+    "bytes[3]": 254,
+    "bytes[4]": 176,
+    "bytes[5]": 206,
+    "bytes[6]": 17,
+    "bytes[7]": 85,
+    "bytes[8]": 161,
+    "bytes[9]": 198,
+    "bytes[10]": 36,
+    "bytes[11]": 180,
+    "bytes[12]": 164,
+    "bytes[13]": 20,
+    "bytes[14]": 161,
+    "bytes[15]": 150
+  },
+  "m_ClassName": "BuildSettingsConsole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

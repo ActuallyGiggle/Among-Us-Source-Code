@@ -1,0 +1,106 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -310257373731266962
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6483799009448130390
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "cuttableVeggies": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5970111014629512319
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7982348244648520450
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7278137651056028940
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6410970309374091577
+    }
+  ],
+  "startArea": {
+    "m_FileID": 0,
+    "m_PathID": -5288743096771806398
+  },
+  "startAreaButton": {
+    "m_FileID": 0,
+    "m_PathID": -1130935127022684667
+  },
+  "cuttingBoardButton": {
+    "m_FileID": 0,
+    "m_PathID": -3615412674060429483
+  },
+  "cuttingBoard": {
+    "m_FileID": 0,
+    "m_PathID": -4671081411106983937
+  },
+  "endArea": {
+    "m_FileID": 0,
+    "m_PathID": -3639369723914394442
+  },
+  "arrow": {
+    "m_FileID": 0,
+    "m_PathID": -4110734904758559406
+  },
+  "knife": {
+    "m_FileID": 0,
+    "m_PathID": 2921042487199485458
+  },
+  "cuttingKnifeSprite": {
+    "m_FileID": 0,
+    "m_PathID": -4362781335893665910
+  },
+  "knifeCutYOffset": 1.5,
+  "getSfx": {
+    "m_FileID": 0,
+    "m_PathID": -1898596810176014903
+  },
+  "finishSfx": {
+    "m_FileID": 0,
+    "m_PathID": -8681553620672704591
+  },
+  "cutSfx": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1077772561553048524
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1390941529447817518
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5162199367825872853
+    }
+  ],
+  "selectGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -8002536713287943435
+  },
+  "chopGlyph": {
+    "m_FileID": 0,
+    "m_PathID": 2849841385982301632
+  }
+}

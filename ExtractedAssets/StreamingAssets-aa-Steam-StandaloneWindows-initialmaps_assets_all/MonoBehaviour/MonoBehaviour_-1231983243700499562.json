@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6134188256831681536
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3850573483576664977
+  },
+  "m_Name": "",
+  "AmbientSound": {
+    "m_FileID": 0,
+    "m_PathID": -3533723074387733610
+  },
+  "AmbientVolume": 1.0,
+  "AmbientMaxDist": 8.0,
+  "HitModifier": 0.25,
+  "ShouldVibrate": 1,
+  "ambientVolume": 0.0,
+  "t": 0.0
+}

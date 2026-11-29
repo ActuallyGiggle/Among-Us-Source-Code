@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "artaganView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": 3774206111125866448
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": -3185745583133177730
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 3745531254815748693
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": -2095219696083418038
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -5296439288206996267
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 4119226199021980845
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

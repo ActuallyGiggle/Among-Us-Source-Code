@@ -1,0 +1,34 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1599974273081463741
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3475509177948251292
+  },
+  "m_Name": "",
+  "InnerRadius": 0.3199999928474426,
+  "OuterRadius": 0.6399999856948853,
+  "Outer": {
+    "m_FileID": 0,
+    "m_PathID": 7570089758567200269
+  },
+  "Inner": {
+    "m_FileID": 0,
+    "m_PathID": -4142024065214804303
+  },
+  "AllSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8679807571202884140
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4142024065214804303
+    }
+  ],
+  "IsDragged": 0,
+  "IsRightJoystick": 1
+}

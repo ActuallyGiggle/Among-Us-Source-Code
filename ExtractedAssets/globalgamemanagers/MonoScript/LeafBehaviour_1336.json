@@ -1,0 +1,25 @@
+{
+  "m_Name": "LeafBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 194,
+    "bytes[1]": 255,
+    "bytes[2]": 207,
+    "bytes[3]": 28,
+    "bytes[4]": 175,
+    "bytes[5]": 48,
+    "bytes[6]": 201,
+    "bytes[7]": 101,
+    "bytes[8]": 28,
+    "bytes[9]": 47,
+    "bytes[10]": 80,
+    "bytes[11]": 205,
+    "bytes[12]": 0,
+    "bytes[13]": 63,
+    "bytes[14]": 228,
+    "bytes[15]": 247
+  },
+  "m_ClassName": "LeafBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

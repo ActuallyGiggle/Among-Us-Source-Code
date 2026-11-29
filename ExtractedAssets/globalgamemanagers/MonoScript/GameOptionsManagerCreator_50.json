@@ -1,0 +1,25 @@
+{
+  "m_Name": "GameOptionsManagerCreator",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 169,
+    "bytes[1]": 210,
+    "bytes[2]": 238,
+    "bytes[3]": 45,
+    "bytes[4]": 9,
+    "bytes[5]": 143,
+    "bytes[6]": 23,
+    "bytes[7]": 97,
+    "bytes[8]": 11,
+    "bytes[9]": 243,
+    "bytes[10]": 61,
+    "bytes[11]": 153,
+    "bytes[12]": 133,
+    "bytes[13]": 171,
+    "bytes[14]": 177,
+    "bytes[15]": 97
+  },
+  "m_ClassName": "GameOptionsManagerCreator",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

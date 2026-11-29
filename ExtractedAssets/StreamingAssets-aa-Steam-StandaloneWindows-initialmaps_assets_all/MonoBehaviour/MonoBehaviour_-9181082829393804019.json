@@ -1,0 +1,89 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7581161552731956692
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6837719722300779329
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "LeftFolder": {
+    "m_FileID": 0,
+    "m_PathID": 3711790889178645776
+  },
+  "RightFolder": {
+    "m_FileID": 0,
+    "m_PathID": -6446211393636335481
+  },
+  "FolderOpen": {
+    "m_FileID": 0,
+    "m_PathID": 4783788461108904455
+  },
+  "FolderClose": {
+    "m_FileID": 0,
+    "m_PathID": -677785887982079827
+  },
+  "Runner": {
+    "m_FileID": 0,
+    "m_PathID": 1018171159927780167
+  },
+  "Gauge": {
+    "m_FileID": 0,
+    "m_PathID": -7522754101219458065
+  },
+  "PercentText": {
+    "m_FileID": 0,
+    "m_PathID": -2647125420670690266
+  },
+  "EstimatedText": {
+    "m_FileID": 0,
+    "m_PathID": 6120316684041439724
+  },
+  "SourceText": {
+    "m_FileID": 0,
+    "m_PathID": 8251955120175451859
+  },
+  "TargetText": {
+    "m_FileID": 0,
+    "m_PathID": -8422209936986282613
+  },
+  "Button": {
+    "m_FileID": 0,
+    "m_PathID": -1054307152982269191
+  },
+  "translator": {
+    "m_FileID": 0,
+    "m_PathID": -2777808243158429390
+  },
+  "Status": {
+    "m_FileID": 0,
+    "m_PathID": 8757956873394648629
+  },
+  "Tower": {
+    "m_FileID": 0,
+    "m_PathID": -8529003379449103994
+  },
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": 6937819552356223783
+  },
+  "DefaultButtonSelected": {
+    "m_FileID": 0,
+    "m_PathID": -2102136024618799688
+  }
+}

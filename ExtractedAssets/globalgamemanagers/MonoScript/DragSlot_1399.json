@@ -1,0 +1,25 @@
+{
+  "m_Name": "DragSlot",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 210,
+    "bytes[1]": 0,
+    "bytes[2]": 47,
+    "bytes[3]": 170,
+    "bytes[4]": 167,
+    "bytes[5]": 120,
+    "bytes[6]": 237,
+    "bytes[7]": 156,
+    "bytes[8]": 139,
+    "bytes[9]": 231,
+    "bytes[10]": 248,
+    "bytes[11]": 255,
+    "bytes[12]": 71,
+    "bytes[13]": 6,
+    "bytes[14]": 52,
+    "bytes[15]": 32
+  },
+  "m_ClassName": "DragSlot",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

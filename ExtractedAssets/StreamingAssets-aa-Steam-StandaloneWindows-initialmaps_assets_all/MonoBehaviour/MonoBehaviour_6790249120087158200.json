@@ -1,0 +1,313 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8856956938493675839
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6795957345440992888
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "fishingRod": {
+    "m_FileID": 0,
+    "m_PathID": 697014847342619980
+  },
+  "fishingLine": {
+    "m_FileID": 0,
+    "m_PathID": 1462714212232392097
+  },
+  "rodPutAwayPosition": {
+    "x": 3.609999895095825,
+    "y": -0.4699999988079071,
+    "z": -0.029999999329447746
+  },
+  "fishingRodXPositionRange": {
+    "min": 2.0,
+    "max": 2.5
+  },
+  "bauble": {
+    "m_FileID": 0,
+    "m_PathID": 3025758728491582922
+  },
+  "currentFish": {
+    "m_FileID": 0,
+    "m_PathID": 4410335632819035298
+  },
+  "startXPositions": [
+    -4.400000095367432,
+    4.400000095367432
+  ],
+  "startYPositionRange": {
+    "min": -0.30000001192092896,
+    "max": -0.6000000238418579
+  },
+  "fishMovementCurves": [
+    {
+      "m_Curve": [
+        {
+          "time": -0.004167675971984863,
+          "value": 0.06604641675949097,
+          "inSlope": 0.3892028033733368,
+          "outSlope": 0.3892028033733368,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.16889497637748718,
+          "value": 0.13340288400650024,
+          "inSlope": -0.007210228592157364,
+          "outSlope": -0.007210228592157364,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.4657878875732422
+        },
+        {
+          "time": 0.43993455171585083,
+          "value": 0.0042786747217178345,
+          "inSlope": 0.06831446290016174,
+          "outSlope": 0.06831446290016174,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.6482890844345093,
+          "value": 0.13200676441192627,
+          "inSlope": -0.015352636575698853,
+          "outSlope": -0.015352636575698853,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.8469504714012146,
+          "value": 0.004120931029319763,
+          "inSlope": -0.09979511797428131,
+          "outSlope": -0.09979511797428131,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.9916666746139526,
+          "value": 0.06839627027511597,
+          "inSlope": 0.4441474974155426,
+          "outSlope": 0.4441474974155426,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.0
+        }
+      ],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 0
+    },
+    {
+      "m_Curve": [
+        {
+          "time": -0.004167675971984863,
+          "value": 0.06604641675949097,
+          "inSlope": 0.5189606547355652,
+          "outSlope": 0.5189606547355652,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.16666030883789062,
+          "value": 0.1546994149684906,
+          "inSlope": 0.03079238533973694,
+          "outSlope": 0.03079238533973694,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.23169785737991333,
+          "value": 0.12495280802249908,
+          "inSlope": -0.2892882823944092,
+          "outSlope": -0.2892882823944092,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.3993877172470093,
+          "value": 0.10462868213653564,
+          "inSlope": -0.27999401092529297,
+          "outSlope": -0.27999401092529297,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.6169700026512146,
+          "value": 0.009156331419944763,
+          "inSlope": -0.16454963386058807,
+          "outSlope": -0.16454963386058807,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.9958170652389526,
+          "value": 0.05071133375167847,
+          "inSlope": 0.10968806594610214,
+          "outSlope": 0.10968806594610214,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.0
+        }
+      ],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 0
+    },
+    {
+      "m_Curve": [
+        {
+          "time": -0.004167675971984863,
+          "value": 0.06604641675949097,
+          "inSlope": -0.5594640970230103,
+          "outSlope": -0.5594640970230103,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.12332534790039062,
+          "value": -0.0052813515067100525,
+          "inSlope": 0.04435887932777405,
+          "outSlope": 0.04435887932777405,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.2856758236885071,
+          "value": 0.09995128214359283,
+          "inSlope": 0.8705244064331055,
+          "outSlope": 0.8705244064331055,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.3664439916610718,
+          "value": 0.18822014331817627,
+          "inSlope": -0.09480035305023193,
+          "outSlope": -0.09480035305023193,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.5123862624168396,
+          "value": 0.0010539144277572632,
+          "inSlope": -0.5525307059288025,
+          "outSlope": -0.5525307059288025,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.3333333432674408
+        },
+        {
+          "time": 0.9916666746139526,
+          "value": 0.08608120679855347,
+          "inSlope": 0.17740614712238312,
+          "outSlope": 0.17740614712238312,
+          "weightedMode": 0,
+          "inWeight": 0.3333333432674408,
+          "outWeight": 0.0
+        }
+      ],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 0
+    }
+  ],
+  "totalSwimTime": 3.5,
+  "fishCounters": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1931060534803046167
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8262755561059614095
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5524752434323372869
+    }
+  ],
+  "fishCounterSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8896726345142993120
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2464858021449189772
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8873604811823232076
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 710620050096974216
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1319388005954028525
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6611870561221127918
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5338960174330456693
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7686783005349433067
+    }
+  ],
+  "caughtFish": {
+    "m_FileID": 0,
+    "m_PathID": 6937987582779612041
+  },
+  "alert": {
+    "m_FileID": 0,
+    "m_PathID": 8256626492885384854
+  },
+  "caughtFishScale": 0.30000001192092896,
+  "onHookSfx": {
+    "m_FileID": 0,
+    "m_PathID": -5576936321644202843
+  },
+  "onMissSfx": {
+    "m_FileID": 0,
+    "m_PathID": 5962036487924598228
+  },
+  "onCatchSfx": {
+    "m_FileID": 0,
+    "m_PathID": -341569851911690342
+  }
+}

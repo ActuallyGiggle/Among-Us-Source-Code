@@ -1,0 +1,25 @@
+{
+  "m_Name": "AdjustSteeringGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 251,
+    "bytes[1]": 47,
+    "bytes[2]": 13,
+    "bytes[3]": 44,
+    "bytes[4]": 233,
+    "bytes[5]": 103,
+    "bytes[6]": 163,
+    "bytes[7]": 218,
+    "bytes[8]": 134,
+    "bytes[9]": 150,
+    "bytes[10]": 220,
+    "bytes[11]": 187,
+    "bytes[12]": 183,
+    "bytes[13]": 240,
+    "bytes[14]": 90,
+    "bytes[15]": 65
+  },
+  "m_ClassName": "AdjustSteeringGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "JudgeRole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 195,
+    "bytes[1]": 4,
+    "bytes[2]": 189,
+    "bytes[3]": 76,
+    "bytes[4]": 144,
+    "bytes[5]": 6,
+    "bytes[6]": 211,
+    "bytes[7]": 73,
+    "bytes[8]": 73,
+    "bytes[9]": 21,
+    "bytes[10]": 171,
+    "bytes[11]": 230,
+    "bytes[12]": 173,
+    "bytes[13]": 89,
+    "bytes[14]": 202,
+    "bytes[15]": 178
+  },
+  "m_ClassName": "JudgeRole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "PressStartToJoinExample_Assigner",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 194,
+    "bytes[1]": 5,
+    "bytes[2]": 189,
+    "bytes[3]": 153,
+    "bytes[4]": 106,
+    "bytes[5]": 35,
+    "bytes[6]": 59,
+    "bytes[7]": 48,
+    "bytes[8]": 152,
+    "bytes[9]": 71,
+    "bytes[10]": 146,
+    "bytes[11]": 197,
+    "bytes[12]": 94,
+    "bytes[13]": 16,
+    "bytes[14]": 20,
+    "bytes[15]": 189
+  },
+  "m_ClassName": "PressStartToJoinExample_Assigner",
+  "m_Namespace": "Rewired.Demos",
+  "m_AssemblyName": "Assembly-CSharp"
+}

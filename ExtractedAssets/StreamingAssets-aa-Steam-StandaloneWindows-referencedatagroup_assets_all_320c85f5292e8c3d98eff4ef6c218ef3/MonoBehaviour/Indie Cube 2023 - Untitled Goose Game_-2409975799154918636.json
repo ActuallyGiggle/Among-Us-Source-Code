@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Indie Cube 2023 - Untitled Goose Game",
+  "ids": [
+    "hat_bell",
+    "hat_gardener",
+    "hat_goosefloaty",
+    "nameplate_honk",
+    "nameplate_knife",
+    "pet_GoosePet",
+    "skin_GardenerSkin1skin",
+    "skin_Wimpskin",
+    "visor_gardenernose",
+    "visor_goose",
+    "visor_wimpglasses"
+  ],
+  "date": "2023-11-28-1"
+}

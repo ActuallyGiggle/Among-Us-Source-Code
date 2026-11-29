@@ -1,0 +1,31 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8561201596109964708
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1965986531876273656
+  },
+  "m_Name": "",
+  "hitbox": {
+    "m_FileID": 0,
+    "m_PathID": -6130151144725849552
+  },
+  "WireColors": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2003682591533135840
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4734274106881641605
+    }
+  ],
+  "BaseSymbol": {
+    "m_FileID": 0,
+    "m_PathID": 3048953102957158985
+  },
+  "WireId": 0
+}

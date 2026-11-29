@@ -1,0 +1,25 @@
+{
+  "m_Name": "DebugAnalytics",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 49,
+    "bytes[1]": 22,
+    "bytes[2]": 66,
+    "bytes[3]": 54,
+    "bytes[4]": 76,
+    "bytes[5]": 132,
+    "bytes[6]": 132,
+    "bytes[7]": 185,
+    "bytes[8]": 181,
+    "bytes[9]": 125,
+    "bytes[10]": 22,
+    "bytes[11]": 181,
+    "bytes[12]": 245,
+    "bytes[13]": 13,
+    "bytes[14]": 233,
+    "bytes[15]": 203
+  },
+  "m_ClassName": "DebugAnalytics",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

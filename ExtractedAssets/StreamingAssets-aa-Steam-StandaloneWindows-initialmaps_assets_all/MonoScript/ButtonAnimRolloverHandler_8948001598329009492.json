@@ -1,0 +1,25 @@
+{
+  "m_Name": "ButtonAnimRolloverHandler",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 147,
+    "bytes[1]": 237,
+    "bytes[2]": 152,
+    "bytes[3]": 56,
+    "bytes[4]": 147,
+    "bytes[5]": 40,
+    "bytes[6]": 35,
+    "bytes[7]": 249,
+    "bytes[8]": 45,
+    "bytes[9]": 9,
+    "bytes[10]": 79,
+    "bytes[11]": 100,
+    "bytes[12]": 84,
+    "bytes[13]": 118,
+    "bytes[14]": 154,
+    "bytes[15]": 224
+  },
+  "m_ClassName": "ButtonAnimRolloverHandler",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

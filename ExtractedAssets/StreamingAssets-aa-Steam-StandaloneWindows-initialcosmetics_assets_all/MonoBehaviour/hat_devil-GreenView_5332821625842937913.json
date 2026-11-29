@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "hat_devil-GreenView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": 265643903879112041
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": -7121624291126312012
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -625992531140495615
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": -2092276174121491505
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

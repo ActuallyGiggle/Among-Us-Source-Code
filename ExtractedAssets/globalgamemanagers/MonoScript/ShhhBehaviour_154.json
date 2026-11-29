@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShhhBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 0,
+    "bytes[1]": 116,
+    "bytes[2]": 206,
+    "bytes[3]": 96,
+    "bytes[4]": 124,
+    "bytes[5]": 192,
+    "bytes[6]": 37,
+    "bytes[7]": 125,
+    "bytes[8]": 228,
+    "bytes[9]": 126,
+    "bytes[10]": 156,
+    "bytes[11]": 70,
+    "bytes[12]": 128,
+    "bytes[13]": 46,
+    "bytes[14]": 151,
+    "bytes[15]": 58
+  },
+  "m_ClassName": "ShhhBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

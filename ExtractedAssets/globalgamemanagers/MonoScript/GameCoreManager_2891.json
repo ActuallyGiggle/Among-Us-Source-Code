@@ -1,0 +1,25 @@
+{
+  "m_Name": "GameCoreManager",
+  "m_ExecutionOrder": -800,
+  "m_PropertiesHash": {
+    "bytes[0]": 19,
+    "bytes[1]": 193,
+    "bytes[2]": 83,
+    "bytes[3]": 196,
+    "bytes[4]": 149,
+    "bytes[5]": 76,
+    "bytes[6]": 63,
+    "bytes[7]": 62,
+    "bytes[8]": 71,
+    "bytes[9]": 184,
+    "bytes[10]": 166,
+    "bytes[11]": 4,
+    "bytes[12]": 26,
+    "bytes[13]": 8,
+    "bytes[14]": 202,
+    "bytes[15]": 219
+  },
+  "m_ClassName": "GameCoreManager",
+  "m_Namespace": "GameCore",
+  "m_AssemblyName": "Assembly-CSharp"
+}

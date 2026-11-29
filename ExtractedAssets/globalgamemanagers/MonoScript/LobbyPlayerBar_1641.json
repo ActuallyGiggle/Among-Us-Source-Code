@@ -1,0 +1,25 @@
+{
+  "m_Name": "LobbyPlayerBar",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 16,
+    "bytes[1]": 217,
+    "bytes[2]": 251,
+    "bytes[3]": 161,
+    "bytes[4]": 48,
+    "bytes[5]": 163,
+    "bytes[6]": 92,
+    "bytes[7]": 55,
+    "bytes[8]": 52,
+    "bytes[9]": 34,
+    "bytes[10]": 120,
+    "bytes[11]": 195,
+    "bytes[12]": 31,
+    "bytes[13]": 167,
+    "bytes[14]": 70,
+    "bytes[15]": 89
+  },
+  "m_ClassName": "LobbyPlayerBar",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

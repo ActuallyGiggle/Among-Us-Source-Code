@@ -1,0 +1,53 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4770889038009319870
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1434662590999122765
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "BarrierMap": {
+    "m_FileID": 0,
+    "m_PathID": 8049970488086795500
+  },
+  "fillTile": {
+    "m_FileID": 0,
+    "m_PathID": -1895479003681813242
+  },
+  "controlTile": {
+    "m_FileID": 0,
+    "m_PathID": 2156370810879166222
+  },
+  "barrierTile": {
+    "m_FileID": 0,
+    "m_PathID": 3208744828960972793
+  },
+  "pulseCircle1": {
+    "m_FileID": 0,
+    "m_PathID": -2834615034517264923
+  },
+  "pulseCircle2": {
+    "m_FileID": 0,
+    "m_PathID": -190893296689360608
+  },
+  "NodeMove": {
+    "m_FileID": 0,
+    "m_PathID": 9138671780180875641
+  }
+}

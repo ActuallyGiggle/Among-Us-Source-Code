@@ -1,0 +1,25 @@
+{
+  "m_Name": "ReportReasonScreen",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 137,
+    "bytes[1]": 157,
+    "bytes[2]": 72,
+    "bytes[3]": 142,
+    "bytes[4]": 148,
+    "bytes[5]": 137,
+    "bytes[6]": 130,
+    "bytes[7]": 209,
+    "bytes[8]": 172,
+    "bytes[9]": 83,
+    "bytes[10]": 85,
+    "bytes[11]": 248,
+    "bytes[12]": 150,
+    "bytes[13]": 40,
+    "bytes[14]": 200,
+    "bytes[15]": 21
+  },
+  "m_ClassName": "ReportReasonScreen",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

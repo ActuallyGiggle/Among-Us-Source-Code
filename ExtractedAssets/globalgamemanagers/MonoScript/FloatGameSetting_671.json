@@ -1,0 +1,25 @@
+{
+  "m_Name": "FloatGameSetting",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 84,
+    "bytes[1]": 140,
+    "bytes[2]": 246,
+    "bytes[3]": 129,
+    "bytes[4]": 69,
+    "bytes[5]": 205,
+    "bytes[6]": 78,
+    "bytes[7]": 97,
+    "bytes[8]": 24,
+    "bytes[9]": 135,
+    "bytes[10]": 253,
+    "bytes[11]": 29,
+    "bytes[12]": 103,
+    "bytes[13]": 38,
+    "bytes[14]": 99,
+    "bytes[15]": 153
+  },
+  "m_ClassName": "FloatGameSetting",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

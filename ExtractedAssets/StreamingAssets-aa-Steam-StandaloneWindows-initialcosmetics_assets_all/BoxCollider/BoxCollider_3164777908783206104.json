@@ -1,0 +1,30 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6811870852526940572
+  },
+  "m_Material": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_IncludeLayers": {
+    "m_Bits": 0
+  },
+  "m_ExcludeLayers": {
+    "m_Bits": 0
+  },
+  "m_LayerOverridePriority": 0,
+  "m_IsTrigger": false,
+  "m_ProvidesContacts": false,
+  "m_Enabled": true,
+  "m_Size": {
+    "x": 0.6322067379951477,
+    "y": 0.290848046541214,
+    "z": 1.0
+  },
+  "m_Center": {
+    "x": 0.5413638949394226,
+    "y": 0.0022693427745252848,
+    "z": 0.0
+  }
+}

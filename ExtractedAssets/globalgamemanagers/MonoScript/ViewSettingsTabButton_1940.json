@@ -1,0 +1,25 @@
+{
+  "m_Name": "ViewSettingsTabButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 64,
+    "bytes[1]": 247,
+    "bytes[2]": 175,
+    "bytes[3]": 199,
+    "bytes[4]": 77,
+    "bytes[5]": 42,
+    "bytes[6]": 7,
+    "bytes[7]": 129,
+    "bytes[8]": 98,
+    "bytes[9]": 192,
+    "bytes[10]": 132,
+    "bytes[11]": 53,
+    "bytes[12]": 183,
+    "bytes[13]": 95,
+    "bytes[14]": 31,
+    "bytes[15]": 117
+  },
+  "m_ClassName": "ViewSettingsTabButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

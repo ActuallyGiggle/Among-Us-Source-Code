@@ -1,0 +1,26 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "hats-baseball_caps",
+    "ids": [
+        "hat_pk01_BaseballCap",
+        "hat_baseball_White",
+        "hat_baseball_Yellow",
+        "hat_baseball_Red",
+        "hat_baseball_Purple",
+        "hat_baseball_Pink",
+        "hat_baseball_Orange",
+        "hat_baseball_Lilac",
+        "hat_baseball_LightGreen",
+        "hat_baseball_Lightblue",
+        "hat_baseball_Green",
+        "hat_baseball_Black"
+    ]
+}

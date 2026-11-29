@@ -1,0 +1,25 @@
+{
+  "m_Name": "QuickChatPreviewField",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 117,
+    "bytes[1]": 78,
+    "bytes[2]": 128,
+    "bytes[3]": 86,
+    "bytes[4]": 155,
+    "bytes[5]": 215,
+    "bytes[6]": 67,
+    "bytes[7]": 181,
+    "bytes[8]": 16,
+    "bytes[9]": 231,
+    "bytes[10]": 51,
+    "bytes[11]": 159,
+    "bytes[12]": 245,
+    "bytes[13]": 76,
+    "bytes[14]": 202,
+    "bytes[15]": 108
+  },
+  "m_ClassName": "QuickChatPreviewField",
+  "m_Namespace": "AmongUs.QuickChat",
+  "m_AssemblyName": "Assembly-CSharp"
+}

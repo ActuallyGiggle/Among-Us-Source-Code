@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlatformTextTranslationTMP",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 88,
+    "bytes[1]": 253,
+    "bytes[2]": 220,
+    "bytes[3]": 126,
+    "bytes[4]": 97,
+    "bytes[5]": 152,
+    "bytes[6]": 106,
+    "bytes[7]": 117,
+    "bytes[8]": 26,
+    "bytes[9]": 220,
+    "bytes[10]": 207,
+    "bytes[11]": 213,
+    "bytes[12]": 75,
+    "bytes[13]": 154,
+    "bytes[14]": 157,
+    "bytes[15]": 100
+  },
+  "m_ClassName": "PlatformTextTranslationTMP",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

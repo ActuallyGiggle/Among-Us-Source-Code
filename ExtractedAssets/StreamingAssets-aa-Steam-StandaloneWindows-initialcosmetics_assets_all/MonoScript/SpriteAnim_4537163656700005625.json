@@ -1,0 +1,25 @@
+{
+  "m_Name": "SpriteAnim",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 199,
+    "bytes[1]": 203,
+    "bytes[2]": 17,
+    "bytes[3]": 153,
+    "bytes[4]": 143,
+    "bytes[5]": 160,
+    "bytes[6]": 70,
+    "bytes[7]": 149,
+    "bytes[8]": 110,
+    "bytes[9]": 221,
+    "bytes[10]": 159,
+    "bytes[11]": 79,
+    "bytes[12]": 145,
+    "bytes[13]": 111,
+    "bytes[14]": 38,
+    "bytes[15]": 253
+  },
+  "m_ClassName": "SpriteAnim",
+  "m_Namespace": "PowerTools",
+  "m_AssemblyName": "Assembly-CSharp"
+}

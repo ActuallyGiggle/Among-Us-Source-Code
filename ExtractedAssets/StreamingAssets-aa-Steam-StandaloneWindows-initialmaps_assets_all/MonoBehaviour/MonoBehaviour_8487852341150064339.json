@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4219671473512677707
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2377720774426221476
+  },
+  "m_Name": "",
+  "Upper": {
+    "m_FileID": 0,
+    "m_PathID": -5947008558125876646
+  },
+  "Lower": {
+    "m_FileID": 0,
+    "m_PathID": -5674565787896531347
+  },
+  "Speed": 30.0
+}

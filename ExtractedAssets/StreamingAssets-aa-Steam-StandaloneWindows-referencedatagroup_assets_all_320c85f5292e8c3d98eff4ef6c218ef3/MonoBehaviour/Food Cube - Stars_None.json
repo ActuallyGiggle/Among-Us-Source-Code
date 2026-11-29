@@ -1,0 +1,53 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Food Cube - Stars",
+    "ids": [
+        "hat_Baguette",
+        "hat_BreadLoaf",
+        "hat_Butter",
+        "hat_OrangeHat",
+        "hat_PancakeStack",
+        "hat_Pineapple",
+        "hat_PizzaSliceHat",
+        "hat_StrawberryLeavesHat",
+        "hat_ToastButterHat",
+        "nameplate_BlimeyPlate",
+        "nameplate_BreadPlate",
+        "nameplate_EggPlate",
+        "nameplate_PinkPlate",
+        "nameplate_PizzaPlate",
+        "nameplate_PlatePlate",
+        "pet_BredPet",
+        "pet_ChewiePet",
+        "pet_HamPet",
+        "skin_Bananaskin",
+        "skin_BlueApronskin",
+        "skin_BlueSuspskin",
+        "skin_ChefBlackskin",
+        "skin_Hotdogskin",
+        "skin_OrangeSuspskin",
+        "skin_PinkApronskin",
+        "skin_PinkSuspskin",
+        "skin_YellowApronskin",
+        "skin_YellowSuspskin",
+        "visor_BaconVisor",
+        "visor_BananaVisor",
+        "visor_BubbleBumVisor",
+        "visor_CucumberVisor",
+        "visor_IceCreamChocolateVisor",
+        "visor_IceCreamMintVisor",
+        "visor_IceCreamStrawberryVisor",
+        "visor_IceCreamUbeVisor",
+        "visor_PizzaVisor",
+        "visor_ToastVisor"
+    ],
+    "date": "2022-07-20"
+}

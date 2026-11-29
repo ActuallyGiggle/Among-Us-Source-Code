@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShadowCollab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 247,
+    "bytes[1]": 7,
+    "bytes[2]": 77,
+    "bytes[3]": 121,
+    "bytes[4]": 162,
+    "bytes[5]": 110,
+    "bytes[6]": 97,
+    "bytes[7]": 4,
+    "bytes[8]": 146,
+    "bytes[9]": 67,
+    "bytes[10]": 39,
+    "bytes[11]": 101,
+    "bytes[12]": 144,
+    "bytes[13]": 109,
+    "bytes[14]": 60,
+    "bytes[15]": 161
+  },
+  "m_ClassName": "ShadowCollab",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

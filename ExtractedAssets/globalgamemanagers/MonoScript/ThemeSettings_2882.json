@@ -1,0 +1,25 @@
+{
+  "m_Name": "ThemeSettings",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 56,
+    "bytes[1]": 63,
+    "bytes[2]": 51,
+    "bytes[3]": 176,
+    "bytes[4]": 194,
+    "bytes[5]": 56,
+    "bytes[6]": 158,
+    "bytes[7]": 149,
+    "bytes[8]": 107,
+    "bytes[9]": 230,
+    "bytes[10]": 191,
+    "bytes[11]": 118,
+    "bytes[12]": 190,
+    "bytes[13]": 8,
+    "bytes[14]": 208,
+    "bytes[15]": 186
+  },
+  "m_ClassName": "ThemeSettings",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

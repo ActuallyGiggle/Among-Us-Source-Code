@@ -1,0 +1,25 @@
+{
+  "m_Name": "InventoryManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 103,
+    "bytes[1]": 33,
+    "bytes[2]": 171,
+    "bytes[3]": 218,
+    "bytes[4]": 118,
+    "bytes[5]": 247,
+    "bytes[6]": 79,
+    "bytes[7]": 47,
+    "bytes[8]": 225,
+    "bytes[9]": 56,
+    "bytes[10]": 128,
+    "bytes[11]": 190,
+    "bytes[12]": 32,
+    "bytes[13]": 167,
+    "bytes[14]": 123,
+    "bytes[15]": 49
+  },
+  "m_ClassName": "InventoryManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

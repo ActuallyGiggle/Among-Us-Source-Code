@@ -1,0 +1,49 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4057729913421439464
+  },
+  "m_Name": "Bundle_pet_alien2",
+  "BundleSize": 0,
+  "productId": "pet_alien2",
+  "beanCost": 0,
+  "starCost": 30,
+  "cosmetics": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2639863839246013313
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4777513825895024956
+    }
+  ],
+  "StoreImage": {
+    "m_FileID": 0,
+    "m_PathID": -7698095274788578123
+  },
+  "NotInStore": 0,
+  "Free": 0,
+  "paidOnMobile": 0,
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  }
+}

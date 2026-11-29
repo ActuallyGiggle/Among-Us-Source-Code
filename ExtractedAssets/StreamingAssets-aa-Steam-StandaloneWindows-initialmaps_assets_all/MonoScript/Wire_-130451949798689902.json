@@ -1,0 +1,25 @@
+{
+  "m_Name": "Wire",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 150,
+    "bytes[1]": 249,
+    "bytes[2]": 182,
+    "bytes[3]": 47,
+    "bytes[4]": 147,
+    "bytes[5]": 72,
+    "bytes[6]": 93,
+    "bytes[7]": 44,
+    "bytes[8]": 72,
+    "bytes[9]": 4,
+    "bytes[10]": 159,
+    "bytes[11]": 151,
+    "bytes[12]": 245,
+    "bytes[13]": 28,
+    "bytes[14]": 21,
+    "bytes[15]": 141
+  },
+  "m_ClassName": "Wire",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

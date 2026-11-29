@@ -1,0 +1,25 @@
+{
+  "m_Name": "TranslationController",
+  "m_ExecutionOrder": 200,
+  "m_PropertiesHash": {
+    "bytes[0]": 67,
+    "bytes[1]": 61,
+    "bytes[2]": 216,
+    "bytes[3]": 141,
+    "bytes[4]": 99,
+    "bytes[5]": 205,
+    "bytes[6]": 48,
+    "bytes[7]": 38,
+    "bytes[8]": 252,
+    "bytes[9]": 235,
+    "bytes[10]": 148,
+    "bytes[11]": 177,
+    "bytes[12]": 236,
+    "bytes[13]": 123,
+    "bytes[14]": 18,
+    "bytes[15]": 26
+  },
+  "m_ClassName": "TranslationController",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

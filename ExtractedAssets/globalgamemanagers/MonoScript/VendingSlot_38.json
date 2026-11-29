@@ -1,0 +1,25 @@
+{
+  "m_Name": "VendingSlot",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 83,
+    "bytes[1]": 119,
+    "bytes[2]": 36,
+    "bytes[3]": 236,
+    "bytes[4]": 103,
+    "bytes[5]": 96,
+    "bytes[6]": 155,
+    "bytes[7]": 103,
+    "bytes[8]": 184,
+    "bytes[9]": 147,
+    "bytes[10]": 147,
+    "bytes[11]": 0,
+    "bytes[12]": 124,
+    "bytes[13]": 218,
+    "bytes[14]": 96,
+    "bytes[15]": 62
+  },
+  "m_ClassName": "VendingSlot",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

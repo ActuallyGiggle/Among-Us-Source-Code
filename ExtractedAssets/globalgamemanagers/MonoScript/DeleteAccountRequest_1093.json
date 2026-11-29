@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeleteAccountRequest",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 46,
+    "bytes[1]": 225,
+    "bytes[2]": 18,
+    "bytes[3]": 93,
+    "bytes[4]": 109,
+    "bytes[5]": 93,
+    "bytes[6]": 74,
+    "bytes[7]": 142,
+    "bytes[8]": 95,
+    "bytes[9]": 232,
+    "bytes[10]": 209,
+    "bytes[11]": 149,
+    "bytes[12]": 163,
+    "bytes[13]": 57,
+    "bytes[14]": 204,
+    "bytes[15]": 31
+  },
+  "m_ClassName": "DeleteAccountRequest",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

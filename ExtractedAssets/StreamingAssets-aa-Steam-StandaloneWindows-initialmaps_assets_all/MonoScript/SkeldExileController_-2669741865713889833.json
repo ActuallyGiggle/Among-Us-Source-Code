@@ -1,0 +1,25 @@
+{
+  "m_Name": "SkeldExileController",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 236,
+    "bytes[1]": 144,
+    "bytes[2]": 90,
+    "bytes[3]": 66,
+    "bytes[4]": 135,
+    "bytes[5]": 105,
+    "bytes[6]": 43,
+    "bytes[7]": 26,
+    "bytes[8]": 200,
+    "bytes[9]": 179,
+    "bytes[10]": 107,
+    "bytes[11]": 158,
+    "bytes[12]": 115,
+    "bytes[13]": 240,
+    "bytes[14]": 145,
+    "bytes[15]": 153
+  },
+  "m_ClassName": "SkeldExileController",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

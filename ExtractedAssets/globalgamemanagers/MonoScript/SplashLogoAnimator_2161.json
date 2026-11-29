@@ -1,0 +1,25 @@
+{
+  "m_Name": "SplashLogoAnimator",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 130,
+    "bytes[1]": 208,
+    "bytes[2]": 11,
+    "bytes[3]": 239,
+    "bytes[4]": 72,
+    "bytes[5]": 164,
+    "bytes[6]": 200,
+    "bytes[7]": 132,
+    "bytes[8]": 92,
+    "bytes[9]": 193,
+    "bytes[10]": 93,
+    "bytes[11]": 15,
+    "bytes[12]": 20,
+    "bytes[13]": 219,
+    "bytes[14]": 206,
+    "bytes[15]": 148
+  },
+  "m_ClassName": "SplashLogoAnimator",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

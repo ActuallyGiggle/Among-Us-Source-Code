@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6436849070879502455
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7475455201030634050
+  },
+  "m_Name": "",
+  "OpenDoorImage": {
+    "m_FileID": 0,
+    "m_PathID": 945555451315917609
+  },
+  "CloseDoorImage": {
+    "m_FileID": 0,
+    "m_PathID": 4782019614356770935
+  }
+}

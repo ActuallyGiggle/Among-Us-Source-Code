@@ -1,0 +1,26 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 7049934692477613338
+    },
+    "m_Name": "Star Bundle 20",
+    "epicId": "2297cef6766a410fb5f36563ab69824d",
+    "productId": "star_bundle_20",
+    "SteamAppId": "1",
+    "SteamPrice": "",
+    "price": 1.9900000095367432,
+    "starAmount": 20,
+    "StoreImage": {
+        "m_FileID": 0,
+        "m_PathID": 6884047257998868220
+    },
+    "StoreBackImage": {
+        "m_FileID": 0,
+        "m_PathID": -189325105017317740
+    }
+}

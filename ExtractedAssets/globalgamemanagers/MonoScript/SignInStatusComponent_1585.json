@@ -1,0 +1,25 @@
+{
+  "m_Name": "SignInStatusComponent",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 174,
+    "bytes[1]": 212,
+    "bytes[2]": 137,
+    "bytes[3]": 156,
+    "bytes[4]": 62,
+    "bytes[5]": 137,
+    "bytes[6]": 132,
+    "bytes[7]": 7,
+    "bytes[8]": 38,
+    "bytes[9]": 18,
+    "bytes[10]": 62,
+    "bytes[11]": 252,
+    "bytes[12]": 218,
+    "bytes[13]": 14,
+    "bytes[14]": 58,
+    "bytes[15]": 185
+  },
+  "m_ClassName": "SignInStatusComponent",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

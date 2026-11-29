@@ -1,0 +1,25 @@
+{
+  "m_Name": "LocalizedStringProvider",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 119,
+    "bytes[1]": 132,
+    "bytes[2]": 193,
+    "bytes[3]": 53,
+    "bytes[4]": 18,
+    "bytes[5]": 210,
+    "bytes[6]": 20,
+    "bytes[7]": 11,
+    "bytes[8]": 203,
+    "bytes[9]": 71,
+    "bytes[10]": 28,
+    "bytes[11]": 221,
+    "bytes[12]": 49,
+    "bytes[13]": 65,
+    "bytes[14]": 219,
+    "bytes[15]": 83
+  },
+  "m_ClassName": "LocalizedStringProvider",
+  "m_Namespace": "Rewired.Localization",
+  "m_AssemblyName": "Assembly-CSharp"
+}

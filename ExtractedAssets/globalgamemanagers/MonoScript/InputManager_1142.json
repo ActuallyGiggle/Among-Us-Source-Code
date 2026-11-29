@@ -1,0 +1,25 @@
+{
+  "m_Name": "InputManager",
+  "m_ExecutionOrder": -32000,
+  "m_PropertiesHash": {
+    "bytes[0]": 205,
+    "bytes[1]": 209,
+    "bytes[2]": 73,
+    "bytes[3]": 43,
+    "bytes[4]": 254,
+    "bytes[5]": 101,
+    "bytes[6]": 158,
+    "bytes[7]": 167,
+    "bytes[8]": 126,
+    "bytes[9]": 58,
+    "bytes[10]": 66,
+    "bytes[11]": 29,
+    "bytes[12]": 31,
+    "bytes[13]": 243,
+    "bytes[14]": 41,
+    "bytes[15]": 233
+  },
+  "m_ClassName": "InputManager",
+  "m_Namespace": "Rewired",
+  "m_AssemblyName": "Assembly-CSharp"
+}

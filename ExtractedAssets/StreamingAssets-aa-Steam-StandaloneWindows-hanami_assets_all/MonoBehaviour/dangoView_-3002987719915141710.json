@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "dangoView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -3024129975463921836
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 5672257227601813929
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -6090936338032776568
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": -4108790752794878658
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

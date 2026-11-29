@@ -1,0 +1,25 @@
+{
+  "m_Name": "SpriteParticleSystem",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 129,
+    "bytes[1]": 14,
+    "bytes[2]": 7,
+    "bytes[3]": 253,
+    "bytes[4]": 75,
+    "bytes[5]": 70,
+    "bytes[6]": 100,
+    "bytes[7]": 202,
+    "bytes[8]": 202,
+    "bytes[9]": 75,
+    "bytes[10]": 183,
+    "bytes[11]": 228,
+    "bytes[12]": 226,
+    "bytes[13]": 136,
+    "bytes[14]": 92,
+    "bytes[15]": 12
+  },
+  "m_ClassName": "SpriteParticleSystem",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

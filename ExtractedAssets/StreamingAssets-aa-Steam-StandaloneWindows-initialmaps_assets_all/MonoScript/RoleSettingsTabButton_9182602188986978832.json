@@ -1,0 +1,25 @@
+{
+  "m_Name": "RoleSettingsTabButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 157,
+    "bytes[1]": 214,
+    "bytes[2]": 70,
+    "bytes[3]": 227,
+    "bytes[4]": 32,
+    "bytes[5]": 10,
+    "bytes[6]": 134,
+    "bytes[7]": 165,
+    "bytes[8]": 226,
+    "bytes[9]": 175,
+    "bytes[10]": 64,
+    "bytes[11]": 171,
+    "bytes[12]": 22,
+    "bytes[13]": 108,
+    "bytes[14]": 88,
+    "bytes[15]": 156
+  },
+  "m_ClassName": "RoleSettingsTabButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,19 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "hats-cateyes",
+    "ids": [
+        "hat_pkHW01_CatEyes",
+        "hat_cat_grey",
+        "hat_cat_orange",
+        "hat_cat_pink",
+        "hat_cat_snow"
+    ]
+}

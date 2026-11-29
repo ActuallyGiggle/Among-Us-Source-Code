@@ -1,0 +1,22 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "hats-dorags",
+    "ids": [
+        "hat_pk04_DoRag",
+        "hat_Dorag_Yellow",
+        "hat_Dorag_Black",
+        "hat_Dorag_Desert",
+        "hat_Dorag_Jungle",
+        "hat_Dorag_Purple",
+        "hat_Dorag_Sky",
+        "hat_Dorag_Snow"
+    ]
+}

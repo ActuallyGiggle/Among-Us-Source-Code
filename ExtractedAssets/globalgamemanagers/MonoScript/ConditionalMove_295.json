@@ -1,0 +1,25 @@
+{
+  "m_Name": "ConditionalMove",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 100,
+    "bytes[1]": 146,
+    "bytes[2]": 14,
+    "bytes[3]": 150,
+    "bytes[4]": 179,
+    "bytes[5]": 218,
+    "bytes[6]": 137,
+    "bytes[7]": 117,
+    "bytes[8]": 84,
+    "bytes[9]": 162,
+    "bytes[10]": 178,
+    "bytes[11]": 152,
+    "bytes[12]": 4,
+    "bytes[13]": 174,
+    "bytes[14]": 130,
+    "bytes[15]": 135
+  },
+  "m_ClassName": "ConditionalMove",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

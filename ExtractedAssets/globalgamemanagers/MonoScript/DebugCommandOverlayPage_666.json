@@ -1,0 +1,25 @@
+{
+  "m_Name": "DebugCommandOverlayPage",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 50,
+    "bytes[1]": 220,
+    "bytes[2]": 36,
+    "bytes[3]": 8,
+    "bytes[4]": 109,
+    "bytes[5]": 200,
+    "bytes[6]": 185,
+    "bytes[7]": 49,
+    "bytes[8]": 159,
+    "bytes[9]": 52,
+    "bytes[10]": 246,
+    "bytes[11]": 81,
+    "bytes[12]": 102,
+    "bytes[13]": 124,
+    "bytes[14]": 25,
+    "bytes[15]": 102
+  },
+  "m_ClassName": "DebugCommandOverlayPage",
+  "m_Namespace": "Innersloth.DebugTool",
+  "m_AssemblyName": "Assembly-CSharp"
+}

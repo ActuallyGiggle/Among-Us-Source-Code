@@ -1,0 +1,25 @@
+{
+  "m_Name": "EdgeTransition",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 89,
+    "bytes[1]": 154,
+    "bytes[2]": 51,
+    "bytes[3]": 65,
+    "bytes[4]": 40,
+    "bytes[5]": 238,
+    "bytes[6]": 252,
+    "bytes[7]": 254,
+    "bytes[8]": 227,
+    "bytes[9]": 209,
+    "bytes[10]": 255,
+    "bytes[11]": 70,
+    "bytes[12]": 251,
+    "bytes[13]": 55,
+    "bytes[14]": 34,
+    "bytes[15]": 4
+  },
+  "m_ClassName": "EdgeTransition",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

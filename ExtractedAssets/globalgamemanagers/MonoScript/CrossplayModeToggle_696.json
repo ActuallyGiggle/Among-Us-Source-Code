@@ -1,0 +1,25 @@
+{
+  "m_Name": "CrossplayModeToggle",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 232,
+    "bytes[1]": 229,
+    "bytes[2]": 93,
+    "bytes[3]": 70,
+    "bytes[4]": 108,
+    "bytes[5]": 177,
+    "bytes[6]": 49,
+    "bytes[7]": 10,
+    "bytes[8]": 171,
+    "bytes[9]": 180,
+    "bytes[10]": 139,
+    "bytes[11]": 87,
+    "bytes[12]": 201,
+    "bytes[13]": 107,
+    "bytes[14]": 90,
+    "bytes[15]": 110
+  },
+  "m_ClassName": "CrossplayModeToggle",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

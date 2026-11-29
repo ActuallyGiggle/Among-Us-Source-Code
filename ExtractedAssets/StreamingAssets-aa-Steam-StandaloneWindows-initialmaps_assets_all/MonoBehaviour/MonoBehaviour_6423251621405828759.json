@@ -1,0 +1,31 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4248633745892411161
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7964479775672360077
+  },
+  "m_Name": "",
+  "CamName": "",
+  "NewName": 0,
+  "Images": [],
+  "CamSize": 3.0999999046325684,
+  "CamAspect": 1.0,
+  "Offset": {
+    "x": -0.4699999988079071,
+    "y": 0.5799999833106995,
+    "z": 0.0
+  },
+  "OnAnim": {
+    "m_FileID": 0,
+    "m_PathID": 8880174174139680902
+  },
+  "OffAnim": {
+    "m_FileID": 0,
+    "m_PathID": 4840834831300958349
+  },
+  "camNameString": 0
+}

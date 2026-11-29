@@ -1,0 +1,25 @@
+{
+  "m_Name": "CosmeticData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 185,
+    "bytes[1]": 195,
+    "bytes[2]": 202,
+    "bytes[3]": 109,
+    "bytes[4]": 211,
+    "bytes[5]": 156,
+    "bytes[6]": 97,
+    "bytes[7]": 60,
+    "bytes[8]": 56,
+    "bytes[9]": 111,
+    "bytes[10]": 195,
+    "bytes[11]": 118,
+    "bytes[12]": 136,
+    "bytes[13]": 206,
+    "bytes[14]": 233,
+    "bytes[15]": 20
+  },
+  "m_ClassName": "CosmeticData",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

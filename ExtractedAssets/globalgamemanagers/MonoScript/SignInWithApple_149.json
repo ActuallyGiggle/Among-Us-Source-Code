@@ -1,0 +1,25 @@
+{
+  "m_Name": "SignInWithApple",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 176,
+    "bytes[1]": 23,
+    "bytes[2]": 131,
+    "bytes[3]": 156,
+    "bytes[4]": 150,
+    "bytes[5]": 145,
+    "bytes[6]": 40,
+    "bytes[7]": 238,
+    "bytes[8]": 170,
+    "bytes[9]": 186,
+    "bytes[10]": 251,
+    "bytes[11]": 255,
+    "bytes[12]": 174,
+    "bytes[13]": 120,
+    "bytes[14]": 141,
+    "bytes[15]": 140
+  },
+  "m_ClassName": "SignInWithApple",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

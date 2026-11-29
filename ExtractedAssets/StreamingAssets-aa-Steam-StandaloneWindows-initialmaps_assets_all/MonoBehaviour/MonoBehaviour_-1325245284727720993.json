@@ -1,0 +1,165 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 336750698846486268
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5156192101849145836
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "draggable": {
+    "m_FileID": 0,
+    "m_PathID": 36396686846648698
+  },
+  "liftMultiplierCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0026092529296875,
+        "value": 0.442352294921875,
+        "inSlope": -0.6479504704475403,
+        "outSlope": -0.6479504704475403,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.057495445013046265
+      },
+      {
+        "time": 0.99591064453125,
+        "value": 0.19849279522895813,
+        "inSlope": 0.00922190397977829,
+        "outSlope": 0.00922190397977829,
+        "weightedMode": 0,
+        "inWeight": 0.10266038030385971,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "controllerButtonDelay": 0.10000000149011612,
+  "controllerRaiseAmount": 0.4000000059604645,
+  "controllerPullAmount": 0.4000000059604645,
+  "raiseAnimSpeed": 5.0,
+  "pullAnimSpeed": 5.0,
+  "rope": {
+    "m_FileID": 0,
+    "m_PathID": -2948060165880184806
+  },
+  "ropeTopPos": {
+    "x": 0.4625999927520752,
+    "y": 1.2978999614715576,
+    "z": -0.009999999776482582
+  },
+  "ropeBottomPos": {
+    "x": 0.6306999921798706,
+    "y": 0.6399000287055969,
+    "z": -0.009999999776482582
+  },
+  "ropeLength": {
+    "min": 0.75,
+    "max": 2.0999999046325684
+  },
+  "basket": {
+    "m_FileID": 0,
+    "m_PathID": 1552786094843889401
+  },
+  "basketSize": {
+    "min": 0.6000000238418579,
+    "max": 1.0
+  },
+  "basketTopPos": {
+    "x": 0.08100000023841858,
+    "y": -1.0720000267028809,
+    "z": -0.0010000000474974513
+  },
+  "basketBottomPos": {
+    "x": 0.125,
+    "y": -2.255000114440918,
+    "z": -0.0010000000474974513
+  },
+  "draggableRopeTopPos": {
+    "x": 0.20999999344348907,
+    "y": 1.649999976158142,
+    "z": -0.009999999776482582
+  },
+  "draggableRopeBottomPos": {
+    "x": -2.4800000190734863,
+    "y": -2.4200000762939453,
+    "z": -0.009999999776482582
+  },
+  "ropeTexture": {
+    "m_FileID": 0,
+    "m_PathID": -3847483131323465174
+  },
+  "redCircle": {
+    "m_FileID": 0,
+    "m_PathID": 5694402968532165296
+  },
+  "greenCircle": {
+    "m_FileID": 0,
+    "m_PathID": 6683430608136564564
+  },
+  "controllerHintContainer": {
+    "m_FileID": 0,
+    "m_PathID": 1406634076101986365
+  },
+  "pullOneShotSfx": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 985359077397978426
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1727786990752288508
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6331103107865978043
+    }
+  ],
+  "pullLoopSfx": {
+    "m_FileID": 0,
+    "m_PathID": 7489783819197444728
+  },
+  "pullLoopSfxVolumeCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 1.0,
+        "outSlope": 1.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 1.0,
+        "outSlope": 1.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "pullLoopSfxVolumeSpeed": 20.0
+}

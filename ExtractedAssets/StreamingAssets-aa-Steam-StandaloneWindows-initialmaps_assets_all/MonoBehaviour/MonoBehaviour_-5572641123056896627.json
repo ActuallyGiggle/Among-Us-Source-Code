@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7759425085200507476
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1946926240091657268
+  },
+  "m_Name": "",
+  "collider": {
+    "m_FileID": 0,
+    "m_PathID": 6956616974553845126
+  },
+  "targetSprite": {
+    "m_FileID": 0,
+    "m_PathID": -6385741378926437777
+  }
+}

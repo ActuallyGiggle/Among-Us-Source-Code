@@ -1,0 +1,25 @@
+{
+  "m_Name": "PressAnyButtonToJoinExample_GamePlayer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 59,
+    "bytes[1]": 98,
+    "bytes[2]": 221,
+    "bytes[3]": 122,
+    "bytes[4]": 137,
+    "bytes[5]": 10,
+    "bytes[6]": 94,
+    "bytes[7]": 240,
+    "bytes[8]": 251,
+    "bytes[9]": 130,
+    "bytes[10]": 179,
+    "bytes[11]": 113,
+    "bytes[12]": 232,
+    "bytes[13]": 156,
+    "bytes[14]": 174,
+    "bytes[15]": 211
+  },
+  "m_ClassName": "PressAnyButtonToJoinExample_GamePlayer",
+  "m_Namespace": "Rewired.Demos",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "gooseView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -8576341569606093444
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 7509424065013050469
+    },
+    "MatchPlayerColor": 0
+}

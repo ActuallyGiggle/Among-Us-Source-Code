@@ -1,0 +1,139 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 203367764013938969
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2460979204265845623
+  },
+  "m_Name": "",
+  "OnMouseOver": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "OnMouseOut": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "ControllerNav": {
+    "mode": 1,
+    "selectOnUp": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnDown": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnLeft": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnRight": {
+      "m_FileID": 0,
+      "m_PathID": 1860700079955472213
+    }
+  },
+  "ClickMask": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Colliders": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7323243833768415694
+    }
+  ],
+  "OnClick": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "ClickSound": {
+    "m_FileID": 0,
+    "m_PathID": -583070260494416817
+  },
+  "HoverSound": {
+    "m_FileID": 0,
+    "m_PathID": 6727036584742582422
+  },
+  "OnUp": 1,
+  "OnDown": 0,
+  "OnRepeat": 0,
+  "OnUpGraphic": 0,
+  "OnDownGraphic": 0,
+  "RepeatDuration": 0.30000001192092896,
+  "HeldButtonSprite": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "TargetActionButton": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "HoldToUse": 0,
+  "selectedSprites": {
+    "m_FileID": 0,
+    "m_PathID": 1584233103524375095
+  },
+  "activeSprites": {
+    "m_FileID": 0,
+    "m_PathID": 5752148168427462417
+  },
+  "inactiveSprites": {
+    "m_FileID": 0,
+    "m_PathID": 1856451910493674447
+  },
+  "disabledSprites": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "selectedInactiveSprites": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "onClickSprites": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "forceInactiveSpritesMobile": 0,
+  "forceClickGraphicMobile": 0,
+  "buttonText": {
+    "m_FileID": 0,
+    "m_PathID": 8638498472746406857
+  },
+  "selectedTextColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "activeTextColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "inactiveTextColor": {
+    "r": 0.6705882549285889,
+    "g": 0.8901960849761963,
+    "b": 0.8666666746139526,
+    "a": 1.0
+  },
+  "disabledTextColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+  },
+  "selectedInactiveTextColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  }
+}

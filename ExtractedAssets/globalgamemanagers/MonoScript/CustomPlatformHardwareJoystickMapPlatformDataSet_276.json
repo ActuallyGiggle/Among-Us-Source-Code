@@ -1,0 +1,25 @@
+{
+  "m_Name": "CustomPlatformHardwareJoystickMapPlatformDataSet",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 163,
+    "bytes[1]": 141,
+    "bytes[2]": 107,
+    "bytes[3]": 156,
+    "bytes[4]": 108,
+    "bytes[5]": 46,
+    "bytes[6]": 250,
+    "bytes[7]": 52,
+    "bytes[8]": 35,
+    "bytes[9]": 106,
+    "bytes[10]": 159,
+    "bytes[11]": 227,
+    "bytes[12]": 3,
+    "bytes[13]": 54,
+    "bytes[14]": 63,
+    "bytes[15]": 78
+  },
+  "m_ClassName": "CustomPlatformHardwareJoystickMapPlatformDataSet",
+  "m_Namespace": "Rewired.Demos.CustomPlatform",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "AnimationTestSceneTab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 128,
+    "bytes[1]": 90,
+    "bytes[2]": 199,
+    "bytes[3]": 250,
+    "bytes[4]": 108,
+    "bytes[5]": 157,
+    "bytes[6]": 22,
+    "bytes[7]": 44,
+    "bytes[8]": 255,
+    "bytes[9]": 245,
+    "bytes[10]": 249,
+    "bytes[11]": 231,
+    "bytes[12]": 245,
+    "bytes[13]": 181,
+    "bytes[14]": 91,
+    "bytes[15]": 56
+  },
+  "m_ClassName": "AnimationTestSceneTab",
+  "m_Namespace": "AmongUs.AnimationTestScene",
+  "m_AssemblyName": "Assembly-CSharp"
+}

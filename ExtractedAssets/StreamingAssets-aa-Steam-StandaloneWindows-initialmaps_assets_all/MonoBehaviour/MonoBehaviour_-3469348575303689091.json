@@ -1,0 +1,74 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3465389257079322992
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1389828107232538771
+  },
+  "m_Name": "",
+  "OnMouseOver": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "OnMouseOut": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "ControllerNav": {
+    "mode": 0,
+    "selectOnUp": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnDown": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnLeft": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "selectOnRight": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "ClickMask": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Colliders": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8703282025478609270
+    }
+  ],
+  "Title": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Bar": {
+    "m_FileID": 0,
+    "m_PathID": -1617366950710658268
+  },
+  "Dot": {
+    "m_FileID": 0,
+    "m_PathID": -3350803953728792579
+  },
+  "Range": {
+    "min": -2.75,
+    "max": 0.5
+  },
+  "Vertical": 1,
+  "Value": 0.0,
+  "OnValueChange": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  }
+}

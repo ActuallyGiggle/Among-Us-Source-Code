@@ -1,0 +1,25 @@
+{
+  "m_Name": "NamePlateData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 249,
+    "bytes[1]": 30,
+    "bytes[2]": 96,
+    "bytes[3]": 53,
+    "bytes[4]": 63,
+    "bytes[5]": 77,
+    "bytes[6]": 225,
+    "bytes[7]": 237,
+    "bytes[8]": 246,
+    "bytes[9]": 36,
+    "bytes[10]": 14,
+    "bytes[11]": 226,
+    "bytes[12]": 133,
+    "bytes[13]": 231,
+    "bytes[14]": 223,
+    "bytes[15]": 151
+  },
+  "m_ClassName": "NamePlateData",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

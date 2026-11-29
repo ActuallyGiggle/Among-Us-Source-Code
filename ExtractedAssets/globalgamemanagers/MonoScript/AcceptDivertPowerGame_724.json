@@ -1,0 +1,25 @@
+{
+  "m_Name": "AcceptDivertPowerGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 78,
+    "bytes[1]": 119,
+    "bytes[2]": 110,
+    "bytes[3]": 239,
+    "bytes[4]": 14,
+    "bytes[5]": 159,
+    "bytes[6]": 120,
+    "bytes[7]": 116,
+    "bytes[8]": 64,
+    "bytes[9]": 79,
+    "bytes[10]": 45,
+    "bytes[11]": 179,
+    "bytes[12]": 194,
+    "bytes[13]": 19,
+    "bytes[14]": 21,
+    "bytes[15]": 239
+  },
+  "m_ClassName": "AcceptDivertPowerGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

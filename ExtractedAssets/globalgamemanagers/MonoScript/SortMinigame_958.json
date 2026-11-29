@@ -1,0 +1,25 @@
+{
+  "m_Name": "SortMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 56,
+    "bytes[1]": 183,
+    "bytes[2]": 148,
+    "bytes[3]": 69,
+    "bytes[4]": 124,
+    "bytes[5]": 127,
+    "bytes[6]": 183,
+    "bytes[7]": 79,
+    "bytes[8]": 243,
+    "bytes[9]": 15,
+    "bytes[10]": 9,
+    "bytes[11]": 80,
+    "bytes[12]": 132,
+    "bytes[13]": 159,
+    "bytes[14]": 44,
+    "bytes[15]": 68
+  },
+  "m_ClassName": "SortMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

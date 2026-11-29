@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "pk02_ScubaHatView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -8849989140682944660
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": -4793785782222682789
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -5464495466542608672
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 3934305464637610361
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

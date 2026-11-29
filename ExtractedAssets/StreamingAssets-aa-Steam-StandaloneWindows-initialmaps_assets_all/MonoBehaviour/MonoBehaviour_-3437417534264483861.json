@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2155099499680483045
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 184435560097578168
+  },
+  "m_Name": "",
+  "useIcon": 9,
+  "SafePositionLocal": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "usableDistance": 1.2999999523162842,
+  "FreeplayOnly": 0,
+  "onlyFromBelow": 0,
+  "Image": {
+    "m_FileID": 0,
+    "m_PathID": 3150087629870923920
+  },
+  "MinigamePrefab": {
+    "m_FileID": 0,
+    "m_PathID": -2262844501751434494
+  }
+}

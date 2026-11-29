@@ -1,0 +1,32 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6009198052820883729
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3233135141168030739
+  },
+  "m_Name": "",
+  "spriteAnim": {
+    "m_FileID": 0,
+    "m_PathID": -2740734423978851873
+  },
+  "sprite": {
+    "m_FileID": 0,
+    "m_PathID": -8791966355073948110
+  },
+  "spawnAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 551075319742939069
+  },
+  "idleAnimation": {
+    "m_FileID": 0,
+    "m_PathID": -5763079573199548473
+  },
+  "despawnAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 1220617986705219061
+  }
+}

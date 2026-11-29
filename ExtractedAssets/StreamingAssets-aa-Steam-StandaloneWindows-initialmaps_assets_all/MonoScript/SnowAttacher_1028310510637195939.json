@@ -1,0 +1,25 @@
+{
+  "m_Name": "SnowAttacher",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 100,
+    "bytes[1]": 47,
+    "bytes[2]": 12,
+    "bytes[3]": 236,
+    "bytes[4]": 24,
+    "bytes[5]": 157,
+    "bytes[6]": 108,
+    "bytes[7]": 225,
+    "bytes[8]": 106,
+    "bytes[9]": 96,
+    "bytes[10]": 202,
+    "bytes[11]": 83,
+    "bytes[12]": 126,
+    "bytes[13]": 67,
+    "bytes[14]": 157,
+    "bytes[15]": 124
+  },
+  "m_ClassName": "SnowAttacher",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

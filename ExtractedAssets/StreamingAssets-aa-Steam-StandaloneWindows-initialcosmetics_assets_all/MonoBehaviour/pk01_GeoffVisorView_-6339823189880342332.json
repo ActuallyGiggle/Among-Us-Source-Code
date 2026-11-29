@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "pk01_GeoffVisorView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -8311154333744393404
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 1182974657283835762
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 5945953788007319449
+  },
+  "MatchPlayerColor": 0
+}

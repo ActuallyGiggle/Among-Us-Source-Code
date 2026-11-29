@@ -1,0 +1,25 @@
+{
+  "m_Name": "FilterOptionUI",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 152,
+    "bytes[1]": 224,
+    "bytes[2]": 138,
+    "bytes[3]": 0,
+    "bytes[4]": 89,
+    "bytes[5]": 145,
+    "bytes[6]": 175,
+    "bytes[7]": 168,
+    "bytes[8]": 80,
+    "bytes[9]": 243,
+    "bytes[10]": 136,
+    "bytes[11]": 153,
+    "bytes[12]": 216,
+    "bytes[13]": 59,
+    "bytes[14]": 206,
+    "bytes[15]": 221
+  },
+  "m_ClassName": "FilterOptionUI",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

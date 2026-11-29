@@ -1,0 +1,18 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5273233953224340871
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3404586332140874030
+  },
+  "m_Name": "",
+  "SwingRange": {
+    "min": -0.15000000596046448,
+    "max": 0.15000000596046448
+  },
+  "SwingPeriod": 0.1014999970793724,
+  "swingTime": 2.130000114440918
+}

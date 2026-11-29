@@ -1,0 +1,25 @@
+{
+  "m_Name": "LobbyInviteBar",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 151,
+    "bytes[1]": 211,
+    "bytes[2]": 206,
+    "bytes[3]": 27,
+    "bytes[4]": 113,
+    "bytes[5]": 232,
+    "bytes[6]": 224,
+    "bytes[7]": 64,
+    "bytes[8]": 41,
+    "bytes[9]": 252,
+    "bytes[10]": 75,
+    "bytes[11]": 71,
+    "bytes[12]": 103,
+    "bytes[13]": 62,
+    "bytes[14]": 245,
+    "bytes[15]": 34
+  },
+  "m_ClassName": "LobbyInviteBar",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

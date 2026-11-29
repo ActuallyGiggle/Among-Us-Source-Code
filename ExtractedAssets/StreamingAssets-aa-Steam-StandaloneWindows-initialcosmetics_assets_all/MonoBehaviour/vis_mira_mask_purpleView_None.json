@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "vis_mira_mask_purpleView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -1212949268993483884
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1878539967019971941
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 83790190618902152
+    },
+    "MatchPlayerColor": 0
+}

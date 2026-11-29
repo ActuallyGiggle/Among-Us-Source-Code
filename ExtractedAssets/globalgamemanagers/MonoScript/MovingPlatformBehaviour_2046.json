@@ -1,0 +1,25 @@
+{
+  "m_Name": "MovingPlatformBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 164,
+    "bytes[1]": 126,
+    "bytes[2]": 50,
+    "bytes[3]": 201,
+    "bytes[4]": 194,
+    "bytes[5]": 34,
+    "bytes[6]": 138,
+    "bytes[7]": 103,
+    "bytes[8]": 28,
+    "bytes[9]": 245,
+    "bytes[10]": 115,
+    "bytes[11]": 171,
+    "bytes[12]": 149,
+    "bytes[13]": 182,
+    "bytes[14]": 131,
+    "bytes[15]": 65
+  },
+  "m_ClassName": "MovingPlatformBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

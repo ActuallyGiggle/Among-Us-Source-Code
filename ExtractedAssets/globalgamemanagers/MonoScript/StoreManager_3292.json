@@ -1,0 +1,25 @@
+{
+  "m_Name": "StoreManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 129,
+    "bytes[1]": 136,
+    "bytes[2]": 37,
+    "bytes[3]": 242,
+    "bytes[4]": 140,
+    "bytes[5]": 37,
+    "bytes[6]": 149,
+    "bytes[7]": 81,
+    "bytes[8]": 184,
+    "bytes[9]": 145,
+    "bytes[10]": 174,
+    "bytes[11]": 86,
+    "bytes[12]": 139,
+    "bytes[13]": 101,
+    "bytes[14]": 168,
+    "bytes[15]": 66
+  },
+  "m_ClassName": "StoreManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

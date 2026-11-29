@@ -1,0 +1,25 @@
+{
+  "m_Name": "LightAffector",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 68,
+    "bytes[1]": 220,
+    "bytes[2]": 10,
+    "bytes[3]": 124,
+    "bytes[4]": 146,
+    "bytes[5]": 69,
+    "bytes[6]": 8,
+    "bytes[7]": 72,
+    "bytes[8]": 114,
+    "bytes[9]": 214,
+    "bytes[10]": 224,
+    "bytes[11]": 222,
+    "bytes[12]": 145,
+    "bytes[13]": 179,
+    "bytes[14]": 138,
+    "bytes[15]": 43
+  },
+  "m_ClassName": "LightAffector",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,21 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "visors-hazmat",
+    "ids": [
+        "visor_pk01_HazmatVisor",
+        "visor_mira_mask_red",
+        "visor_mira_mask_white",
+        "visor_mira_mask_purple",
+        "visor_mira_mask_green",
+        "visor_mira_mask_blue",
+        "visor_mira_mask_black"
+    ]
+}

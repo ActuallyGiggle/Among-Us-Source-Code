@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "15.7 Paws Cube",
+  "ids": [
+    "hat_paws_panda",
+    "hat_paws_spaceDog",
+    "hat_paws_fish",
+    "hat_paws_raccoon",
+    "hat_paws_turtle",
+    "hat_paws_foxGrey",
+    "hat_paws_antlers",
+    "hat_paws_opossum",
+    "nameplate_paws_fur",
+    "nameplate_paws_jaguar",
+    "nameplate_paws_feathers",
+    "nameplate_paws_scales",
+    "skin_paws_opossum",
+    "skin_paws_parrot",
+    "skin_paws_raccoon",
+    "skin_paws_foxGrey",
+    "visor_paws_sacabambaspis",
+    "visor_paws_parrotBeak",
+    "visor_paws_bone",
+    "visor_paws_carrot",
+    "visor_paws_raccoon"
+  ],
+  "date": "2024-11-26"
+}

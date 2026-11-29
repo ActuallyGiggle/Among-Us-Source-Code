@@ -1,0 +1,32 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Airship Bundle",
+  "ids": [
+    "hat_pk05_Burthat",
+    "hat_pk05_cheesetoppat",
+    "hat_pk05_davehat",
+    "hat_pk05_Ellie",
+    "hat_pk05_EllieToppat",
+    "hat_pk05_Ellryhat",
+    "hat_pk05_GeoffreyToppat",
+    "hat_pk05_HenryToppat",
+    "hat_pk05_Macbethhat",
+    "hat_pk05_RHM",
+    "hat_pk05_Svenhat",
+    "hat_pk05_Wizardhat",
+    "skin_CCC",
+    "skin_prisoner",
+    "skin_rhm",
+    "visor_pk01_MonoclesVisor",
+    "visor_pk01_RHMVisor"
+  ],
+  "date": "2021-03-14"
+}

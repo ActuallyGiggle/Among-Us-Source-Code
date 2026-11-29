@@ -1,0 +1,25 @@
+{
+  "m_Name": "MouseCursorForConsole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 29,
+    "bytes[1]": 104,
+    "bytes[2]": 140,
+    "bytes[3]": 19,
+    "bytes[4]": 125,
+    "bytes[5]": 97,
+    "bytes[6]": 172,
+    "bytes[7]": 129,
+    "bytes[8]": 131,
+    "bytes[9]": 101,
+    "bytes[10]": 149,
+    "bytes[11]": 151,
+    "bytes[12]": 191,
+    "bytes[13]": 111,
+    "bytes[14]": 118,
+    "bytes[15]": 70
+  },
+  "m_ClassName": "MouseCursorForConsole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "vis_SkiGoggleBlackView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 7776538701961585346
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": -7064531015887988399
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1577985206171892378
+    },
+    "MatchPlayerColor": 0
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "EmergencyMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 205,
+    "bytes[1]": 9,
+    "bytes[2]": 138,
+    "bytes[3]": 86,
+    "bytes[4]": 82,
+    "bytes[5]": 217,
+    "bytes[6]": 109,
+    "bytes[7]": 174,
+    "bytes[8]": 176,
+    "bytes[9]": 208,
+    "bytes[10]": 150,
+    "bytes[11]": 62,
+    "bytes[12]": 245,
+    "bytes[13]": 221,
+    "bytes[14]": 146,
+    "bytes[15]": 213
+  },
+  "m_ClassName": "EmergencyMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

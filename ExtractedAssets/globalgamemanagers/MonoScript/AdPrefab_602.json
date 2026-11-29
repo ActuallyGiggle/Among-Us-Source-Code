@@ -1,0 +1,25 @@
+{
+  "m_Name": "AdPrefab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 73,
+    "bytes[1]": 123,
+    "bytes[2]": 120,
+    "bytes[3]": 88,
+    "bytes[4]": 141,
+    "bytes[5]": 119,
+    "bytes[6]": 20,
+    "bytes[7]": 167,
+    "bytes[8]": 28,
+    "bytes[9]": 154,
+    "bytes[10]": 211,
+    "bytes[11]": 188,
+    "bytes[12]": 239,
+    "bytes[13]": 177,
+    "bytes[14]": 26,
+    "bytes[15]": 144
+  },
+  "m_ClassName": "AdPrefab",
+  "m_Namespace": "Unity.Services.LevelPlay",
+  "m_AssemblyName": "Unity.LevelPlay"
+}

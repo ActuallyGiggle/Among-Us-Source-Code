@@ -1,0 +1,25 @@
+{
+  "m_Name": "ImpostorsOptionButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 134,
+    "bytes[1]": 189,
+    "bytes[2]": 208,
+    "bytes[3]": 218,
+    "bytes[4]": 151,
+    "bytes[5]": 123,
+    "bytes[6]": 23,
+    "bytes[7]": 55,
+    "bytes[8]": 113,
+    "bytes[9]": 63,
+    "bytes[10]": 11,
+    "bytes[11]": 105,
+    "bytes[12]": 29,
+    "bytes[13]": 97,
+    "bytes[14]": 203,
+    "bytes[15]": 138
+  },
+  "m_ClassName": "ImpostorsOptionButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

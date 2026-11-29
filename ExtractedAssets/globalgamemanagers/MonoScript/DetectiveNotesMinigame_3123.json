@@ -1,0 +1,25 @@
+{
+  "m_Name": "DetectiveNotesMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 34,
+    "bytes[1]": 173,
+    "bytes[2]": 49,
+    "bytes[3]": 128,
+    "bytes[4]": 61,
+    "bytes[5]": 30,
+    "bytes[6]": 106,
+    "bytes[7]": 49,
+    "bytes[8]": 37,
+    "bytes[9]": 84,
+    "bytes[10]": 166,
+    "bytes[11]": 190,
+    "bytes[12]": 197,
+    "bytes[13]": 160,
+    "bytes[14]": 3,
+    "bytes[15]": 10
+  },
+  "m_ClassName": "DetectiveNotesMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

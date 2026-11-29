@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "ratView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -7763211761550983873
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 6928627024804661388
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": -4927620083037244712
+  },
+  "MatchPlayerColor": 1
+}

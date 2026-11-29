@@ -1,0 +1,25 @@
+{
+  "m_Name": "ProBuilderMesh",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 50,
+    "bytes[1]": 228,
+    "bytes[2]": 94,
+    "bytes[3]": 147,
+    "bytes[4]": 33,
+    "bytes[5]": 179,
+    "bytes[6]": 36,
+    "bytes[7]": 135,
+    "bytes[8]": 86,
+    "bytes[9]": 79,
+    "bytes[10]": 188,
+    "bytes[11]": 155,
+    "bytes[12]": 231,
+    "bytes[13]": 223,
+    "bytes[14]": 81,
+    "bytes[15]": 235
+  },
+  "m_ClassName": "ProBuilderMesh",
+  "m_Namespace": "UnityEngine.ProBuilder",
+  "m_AssemblyName": "Unity.ProBuilder"
+}

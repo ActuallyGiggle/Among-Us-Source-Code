@@ -1,0 +1,25 @@
+{
+  "m_Name": "StaticDoor",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 140,
+    "bytes[1]": 97,
+    "bytes[2]": 149,
+    "bytes[3]": 213,
+    "bytes[4]": 90,
+    "bytes[5]": 204,
+    "bytes[6]": 255,
+    "bytes[7]": 65,
+    "bytes[8]": 130,
+    "bytes[9]": 17,
+    "bytes[10]": 213,
+    "bytes[11]": 124,
+    "bytes[12]": 109,
+    "bytes[13]": 194,
+    "bytes[14]": 191,
+    "bytes[15]": 228
+  },
+  "m_ClassName": "StaticDoor",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,75 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8936695074993188298
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5353605954131376865
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Phone": {
+    "m_FileID": 0,
+    "m_PathID": 8100401994430037739
+  },
+  "Hotspot": {
+    "m_FileID": 0,
+    "m_PathID": 4648871011765034272
+  },
+  "Perfect": {
+    "m_FileID": 0,
+    "m_PathID": -4836985648296507896
+  },
+  "Good": {
+    "m_FileID": 0,
+    "m_PathID": 2841747167484769333
+  },
+  "Poor": {
+    "m_FileID": 0,
+    "m_PathID": -1993966225789985336
+  },
+  "PerfectIcon": {
+    "m_FileID": 0,
+    "m_PathID": -8539896888023232730
+  },
+  "GoodIcon": {
+    "m_FileID": 0,
+    "m_PathID": -2545193458943794652
+  },
+  "PoorIcon": {
+    "m_FileID": 0,
+    "m_PathID": 8799103236088478185
+  },
+  "NoneIcon": {
+    "m_FileID": 0,
+    "m_PathID": -6294440362995832142
+  },
+  "gauge": {
+    "m_FileID": 0,
+    "m_PathID": -3424620576648701562
+  },
+  "moveSpeed": 0.15000000596046448,
+  "nearSound": {
+    "m_FileID": 0,
+    "m_PathID": -7868789013142535934
+  },
+  "BeepPeriod": 3.5,
+  "promptGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -8487770668485056301
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "SlideBar",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 121,
+    "bytes[1]": 105,
+    "bytes[2]": 176,
+    "bytes[3]": 141,
+    "bytes[4]": 23,
+    "bytes[5]": 67,
+    "bytes[6]": 121,
+    "bytes[7]": 42,
+    "bytes[8]": 108,
+    "bytes[9]": 137,
+    "bytes[10]": 116,
+    "bytes[11]": 6,
+    "bytes[12]": 99,
+    "bytes[13]": 217,
+    "bytes[14]": 197,
+    "bytes[15]": 102
+  },
+  "m_ClassName": "SlideBar",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,49 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4057729913421439464
+  },
+  "m_Name": "Bundle_pet_animal",
+  "BundleSize": 0,
+  "productId": "pet_animal",
+  "beanCost": 0,
+  "starCost": 30,
+  "cosmetics": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1193681781715911294
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8502177012403670042
+    }
+  ],
+  "StoreImage": {
+    "m_FileID": 0,
+    "m_PathID": 811317560307197147
+  },
+  "NotInStore": 0,
+  "Free": 0,
+  "paidOnMobile": 0,
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  }
+}

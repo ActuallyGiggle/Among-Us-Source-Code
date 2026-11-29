@@ -1,0 +1,17 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5828526863064111957
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2220562671330347983
+  },
+  "m_Name": "",
+  "meshRenderer": {
+    "m_FileID": 0,
+    "m_PathID": 668249682907034385
+  },
+  "maxOpacity": 0.6499999761581421
+}

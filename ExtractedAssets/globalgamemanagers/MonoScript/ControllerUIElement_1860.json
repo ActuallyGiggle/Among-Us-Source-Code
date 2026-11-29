@@ -1,0 +1,25 @@
+{
+  "m_Name": "ControllerUIElement",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 197,
+    "bytes[1]": 105,
+    "bytes[2]": 225,
+    "bytes[3]": 143,
+    "bytes[4]": 177,
+    "bytes[5]": 74,
+    "bytes[6]": 179,
+    "bytes[7]": 55,
+    "bytes[8]": 94,
+    "bytes[9]": 217,
+    "bytes[10]": 136,
+    "bytes[11]": 218,
+    "bytes[12]": 244,
+    "bytes[13]": 167,
+    "bytes[14]": 63,
+    "bytes[15]": 75
+  },
+  "m_ClassName": "ControllerUIElement",
+  "m_Namespace": "Rewired.Demos.GamepadTemplateUI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

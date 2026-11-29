@@ -1,0 +1,25 @@
+{
+  "m_Name": "CreateStoreButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 178,
+    "bytes[1]": 29,
+    "bytes[2]": 68,
+    "bytes[3]": 60,
+    "bytes[4]": 224,
+    "bytes[5]": 68,
+    "bytes[6]": 136,
+    "bytes[7]": 69,
+    "bytes[8]": 156,
+    "bytes[9]": 248,
+    "bytes[10]": 64,
+    "bytes[11]": 149,
+    "bytes[12]": 248,
+    "bytes[13]": 212,
+    "bytes[14]": 190,
+    "bytes[15]": 224
+  },
+  "m_ClassName": "CreateStoreButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

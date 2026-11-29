@@ -1,0 +1,76 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7327603833843843550
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4035090844459526399
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ComboText": {
+    "m_FileID": 0,
+    "m_PathID": 6689922128476910519
+  },
+  "Tumbler": {
+    "m_FileID": 0,
+    "m_PathID": 7750063690776672441
+  },
+  "TumblerBehind": {
+    "m_FileID": 0,
+    "m_PathID": 1428728482806459276
+  },
+  "Spinner": {
+    "m_FileID": 0,
+    "m_PathID": 1098492356308037330
+  },
+  "Arrows": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2949666028571611364
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7470932557284754181
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6907185109600298651
+    }
+  ],
+  "DialTurnSound": {
+    "m_FileID": 0,
+    "m_PathID": -7197401396026219087
+  },
+  "DialGoodSound": {
+    "m_FileID": 0,
+    "m_PathID": 508520150192448736
+  },
+  "SpinnerStartSound": {
+    "m_FileID": 0,
+    "m_PathID": -4298131693373910632
+  },
+  "SpinnerFreeSound": {
+    "m_FileID": 0,
+    "m_PathID": -1991661162033673256
+  },
+  "SpinnerStopSound": {
+    "m_FileID": 0,
+    "m_PathID": 4943492158358345475
+  },
+  "TopSpinRate": 720.0
+}

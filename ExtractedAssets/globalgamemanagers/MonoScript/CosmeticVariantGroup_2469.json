@@ -1,0 +1,25 @@
+{
+  "m_Name": "CosmeticVariantGroup",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 160,
+    "bytes[1]": 218,
+    "bytes[2]": 51,
+    "bytes[3]": 241,
+    "bytes[4]": 241,
+    "bytes[5]": 108,
+    "bytes[6]": 148,
+    "bytes[7]": 69,
+    "bytes[8]": 118,
+    "bytes[9]": 221,
+    "bytes[10]": 79,
+    "bytes[11]": 23,
+    "bytes[12]": 195,
+    "bytes[13]": 150,
+    "bytes[14]": 159,
+    "bytes[15]": 26
+  },
+  "m_ClassName": "CosmeticVariantGroup",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "WaterPlantsGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 199,
+    "bytes[1]": 211,
+    "bytes[2]": 195,
+    "bytes[3]": 18,
+    "bytes[4]": 45,
+    "bytes[5]": 132,
+    "bytes[6]": 23,
+    "bytes[7]": 169,
+    "bytes[8]": 6,
+    "bytes[9]": 80,
+    "bytes[10]": 196,
+    "bytes[11]": 189,
+    "bytes[12]": 4,
+    "bytes[13]": 231,
+    "bytes[14]": 211,
+    "bytes[15]": 180
+  },
+  "m_ClassName": "WaterPlantsGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

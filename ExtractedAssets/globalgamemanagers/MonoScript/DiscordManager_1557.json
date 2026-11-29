@@ -1,0 +1,25 @@
+{
+  "m_Name": "DiscordManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 178,
+    "bytes[1]": 243,
+    "bytes[2]": 127,
+    "bytes[3]": 85,
+    "bytes[4]": 184,
+    "bytes[5]": 177,
+    "bytes[6]": 45,
+    "bytes[7]": 109,
+    "bytes[8]": 96,
+    "bytes[9]": 76,
+    "bytes[10]": 105,
+    "bytes[11]": 108,
+    "bytes[12]": 240,
+    "bytes[13]": 91,
+    "bytes[14]": 66,
+    "bytes[15]": 82
+  },
+  "m_ClassName": "DiscordManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

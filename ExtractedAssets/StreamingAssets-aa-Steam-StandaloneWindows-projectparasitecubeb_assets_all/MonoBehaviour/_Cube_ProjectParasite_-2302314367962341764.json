@@ -1,0 +1,151 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_ProjectParasite",
+  "StoreImageRef": {
+    "m_AssetGUID": "6a9d6c67fe90d4b8196c1472ab1629fc",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "706d378bb77af4bbba70bb3b4e5725dd",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "0ed1710096b374dcb9b0fe1498cb1946",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "DateCreated": "6/1/2026",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 762010649738586326
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5781535610931869763
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3343854626407364872
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8365847426304470374
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1190844289144566063
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8397657776690241935
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4755313896922739847
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1400373045354091659
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3460045933833831065
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4340521336100318065
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4806497755945197951
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8003997208464644279
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4798927349795490018
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2606529422688934366
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7684630435563230706
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6990637043830276374
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7301268513176565116
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8070168928317784308
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1378880916455619173
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5769214435103991060
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -366943524071209831
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4232493380259729606
+    }
+  ],
+  "starCost": 0,
+  "beanCost": 4000,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -1.0,
+    "max": 1.0
+  },
+  "YRange": {
+    "min": -1.0,
+    "max": 1.0
+  },
+  "podId": "parasite",
+  "productId": "cube_parasite",
+  "cosmicubeName": "Showbiz",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2026,
+      "limitedMonth": 6,
+      "limitedDay": 5,
+      "limitedHour": 23,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

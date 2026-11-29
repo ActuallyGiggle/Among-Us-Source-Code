@@ -1,0 +1,25 @@
+{
+  "m_Name": "GameOptionsMapPicker",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 155,
+    "bytes[1]": 204,
+    "bytes[2]": 192,
+    "bytes[3]": 105,
+    "bytes[4]": 206,
+    "bytes[5]": 181,
+    "bytes[6]": 71,
+    "bytes[7]": 12,
+    "bytes[8]": 41,
+    "bytes[9]": 234,
+    "bytes[10]": 114,
+    "bytes[11]": 224,
+    "bytes[12]": 227,
+    "bytes[13]": 239,
+    "bytes[14]": 48,
+    "bytes[15]": 155
+  },
+  "m_ClassName": "GameOptionsMapPicker",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

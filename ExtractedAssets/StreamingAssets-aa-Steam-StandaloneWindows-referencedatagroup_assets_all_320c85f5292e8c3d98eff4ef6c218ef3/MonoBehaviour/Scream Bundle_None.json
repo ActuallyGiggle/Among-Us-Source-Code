@@ -1,0 +1,17 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Scream Bundle",
+    "ids": [
+        "hat_screamghostface",
+        "skin_screamghostface"
+    ],
+    "date": "2022-03-04"
+}

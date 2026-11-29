@@ -1,0 +1,177 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7384978046603211959
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2364945186791669104
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "DummyHat": {
+    "m_FileID": 0,
+    "m_PathID": -7725415042171490052
+  },
+  "DummyAccessory": {
+    "m_FileID": 0,
+    "m_PathID": 2790528588505724267
+  },
+  "DummyClothes": {
+    "m_FileID": 0,
+    "m_PathID": -4591458372230235219
+  },
+  "ActualHat": {
+    "m_FileID": 0,
+    "m_PathID": -7965978480684534667
+  },
+  "ActualAccessory": {
+    "m_FileID": 0,
+    "m_PathID": 9213651437743200005
+  },
+  "ActualClothes": {
+    "m_FileID": 0,
+    "m_PathID": -4539043203714955374
+  },
+  "buttons": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5438470677323775686
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8247351570612336890
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8436762123771934992
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5126752092381360365
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8417885201791625744
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -683599361711918928
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3618392691434759782
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1538049097493198691
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 19554292253294346
+    }
+  ],
+  "Hats": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5096769999639977478
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7860355367843095386
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1661655706127243671
+    }
+  ],
+  "Accessories": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2262099795216789549
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8998066617351018786
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4953313847312792122
+    }
+  ],
+  "Clothes": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5735895242768895224
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4929442251938881065
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5156782086220186056
+    }
+  ],
+  "hatHitbox": {
+    "m_FileID": 0,
+    "m_PathID": 4787716066196619303
+  },
+  "faceHitbox": {
+    "m_FileID": 0,
+    "m_PathID": 2178318577640862102
+  },
+  "bodyHitbox": {
+    "m_FileID": 0,
+    "m_PathID": 1835266575083431263
+  },
+  "draggable": {
+    "m_FileID": 0,
+    "m_PathID": -8302883393852138979
+  },
+  "hatSound": {
+    "m_FileID": 0,
+    "m_PathID": -913627829122760116
+  },
+  "faceSound": {
+    "m_FileID": 0,
+    "m_PathID": -3207456157132855178
+  },
+  "clothesSound": {
+    "m_FileID": 0,
+    "m_PathID": -5982447369084531476
+  },
+  "correctSound": {
+    "m_FileID": 0,
+    "m_PathID": 3446551387635972181
+  },
+  "incorrectSound": {
+    "m_FileID": 0,
+    "m_PathID": 6204951064143511958
+  },
+  "finishedSound": {
+    "m_FileID": 0,
+    "m_PathID": 2504050003490646707
+  },
+  "grabbyHand": {
+    "m_FileID": 0,
+    "m_PathID": -7570662719500806808
+  },
+  "cursorObject": {
+    "m_FileID": 0,
+    "m_PathID": -8139186633996964960
+  }
+}

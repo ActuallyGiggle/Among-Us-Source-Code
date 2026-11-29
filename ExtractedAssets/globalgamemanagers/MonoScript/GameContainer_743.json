@@ -1,0 +1,25 @@
+{
+  "m_Name": "GameContainer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 165,
+    "bytes[1]": 183,
+    "bytes[2]": 175,
+    "bytes[3]": 240,
+    "bytes[4]": 4,
+    "bytes[5]": 210,
+    "bytes[6]": 10,
+    "bytes[7]": 97,
+    "bytes[8]": 22,
+    "bytes[9]": 104,
+    "bytes[10]": 52,
+    "bytes[11]": 136,
+    "bytes[12]": 179,
+    "bytes[13]": 54,
+    "bytes[14]": 145,
+    "bytes[15]": 73
+  },
+  "m_ClassName": "GameContainer",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

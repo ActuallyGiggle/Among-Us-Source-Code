@@ -1,0 +1,127 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7723351259678444713
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1809176362481030166
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "Slots": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6149884547455803191
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2561290611760097404
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3879189162629960400
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8176115379806561716
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9064604990328245242
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5685688795763840904
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3433934038256840670
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2915939378844803357
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7800597656341535078
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5081898517900347062
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6830812605762265504
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6333477575277171817
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7548648255998379597
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6799852962614889715
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -51649219914056063
+    }
+  ],
+  "KeyImage": {
+    "m_FileID": 0,
+    "m_PathID": -994690672921518183
+  },
+  "normalImage": {
+    "m_FileID": 0,
+    "m_PathID": -3284812653874470635
+  },
+  "insertImage": {
+    "m_FileID": 0,
+    "m_PathID": 7479613791209829334
+  },
+  "key": {
+    "m_FileID": 0,
+    "m_PathID": -1266613304392734952
+  },
+  "KeyGrab": {
+    "m_FileID": 0,
+    "m_PathID": -7991055123210887406
+  },
+  "KeyInsert": {
+    "m_FileID": 0,
+    "m_PathID": 2871811916323789183
+  },
+  "KeyOpen": {
+    "m_FileID": 0,
+    "m_PathID": -1446177125194271671
+  },
+  "KeyTurn": {
+    "m_FileID": 0,
+    "m_PathID": 1280067381802925266
+  },
+  "moveKeyGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -8615127282350601572
+  },
+  "turnKeyGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -2337155491812937584
+  }
+}

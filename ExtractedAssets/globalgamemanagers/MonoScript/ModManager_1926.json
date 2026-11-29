@@ -1,0 +1,25 @@
+{
+  "m_Name": "ModManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 23,
+    "bytes[1]": 173,
+    "bytes[2]": 111,
+    "bytes[3]": 254,
+    "bytes[4]": 184,
+    "bytes[5]": 49,
+    "bytes[6]": 51,
+    "bytes[7]": 135,
+    "bytes[8]": 23,
+    "bytes[9]": 101,
+    "bytes[10]": 163,
+    "bytes[11]": 59,
+    "bytes[12]": 219,
+    "bytes[13]": 209,
+    "bytes[14]": 233,
+    "bytes[15]": 48
+  },
+  "m_ClassName": "ModManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

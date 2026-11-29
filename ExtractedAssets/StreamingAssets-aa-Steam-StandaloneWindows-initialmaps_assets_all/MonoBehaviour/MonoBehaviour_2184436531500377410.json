@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1387159017263573069
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3616361816305217380
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "TwoAxisImage": {
+    "m_FileID": 0,
+    "m_PathID": 7375901582222878200
+  },
+  "CrossHairImage": {
+    "m_FileID": 0,
+    "m_PathID": 7549212686692301698
+  },
+  "hitbox": {
+    "m_FileID": 0,
+    "m_PathID": 3310258965187099871
+  }
+}

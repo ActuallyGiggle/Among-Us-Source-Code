@@ -1,0 +1,25 @@
+{
+  "m_Name": "SkinsTab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 216,
+    "bytes[1]": 70,
+    "bytes[2]": 77,
+    "bytes[3]": 181,
+    "bytes[4]": 109,
+    "bytes[5]": 14,
+    "bytes[6]": 219,
+    "bytes[7]": 19,
+    "bytes[8]": 72,
+    "bytes[9]": 72,
+    "bytes[10]": 179,
+    "bytes[11]": 159,
+    "bytes[12]": 106,
+    "bytes[13]": 243,
+    "bytes[14]": 25,
+    "bytes[15]": 99
+  },
+  "m_ClassName": "SkinsTab",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

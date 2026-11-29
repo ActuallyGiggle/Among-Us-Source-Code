@@ -1,0 +1,25 @@
+{
+  "m_Name": "RoastMarshmallowStickMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 229,
+    "bytes[1]": 21,
+    "bytes[2]": 163,
+    "bytes[3]": 114,
+    "bytes[4]": 219,
+    "bytes[5]": 120,
+    "bytes[6]": 206,
+    "bytes[7]": 102,
+    "bytes[8]": 88,
+    "bytes[9]": 178,
+    "bytes[10]": 11,
+    "bytes[11]": 85,
+    "bytes[12]": 82,
+    "bytes[13]": 35,
+    "bytes[14]": 45,
+    "bytes[15]": 82
+  },
+  "m_ClassName": "RoastMarshmallowStickMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

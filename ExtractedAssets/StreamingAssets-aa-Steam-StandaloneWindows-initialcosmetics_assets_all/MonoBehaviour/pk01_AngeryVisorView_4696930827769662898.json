@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "pk01_AngeryVisorView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 8108541665635991271
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": -6331752764902113141
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": -8856290215248500022
+  },
+  "MatchPlayerColor": 0
+}

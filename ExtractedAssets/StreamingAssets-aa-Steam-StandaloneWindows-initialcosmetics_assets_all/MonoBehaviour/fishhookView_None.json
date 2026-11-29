@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "fishhookView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -9182517080742278193
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 5658392134256853115
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 7666529893813775715
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": -5157866146439075887
+    },
+    "MatchPlayerColor": 0
+}

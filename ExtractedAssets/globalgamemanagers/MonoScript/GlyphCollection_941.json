@@ -1,0 +1,25 @@
+{
+  "m_Name": "GlyphCollection",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 63,
+    "bytes[1]": 252,
+    "bytes[2]": 223,
+    "bytes[3]": 134,
+    "bytes[4]": 253,
+    "bytes[5]": 55,
+    "bytes[6]": 235,
+    "bytes[7]": 144,
+    "bytes[8]": 107,
+    "bytes[9]": 152,
+    "bytes[10]": 26,
+    "bytes[11]": 202,
+    "bytes[12]": 139,
+    "bytes[13]": 11,
+    "bytes[14]": 195,
+    "bytes[15]": 99
+  },
+  "m_ClassName": "GlyphCollection",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "CardSlideGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 87,
+    "bytes[1]": 1,
+    "bytes[2]": 99,
+    "bytes[3]": 101,
+    "bytes[4]": 168,
+    "bytes[5]": 221,
+    "bytes[6]": 110,
+    "bytes[7]": 235,
+    "bytes[8]": 200,
+    "bytes[9]": 157,
+    "bytes[10]": 229,
+    "bytes[11]": 80,
+    "bytes[12]": 170,
+    "bytes[13]": 82,
+    "bytes[14]": 113,
+    "bytes[15]": 129
+  },
+  "m_ClassName": "CardSlideGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

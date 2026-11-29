@@ -1,0 +1,167 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_Kamurocho",
+  "StoreImageRef": {
+    "m_AssetGUID": "7a3928629a2d544a6b6d2037f2f5a64a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "bcb52d002ad8343ab8397e0b78925e61",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "a36f389ce97ab4bbdb40b56d84cd2227",
+    "m_SubObjectName": "",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "2/5/2025",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8512837875424953863
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4398548831101544732
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5335828956095898961
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8221885052070051661
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8697761770222366455
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1328841811358663290
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5425019057664437820
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7488217459787665761
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8617149502093845274
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -686162530920069384
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7059348545252464975
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4833128762062128005
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9071279137825972363
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5406317946365028157
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5192511192561837786
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4196136937540911990
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3319358614137480627
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2349226032767421146
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1482817968723144156
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3738171677397610252
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3108325535315158432
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8125521151743234411
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -90064277091298075
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4701449526806082096
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6843789286136503432
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9106904099317429570
+    }
+  ],
+  "starCost": 110,
+  "beanCost": 0,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -0.4000000059604645,
+    "max": 0.5
+  },
+  "YRange": {
+    "min": -0.30000001192092896,
+    "max": 0.5
+  },
+  "podId": "kamurocho_2025",
+  "productId": "cube_kamurocho_2025",
+  "cosmicubeName": "Kamurocho",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2025,
+      "limitedMonth": 3,
+      "limitedDay": 25,
+      "limitedHour": 17,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2025,
+      "limitedMonth": 6,
+      "limitedDay": 23,
+      "limitedHour": 17,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8685761436346215388
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7389031997044955966
+  },
+  "m_Name": "",
+  "Rend": {
+    "m_FileID": 0,
+    "m_PathID": -1492304249177791487
+  },
+  "Hitbox": {
+    "m_FileID": 0,
+    "m_PathID": 5997546152611432529
+  },
+  "Slot": 2
+}

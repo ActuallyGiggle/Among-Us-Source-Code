@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShapeshifterPanel",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 247,
+    "bytes[1]": 85,
+    "bytes[2]": 114,
+    "bytes[3]": 89,
+    "bytes[4]": 190,
+    "bytes[5]": 20,
+    "bytes[6]": 21,
+    "bytes[7]": 46,
+    "bytes[8]": 70,
+    "bytes[9]": 79,
+    "bytes[10]": 91,
+    "bytes[11]": 188,
+    "bytes[12]": 123,
+    "bytes[13]": 186,
+    "bytes[14]": 147,
+    "bytes[15]": 156
+  },
+  "m_ClassName": "ShapeshifterPanel",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

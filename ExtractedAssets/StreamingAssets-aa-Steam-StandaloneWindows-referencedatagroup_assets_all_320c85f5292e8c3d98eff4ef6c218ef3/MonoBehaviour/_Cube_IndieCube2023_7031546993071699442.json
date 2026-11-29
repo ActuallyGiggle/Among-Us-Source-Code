@@ -1,0 +1,343 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_IndieCube2023",
+  "StoreImageRef": {
+    "m_AssetGUID": "7236e8cdb90da4101bb6a02fa656bcc6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "3386fce0e46074ace9032d7bca1c6522",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "f7f7cc8c6cfcd4198b787794815c1dd1",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "DateCreated": "10/25/2023",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 561719324947990945
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7935274777413984402
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3562825395462840870
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7566120981184248943
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -662698276143566358
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7877752600701848329
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8364599358296742629
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4802279064489168799
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4042219693215903303
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6088479390952334397
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -663234716863495822
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1694189366222321563
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8218448614138280198
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6978324761074503350
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8260960102826350069
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8231350273180597131
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7096103176162366903
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5461917753626213038
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3226065290171590237
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 640624765365841584
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5605397942879134345
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4149370142359048634
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6588888525741565149
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4630741941594545041
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 165808817627582207
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8825706535051923221
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9117573620473755373
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8588320764914272798
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6041531596503700978
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8506905369449712744
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6225345873262358469
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8970778335743398808
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8707809534032707644
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 413979974838646804
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7321436541800762860
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9097798101533043728
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7666956130899496552
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3518815958047947441
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6111904604528235178
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7655391555578177048
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6062385547550344733
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6864342115540407919
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1712348425259430627
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3083595517495133917
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3658987827442782822
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8682344308369009117
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -555763565068053923
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7813477098449179641
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6223700397242529437
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5881421114602224117
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6592858809851851355
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2049702906023528520
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 203890908781243367
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7295656173472583208
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7642128816894421844
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1179418058477294692
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3369243739520273855
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7516990747744505327
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -294550059682418184
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3319098801237043392
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7408256664470744677
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3410026392678344613
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8397243282500438888
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8206339990218639386
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3209537392200157514
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9206305436671987637
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5180326337139523240
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5656443831456061316
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4394405762541563914
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2429364735408153645
+    }
+  ],
+  "starCost": 0,
+  "beanCost": 7000,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -1.0,
+    "max": 1.0
+  },
+  "YRange": {
+    "min": -1.0,
+    "max": 1.0
+  },
+  "podId": "indie",
+  "productId": "cube_indie",
+  "cosmicubeName": "Indie",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2026,
+      "limitedMonth": 7,
+      "limitedDay": 13,
+      "limitedHour": 17,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2026,
+      "limitedMonth": 10,
+      "limitedDay": 14,
+      "limitedHour": 17,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

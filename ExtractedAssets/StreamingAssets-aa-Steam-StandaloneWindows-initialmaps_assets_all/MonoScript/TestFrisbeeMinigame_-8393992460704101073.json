@@ -1,0 +1,25 @@
+{
+  "m_Name": "TestFrisbeeMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 95,
+    "bytes[1]": 225,
+    "bytes[2]": 15,
+    "bytes[3]": 50,
+    "bytes[4]": 212,
+    "bytes[5]": 229,
+    "bytes[6]": 47,
+    "bytes[7]": 202,
+    "bytes[8]": 247,
+    "bytes[9]": 215,
+    "bytes[10]": 152,
+    "bytes[11]": 103,
+    "bytes[12]": 171,
+    "bytes[13]": 208,
+    "bytes[14]": 54,
+    "bytes[15]": 94
+  },
+  "m_ClassName": "TestFrisbeeMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

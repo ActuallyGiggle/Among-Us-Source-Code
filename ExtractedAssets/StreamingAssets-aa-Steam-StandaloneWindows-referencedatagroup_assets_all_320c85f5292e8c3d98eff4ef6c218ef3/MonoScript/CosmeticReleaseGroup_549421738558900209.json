@@ -1,0 +1,25 @@
+{
+  "m_Name": "CosmeticReleaseGroup",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 100,
+    "bytes[1]": 254,
+    "bytes[2]": 96,
+    "bytes[3]": 107,
+    "bytes[4]": 182,
+    "bytes[5]": 235,
+    "bytes[6]": 64,
+    "bytes[7]": 100,
+    "bytes[8]": 199,
+    "bytes[9]": 184,
+    "bytes[10]": 238,
+    "bytes[11]": 180,
+    "bytes[12]": 240,
+    "bytes[13]": 165,
+    "bytes[14]": 65,
+    "bytes[15]": 189
+  },
+  "m_ClassName": "CosmeticReleaseGroup",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

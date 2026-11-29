@@ -1,0 +1,25 @@
+{
+  "m_Name": "KeyboardJoystick",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 252,
+    "bytes[1]": 210,
+    "bytes[2]": 24,
+    "bytes[3]": 246,
+    "bytes[4]": 204,
+    "bytes[5]": 20,
+    "bytes[6]": 24,
+    "bytes[7]": 24,
+    "bytes[8]": 132,
+    "bytes[9]": 232,
+    "bytes[10]": 35,
+    "bytes[11]": 35,
+    "bytes[12]": 173,
+    "bytes[13]": 177,
+    "bytes[14]": 16,
+    "bytes[15]": 123
+  },
+  "m_ClassName": "KeyboardJoystick",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

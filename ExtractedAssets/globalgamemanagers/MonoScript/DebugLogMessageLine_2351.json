@@ -1,0 +1,25 @@
+{
+  "m_Name": "DebugLogMessageLine",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 38,
+    "bytes[1]": 31,
+    "bytes[2]": 166,
+    "bytes[3]": 44,
+    "bytes[4]": 180,
+    "bytes[5]": 179,
+    "bytes[6]": 173,
+    "bytes[7]": 130,
+    "bytes[8]": 56,
+    "bytes[9]": 121,
+    "bytes[10]": 3,
+    "bytes[11]": 73,
+    "bytes[12]": 187,
+    "bytes[13]": 24,
+    "bytes[14]": 119,
+    "bytes[15]": 152
+  },
+  "m_ClassName": "DebugLogMessageLine",
+  "m_Namespace": "Innersloth.DebugTool",
+  "m_AssemblyName": "Assembly-CSharp"
+}

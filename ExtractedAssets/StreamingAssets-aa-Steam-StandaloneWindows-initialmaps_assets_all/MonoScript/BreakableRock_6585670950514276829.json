@@ -1,0 +1,25 @@
+{
+  "m_Name": "BreakableRock",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 237,
+    "bytes[1]": 209,
+    "bytes[2]": 206,
+    "bytes[3]": 74,
+    "bytes[4]": 29,
+    "bytes[5]": 30,
+    "bytes[6]": 216,
+    "bytes[7]": 170,
+    "bytes[8]": 155,
+    "bytes[9]": 160,
+    "bytes[10]": 65,
+    "bytes[11]": 108,
+    "bytes[12]": 52,
+    "bytes[13]": 206,
+    "bytes[14]": 176,
+    "bytes[15]": 70
+  },
+  "m_ClassName": "BreakableRock",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,19 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "hats-traffic_cones",
+    "ids": [
+        "hat_pk03_Traffic",
+        "hat_traffic_purple",
+        "hat_Traffic_Blue",
+        "hat_Traffic_Red",
+        "hat_Traffic_Yellow"
+    ]
+}

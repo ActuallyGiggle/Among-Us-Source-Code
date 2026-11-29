@@ -1,0 +1,25 @@
+{
+  "m_Name": "Ladder",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 73,
+    "bytes[1]": 215,
+    "bytes[2]": 85,
+    "bytes[3]": 126,
+    "bytes[4]": 246,
+    "bytes[5]": 173,
+    "bytes[6]": 225,
+    "bytes[7]": 41,
+    "bytes[8]": 53,
+    "bytes[9]": 18,
+    "bytes[10]": 231,
+    "bytes[11]": 161,
+    "bytes[12]": 24,
+    "bytes[13]": 163,
+    "bytes[14]": 109,
+    "bytes[15]": 242
+  },
+  "m_ClassName": "Ladder",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "AnnouncementPanel",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 91,
+    "bytes[1]": 177,
+    "bytes[2]": 110,
+    "bytes[3]": 160,
+    "bytes[4]": 69,
+    "bytes[5]": 147,
+    "bytes[6]": 49,
+    "bytes[7]": 254,
+    "bytes[8]": 174,
+    "bytes[9]": 152,
+    "bytes[10]": 129,
+    "bytes[11]": 136,
+    "bytes[12]": 64,
+    "bytes[13]": 173,
+    "bytes[14]": 93,
+    "bytes[15]": 117
+  },
+  "m_ClassName": "AnnouncementPanel",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

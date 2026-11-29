@@ -1,0 +1,153 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -187767465456959267
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1401378298733487359
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "GunContent": {
+    "m_FileID": 0,
+    "m_PathID": 9165083587285662514
+  },
+  "RifleContent": {
+    "m_FileID": 0,
+    "m_PathID": -487928319068920506
+  },
+  "selectorObject": {
+    "m_FileID": 0,
+    "m_PathID": 5551983184860916139
+  },
+  "selectorSubobjects": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2415795552968811076
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5235715413030672681
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5367101530298305005
+    }
+  ],
+  "handSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -894728892696985723
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1707399306563161676
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5453808922510320973
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4528382812329392565
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3239872729307743137
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7014125561213706182
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4472130703094888185
+    }
+  ],
+  "pickupGun": {
+    "m_FileID": 0,
+    "m_PathID": 2602377265332116042
+  },
+  "placeGun": {
+    "m_FileID": 0,
+    "m_PathID": -8894232644074894542
+  },
+  "GunColliders": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6041319358462416605
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3071250060518452648
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -987529194466477337
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9173587394548994281
+    }
+  ],
+  "GunsSlots": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2362763687386187767
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 872898688980395729
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6362267860912267018
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1409440864476144018
+    }
+  ],
+  "pickupRifle": {
+    "m_FileID": 0,
+    "m_PathID": -2758421368254571520
+  },
+  "placeRifle": {
+    "m_FileID": 0,
+    "m_PathID": 3448635424638345562
+  },
+  "RifleColliders": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 601860322977530408
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7483163738495307718
+    }
+  ],
+  "RifleSlots": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 3047005303035057866
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2616641032861772414
+    }
+  ]
+}

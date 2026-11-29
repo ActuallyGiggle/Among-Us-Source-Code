@@ -1,0 +1,25 @@
+{
+  "m_Name": "TMP_InputField",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 71,
+    "bytes[1]": 238,
+    "bytes[2]": 52,
+    "bytes[3]": 235,
+    "bytes[4]": 139,
+    "bytes[5]": 96,
+    "bytes[6]": 33,
+    "bytes[7]": 239,
+    "bytes[8]": 160,
+    "bytes[9]": 40,
+    "bytes[10]": 157,
+    "bytes[11]": 187,
+    "bytes[12]": 177,
+    "bytes[13]": 122,
+    "bytes[14]": 90,
+    "bytes[15]": 133
+  },
+  "m_ClassName": "TMP_InputField",
+  "m_Namespace": "TMPro",
+  "m_AssemblyName": "Unity.TextMeshPro"
+}

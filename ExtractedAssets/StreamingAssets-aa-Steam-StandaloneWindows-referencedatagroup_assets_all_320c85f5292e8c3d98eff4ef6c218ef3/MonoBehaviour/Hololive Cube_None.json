@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Hololive Cube",
+    "ids": [
+        "hat_hl_fubuki",
+        "hat_hl_gura",
+        "hat_hl_korone",
+        "hat_hl_marine",
+        "hat_hl_mio",
+        "hat_hl_moona",
+        "hat_hl_okayu",
+        "hat_hl_pekora",
+        "hat_hl_risu",
+        "hat_hl_watson",
+        "skin_hl_fubuki",
+        "skin_hl_gura",
+        "skin_hl_korone",
+        "skin_hl_marine",
+        "skin_hl_mio",
+        "skin_hl_moona",
+        "skin_hl_okayu",
+        "skin_hl_pekora",
+        "skin_hl_risu",
+        "skin_hl_watson",
+        "visor_hl_ah",
+        "visor_hl_bored",
+        "visor_hl_hmph",
+        "visor_hl_marine",
+        "visor_hl_nothoughts",
+        "visor_hl_nudge",
+        "visor_hl_smug",
+        "visor_hl_sweepy",
+        "visor_hl_teehee",
+        "visor_hl_wrong"
+    ],
+    "date": "2022-09-20"
+}

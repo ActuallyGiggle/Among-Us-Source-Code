@@ -1,0 +1,56 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -404793080908884843
+  },
+  "m_Name": "PhoenixWrightSkinskin",
+  "unlockOnSelectPlatforms": [],
+  "freeRedeemableCosmetic": 1,
+  "redeemPopUpColor": -1,
+  "epicId": "",
+  "BundleId": "",
+  "ProductId": "skin_phoenix_wright",
+  "ChipOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "beanCost": 0,
+  "starCost": 0,
+  "paidOnMobile": 0,
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2026,
+      "limitedMonth": 2,
+      "limitedDay": 17,
+      "limitedHour": 18,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2026,
+      "limitedMonth": 3,
+      "limitedDay": 17,
+      "limitedHour": 18,
+      "limitedMinute": 0
+    }
+  },
+  "displayOrder": 0,
+  "NotInStore": 1,
+  "Free": 0,
+  "PreviewData": {
+    "m_AssetGUID": "4e529953b64db41b588690065ed3b554",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "PreviewCrewmateColor": 0,
+  "ViewDataRef": {
+    "m_AssetGUID": "e876946257662429cb98013c6b30c92d",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "StoreName": ""
+}

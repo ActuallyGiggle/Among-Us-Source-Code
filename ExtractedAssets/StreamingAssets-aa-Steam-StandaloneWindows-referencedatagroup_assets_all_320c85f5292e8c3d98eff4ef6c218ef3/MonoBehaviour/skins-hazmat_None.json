@@ -1,0 +1,21 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "skins-hazmat",
+    "ids": [
+        "skin_Hazmat",
+        "skin_Hazmat-Blackskin",
+        "skin_Hazmat-Blueskin",
+        "skin_Hazmat-Greenskin",
+        "skin_Hazmat-Pinkskin",
+        "skin_Hazmat-Redskin",
+        "skin_Hazmat-Whiteskin"
+    ]
+}

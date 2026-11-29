@@ -1,0 +1,25 @@
+{
+  "m_Name": "DiagnosticEventCollector",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 133,
+    "bytes[1]": 32,
+    "bytes[2]": 230,
+    "bytes[3]": 193,
+    "bytes[4]": 115,
+    "bytes[5]": 51,
+    "bytes[6]": 234,
+    "bytes[7]": 61,
+    "bytes[8]": 95,
+    "bytes[9]": 247,
+    "bytes[10]": 199,
+    "bytes[11]": 3,
+    "bytes[12]": 155,
+    "bytes[13]": 32,
+    "bytes[14]": 192,
+    "bytes[15]": 90
+  },
+  "m_ClassName": "DiagnosticEventCollector",
+  "m_Namespace": "UnityEngine.ResourceManagement.Diagnostics",
+  "m_AssemblyName": "Unity.ResourceManager"
+}

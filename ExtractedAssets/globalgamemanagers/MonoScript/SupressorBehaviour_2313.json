@@ -1,0 +1,25 @@
+{
+  "m_Name": "SupressorBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 40,
+    "bytes[1]": 194,
+    "bytes[2]": 108,
+    "bytes[3]": 181,
+    "bytes[4]": 24,
+    "bytes[5]": 0,
+    "bytes[6]": 113,
+    "bytes[7]": 97,
+    "bytes[8]": 159,
+    "bytes[9]": 123,
+    "bytes[10]": 62,
+    "bytes[11]": 55,
+    "bytes[12]": 106,
+    "bytes[13]": 67,
+    "bytes[14]": 151,
+    "bytes[15]": 182
+  },
+  "m_ClassName": "SupressorBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

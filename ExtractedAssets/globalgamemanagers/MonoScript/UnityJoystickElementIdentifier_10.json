@@ -1,0 +1,25 @@
+{
+  "m_Name": "UnityJoystickElementIdentifier",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 229,
+    "bytes[1]": 22,
+    "bytes[2]": 48,
+    "bytes[3]": 165,
+    "bytes[4]": 35,
+    "bytes[5]": 125,
+    "bytes[6]": 76,
+    "bytes[7]": 140,
+    "bytes[8]": 10,
+    "bytes[9]": 70,
+    "bytes[10]": 221,
+    "bytes[11]": 7,
+    "bytes[12]": 219,
+    "bytes[13]": 189,
+    "bytes[14]": 242,
+    "bytes[15]": 23
+  },
+  "m_ClassName": "UnityJoystickElementIdentifier",
+  "m_Namespace": "Rewired.Dev.Tools",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

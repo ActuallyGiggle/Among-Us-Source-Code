@@ -1,0 +1,210 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1692143481694651919
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6492030482794211848
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "NumberText": {
+    "m_FileID": 0,
+    "m_PathID": -6409815860268374633
+  },
+  "TargetImage": {
+    "m_FileID": 0,
+    "m_PathID": 7560525371968950269
+  },
+  "enteredCode": "",
+  "AcceptButton": {
+    "m_FileID": 0,
+    "m_PathID": -4450833307945368878
+  },
+  "Slots": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8671767675986783937
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6575459768765889711
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7478544494372822845
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 504125208810091046
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1119692996952583414
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -817019712072046796
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4171286649628179753
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9199571110073194547
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2142594510852581382
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3718798093270944021
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7787082653202718882
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5560114120336713332
+    }
+  ],
+  "Drinks": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 3484886090936737094
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 699459115463899042
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 370192482763719961
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8275055282572072941
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8220049346280205420
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4693926608570477836
+    }
+  ],
+  "DrawnDrinks": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1049944691338673565
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -642058198459140075
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1398007413738854166
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1191817670733553113
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3583262044595836800
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7811280633018628432
+    }
+  ],
+  "Ambience": {
+    "m_FileID": 0,
+    "m_PathID": -7067479533174284623
+  },
+  "Button": {
+    "m_FileID": 0,
+    "m_PathID": -2521136650745181108
+  },
+  "Error": {
+    "m_FileID": 0,
+    "m_PathID": -6821586742103481151
+  },
+  "SliderOpen": {
+    "m_FileID": 0,
+    "m_PathID": -4652590790317784937
+  },
+  "DrinkShake": {
+    "m_FileID": 0,
+    "m_PathID": 602759287481006943
+  },
+  "DrinkLand": {
+    "m_FileID": 0,
+    "m_PathID": 469561607239091517
+  },
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": 2878161084054291020
+  },
+  "DefaultButtonSelected": {
+    "m_FileID": 0,
+    "m_PathID": -1537975586419655143
+  },
+  "ControllerSelectable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 3354966725835385754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6276277281647808503
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3707682212581039633
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1096433268905558951
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5420694622737906564
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3225510184209519399
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1537975586419655143
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6106565601052133160
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4789518810688781000
+    }
+  ]
+}

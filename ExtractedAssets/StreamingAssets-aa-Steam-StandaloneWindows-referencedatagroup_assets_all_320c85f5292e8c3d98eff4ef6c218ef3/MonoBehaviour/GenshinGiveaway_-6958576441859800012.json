@@ -1,0 +1,18 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "GenshinGiveaway",
+  "ids": [
+    "skin_Genshin_Skin_Paimon",
+    "hat_Paimon",
+    "nameplate_paimonstars"
+  ],
+  "date": "2025-07-10"
+}

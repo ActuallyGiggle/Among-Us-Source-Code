@@ -1,0 +1,25 @@
+{
+  "m_Name": "RadialMenuButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 126,
+    "bytes[1]": 202,
+    "bytes[2]": 44,
+    "bytes[3]": 171,
+    "bytes[4]": 141,
+    "bytes[5]": 55,
+    "bytes[6]": 239,
+    "bytes[7]": 109,
+    "bytes[8]": 125,
+    "bytes[9]": 160,
+    "bytes[10]": 234,
+    "bytes[11]": 27,
+    "bytes[12]": 183,
+    "bytes[13]": 152,
+    "bytes[14]": 119,
+    "bytes[15]": 76
+  },
+  "m_ClassName": "RadialMenuButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

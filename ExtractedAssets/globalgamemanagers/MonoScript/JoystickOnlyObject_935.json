@@ -1,0 +1,25 @@
+{
+  "m_Name": "JoystickOnlyObject",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 242,
+    "bytes[1]": 130,
+    "bytes[2]": 50,
+    "bytes[3]": 152,
+    "bytes[4]": 85,
+    "bytes[5]": 224,
+    "bytes[6]": 125,
+    "bytes[7]": 196,
+    "bytes[8]": 188,
+    "bytes[9]": 183,
+    "bytes[10]": 187,
+    "bytes[11]": 202,
+    "bytes[12]": 110,
+    "bytes[13]": 98,
+    "bytes[14]": 46,
+    "bytes[15]": 143
+  },
+  "m_ClassName": "JoystickOnlyObject",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

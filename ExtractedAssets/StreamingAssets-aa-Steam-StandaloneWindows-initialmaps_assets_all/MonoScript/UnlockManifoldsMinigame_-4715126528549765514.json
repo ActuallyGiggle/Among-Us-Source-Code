@@ -1,0 +1,25 @@
+{
+  "m_Name": "UnlockManifoldsMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 155,
+    "bytes[1]": 146,
+    "bytes[2]": 246,
+    "bytes[3]": 169,
+    "bytes[4]": 107,
+    "bytes[5]": 165,
+    "bytes[6]": 17,
+    "bytes[7]": 32,
+    "bytes[8]": 237,
+    "bytes[9]": 140,
+    "bytes[10]": 28,
+    "bytes[11]": 238,
+    "bytes[12]": 81,
+    "bytes[13]": 244,
+    "bytes[14]": 7,
+    "bytes[15]": 11
+  },
+  "m_ClassName": "UnlockManifoldsMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

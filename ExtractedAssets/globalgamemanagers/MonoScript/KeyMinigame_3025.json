@@ -1,0 +1,25 @@
+{
+  "m_Name": "KeyMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 59,
+    "bytes[1]": 30,
+    "bytes[2]": 124,
+    "bytes[3]": 117,
+    "bytes[4]": 212,
+    "bytes[5]": 45,
+    "bytes[6]": 189,
+    "bytes[7]": 206,
+    "bytes[8]": 218,
+    "bytes[9]": 225,
+    "bytes[10]": 110,
+    "bytes[11]": 44,
+    "bytes[12]": 130,
+    "bytes[13]": 3,
+    "bytes[14]": 194,
+    "bytes[15]": 67
+  },
+  "m_ClassName": "KeyMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

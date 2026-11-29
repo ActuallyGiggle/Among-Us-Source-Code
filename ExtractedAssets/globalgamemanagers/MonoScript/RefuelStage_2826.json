@@ -1,0 +1,25 @@
+{
+  "m_Name": "RefuelStage",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 9,
+    "bytes[1]": 70,
+    "bytes[2]": 82,
+    "bytes[3]": 152,
+    "bytes[4]": 174,
+    "bytes[5]": 238,
+    "bytes[6]": 23,
+    "bytes[7]": 83,
+    "bytes[8]": 118,
+    "bytes[9]": 255,
+    "bytes[10]": 166,
+    "bytes[11]": 251,
+    "bytes[12]": 124,
+    "bytes[13]": 121,
+    "bytes[14]": 183,
+    "bytes[15]": 136
+  },
+  "m_ClassName": "RefuelStage",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

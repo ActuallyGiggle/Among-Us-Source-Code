@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 6542097178025758790
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6367050690457789371
+  },
+  "m_Name": "",
+  "animator": {
+    "m_FileID": 0,
+    "m_PathID": -1225920098468634474
+  },
+  "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 4660059078834801967
+  },
+  "showClip": {
+    "m_FileID": 0,
+    "m_PathID": -8542421236247166980
+  },
+  "hideClip": {
+    "m_FileID": 0,
+    "m_PathID": 8962097026674275266
+  }
+}

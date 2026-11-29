@@ -1,0 +1,25 @@
+{
+  "m_Name": "CollectableShell",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 202,
+    "bytes[1]": 249,
+    "bytes[2]": 151,
+    "bytes[3]": 20,
+    "bytes[4]": 95,
+    "bytes[5]": 176,
+    "bytes[6]": 165,
+    "bytes[7]": 192,
+    "bytes[8]": 195,
+    "bytes[9]": 247,
+    "bytes[10]": 99,
+    "bytes[11]": 245,
+    "bytes[12]": 1,
+    "bytes[13]": 232,
+    "bytes[14]": 70,
+    "bytes[15]": 20
+  },
+  "m_ClassName": "CollectableShell",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

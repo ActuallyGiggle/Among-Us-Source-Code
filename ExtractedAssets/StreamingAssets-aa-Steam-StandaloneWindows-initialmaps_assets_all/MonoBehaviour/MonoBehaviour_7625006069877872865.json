@@ -1,0 +1,192 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1043626695501720190
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8559439887683988410
+  },
+  "m_Name": "",
+  "Doors": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7172011501101796399
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8123743646606530647
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7088907922665703727
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6841112609923719850
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1374128541083608378
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1280031655751503968
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4261479757331169204
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7886301946074656863
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -921676450446413930
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2029288554805420460
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5662001273155898678
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1197834127814828641
+    }
+  ],
+  "Rooms": [
+    {
+      "Name": "TopLeft",
+      "Doors": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -921676450446413930
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 1374128541083608378
+        }
+      ]
+    },
+    {
+      "Name": "TopCenter",
+      "Doors": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -921676450446413930
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -6841112609923719850
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -7886301946074656863
+        }
+      ]
+    },
+    {
+      "Name": "TopRight",
+      "Doors": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -7886301946074656863
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -7088907922665703727
+        }
+      ]
+    },
+    {
+      "Name": "Right",
+      "Doors": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -7088907922665703727
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 4261479757331169204
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -7172011501101796399
+        }
+      ]
+    },
+    {
+      "Name": "Center",
+      "Doors": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 4261479757331169204
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": -6841112609923719850
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 1280031655751503968
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8123743646606530647
+        }
+      ]
+    },
+    {
+      "Name": "BottomRight",
+      "Doors": [
+        {
+          "m_FileID": 0,
+          "m_PathID": -7172011501101796399
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 2029288554805420460
+        }
+      ]
+    },
+    {
+      "Name": "BottomLeft",
+      "Doors": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 2029288554805420460
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 8123743646606530647
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 1280031655751503968
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 1374128541083608378
+        }
+      ]
+    }
+  ],
+  "LeftExits": {
+    "Name": "",
+    "Doors": [
+      {
+        "m_FileID": 0,
+        "m_PathID": -5662001273155898678
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 1197834127814828641
+      }
+    ]
+  }
+}

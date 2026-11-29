@@ -1,0 +1,25 @@
+{
+  "m_Name": "AmbientSoundPlayer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 243,
+    "bytes[1]": 112,
+    "bytes[2]": 184,
+    "bytes[3]": 224,
+    "bytes[4]": 168,
+    "bytes[5]": 232,
+    "bytes[6]": 67,
+    "bytes[7]": 156,
+    "bytes[8]": 50,
+    "bytes[9]": 60,
+    "bytes[10]": 122,
+    "bytes[11]": 84,
+    "bytes[12]": 64,
+    "bytes[13]": 150,
+    "bytes[14]": 112,
+    "bytes[15]": 164
+  },
+  "m_ClassName": "AmbientSoundPlayer",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

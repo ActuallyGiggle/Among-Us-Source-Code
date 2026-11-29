@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShipStatus",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 193,
+    "bytes[1]": 87,
+    "bytes[2]": 130,
+    "bytes[3]": 92,
+    "bytes[4]": 64,
+    "bytes[5]": 38,
+    "bytes[6]": 251,
+    "bytes[7]": 79,
+    "bytes[8]": 241,
+    "bytes[9]": 131,
+    "bytes[10]": 57,
+    "bytes[11]": 53,
+    "bytes[12]": 175,
+    "bytes[13]": 235,
+    "bytes[14]": 3,
+    "bytes[15]": 109
+  },
+  "m_ClassName": "ShipStatus",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

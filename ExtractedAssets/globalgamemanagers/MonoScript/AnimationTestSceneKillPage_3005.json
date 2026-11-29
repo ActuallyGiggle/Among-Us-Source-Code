@@ -1,0 +1,25 @@
+{
+  "m_Name": "AnimationTestSceneKillPage",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 6,
+    "bytes[1]": 123,
+    "bytes[2]": 63,
+    "bytes[3]": 36,
+    "bytes[4]": 63,
+    "bytes[5]": 81,
+    "bytes[6]": 11,
+    "bytes[7]": 123,
+    "bytes[8]": 72,
+    "bytes[9]": 61,
+    "bytes[10]": 166,
+    "bytes[11]": 233,
+    "bytes[12]": 12,
+    "bytes[13]": 161,
+    "bytes[14]": 26,
+    "bytes[15]": 195
+  },
+  "m_ClassName": "AnimationTestSceneKillPage",
+  "m_Namespace": "AmongUs.AnimationTestScene",
+  "m_AssemblyName": "Assembly-CSharp"
+}

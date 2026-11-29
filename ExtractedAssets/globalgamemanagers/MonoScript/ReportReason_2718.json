@@ -1,0 +1,25 @@
+{
+  "m_Name": "ReportReason",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 59,
+    "bytes[1]": 147,
+    "bytes[2]": 124,
+    "bytes[3]": 245,
+    "bytes[4]": 66,
+    "bytes[5]": 36,
+    "bytes[6]": 231,
+    "bytes[7]": 79,
+    "bytes[8]": 46,
+    "bytes[9]": 42,
+    "bytes[10]": 134,
+    "bytes[11]": 137,
+    "bytes[12]": 180,
+    "bytes[13]": 99,
+    "bytes[14]": 13,
+    "bytes[15]": 249
+  },
+  "m_ClassName": "ReportReason",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

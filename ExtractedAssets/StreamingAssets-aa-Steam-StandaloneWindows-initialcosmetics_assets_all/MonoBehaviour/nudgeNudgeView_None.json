@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "nudgeNudgeView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1499350352101754969
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 3463207282462619468
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 6892203089880979828
+    },
+    "MatchPlayerColor": 0
+}

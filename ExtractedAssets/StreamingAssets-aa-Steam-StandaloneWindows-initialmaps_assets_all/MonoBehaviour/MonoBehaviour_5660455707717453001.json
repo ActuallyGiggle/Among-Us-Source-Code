@@ -1,0 +1,126 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5110223526905119478
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4715126528549765514
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "Buttons": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4728830590792100764
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2393972454522774354
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4719370031774891301
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3163524081480028464
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2333616564370270947
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4309000162638210720
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7454790051111433019
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5381031875333041303
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1392268645556036057
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 524787845069996742
+    }
+  ],
+  "SystemId": 0,
+  "PressButtonSound": {
+    "m_FileID": 0,
+    "m_PathID": -7375326471625361678
+  },
+  "FailSound": {
+    "m_FileID": 0,
+    "m_PathID": -2853337193824312199
+  },
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": -4410035203459083756
+  },
+  "DefaultButtonSelected": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ControllerSelectable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2512641828851874531
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5239533374942484125
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7435651675455556062
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1642392810385644701
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2105436890479841462
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1813419250382812490
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4558676249209101696
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8843999741973173145
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7801999291310699877
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8237675709627805872
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1699434019348607989
+  },
+  "m_Enabled": 1,
+  "m_Density": 1.0,
+  "m_Material": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_IncludeLayers": {
+    "m_Bits": 0
+  },
+  "m_ExcludeLayers": {
+    "m_Bits": 0
+  },
+  "m_LayerOverridePriority": 0,
+  "m_ForceSendLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ForceReceiveLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ContactCaptureLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_CallbackLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_IsTrigger": false,
+  "m_UsedByEffector": false,
+  "m_UsedByComposite": false,
+  "m_Offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "m_EdgeRadius": 0.0,
+  "m_Points": [
+    {
+      "x": 2.5429372787475586,
+      "y": 2.3087596893310547
+    },
+    {
+      "x": 2.5462918281555176,
+      "y": 1.350381851196289
+    },
+    {
+      "x": 3.2464261054992676,
+      "y": 1.361013412475586
+    },
+    {
+      "x": 3.2607874870300293,
+      "y": -1.722879409790039
+    },
+    {
+      "x": 2.9619035720825195,
+      "y": -1.7242717742919922
+    },
+    {
+      "x": 2.961395263671875,
+      "y": -2.6617488861083984
+    },
+    {
+      "x": 3.574380874633789,
+      "y": -2.6891841888427734
+    },
+    {
+      "x": 3.5810141563415527,
+      "y": 2.331867218017578
+    },
+    {
+      "x": 2.5430665016174316,
+      "y": 2.315673828125
+    }
+  ],
+  "m_AdjacentStartPoint": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "m_AdjacentEndPoint": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "m_UseAdjacentStartPoint": false,
+  "m_UseAdjacentEndPoint": false
+}

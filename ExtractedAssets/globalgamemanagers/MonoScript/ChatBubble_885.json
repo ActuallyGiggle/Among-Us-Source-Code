@@ -1,0 +1,25 @@
+{
+  "m_Name": "ChatBubble",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 84,
+    "bytes[1]": 53,
+    "bytes[2]": 13,
+    "bytes[3]": 112,
+    "bytes[4]": 143,
+    "bytes[5]": 205,
+    "bytes[6]": 132,
+    "bytes[7]": 207,
+    "bytes[8]": 237,
+    "bytes[9]": 59,
+    "bytes[10]": 236,
+    "bytes[11]": 196,
+    "bytes[12]": 96,
+    "bytes[13]": 218,
+    "bytes[14]": 189,
+    "bytes[15]": 93
+  },
+  "m_ClassName": "ChatBubble",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

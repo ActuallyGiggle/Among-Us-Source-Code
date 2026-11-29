@@ -1,0 +1,25 @@
+{
+  "m_Name": "ElectricalDoors",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 70,
+    "bytes[1]": 57,
+    "bytes[2]": 185,
+    "bytes[3]": 190,
+    "bytes[4]": 181,
+    "bytes[5]": 168,
+    "bytes[6]": 53,
+    "bytes[7]": 242,
+    "bytes[8]": 208,
+    "bytes[9]": 231,
+    "bytes[10]": 251,
+    "bytes[11]": 88,
+    "bytes[12]": 209,
+    "bytes[13]": 164,
+    "bytes[14]": 154,
+    "bytes[15]": 213
+  },
+  "m_ClassName": "ElectricalDoors",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "ControlMapper",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 196,
+    "bytes[1]": 77,
+    "bytes[2]": 214,
+    "bytes[3]": 193,
+    "bytes[4]": 82,
+    "bytes[5]": 73,
+    "bytes[6]": 53,
+    "bytes[7]": 97,
+    "bytes[8]": 77,
+    "bytes[9]": 152,
+    "bytes[10]": 247,
+    "bytes[11]": 4,
+    "bytes[12]": 106,
+    "bytes[13]": 202,
+    "bytes[14]": 167,
+    "bytes[15]": 45
+  },
+  "m_ClassName": "ControlMapper",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

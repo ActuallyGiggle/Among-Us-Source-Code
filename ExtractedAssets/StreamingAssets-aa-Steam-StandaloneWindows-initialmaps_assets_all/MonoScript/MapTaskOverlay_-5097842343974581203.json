@@ -1,0 +1,25 @@
+{
+  "m_Name": "MapTaskOverlay",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 67,
+    "bytes[1]": 89,
+    "bytes[2]": 114,
+    "bytes[3]": 197,
+    "bytes[4]": 87,
+    "bytes[5]": 45,
+    "bytes[6]": 253,
+    "bytes[7]": 244,
+    "bytes[8]": 37,
+    "bytes[9]": 110,
+    "bytes[10]": 100,
+    "bytes[11]": 134,
+    "bytes[12]": 84,
+    "bytes[13]": 109,
+    "bytes[14]": 219,
+    "bytes[15]": 197
+  },
+  "m_ClassName": "MapTaskOverlay",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

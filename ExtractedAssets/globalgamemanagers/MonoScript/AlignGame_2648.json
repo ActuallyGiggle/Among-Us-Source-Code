@@ -1,0 +1,25 @@
+{
+  "m_Name": "AlignGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 210,
+    "bytes[1]": 145,
+    "bytes[2]": 49,
+    "bytes[3]": 170,
+    "bytes[4]": 252,
+    "bytes[5]": 150,
+    "bytes[6]": 216,
+    "bytes[7]": 197,
+    "bytes[8]": 89,
+    "bytes[9]": 31,
+    "bytes[10]": 102,
+    "bytes[11]": 58,
+    "bytes[12]": 129,
+    "bytes[13]": 233,
+    "bytes[14]": 175,
+    "bytes[15]": 73
+  },
+  "m_ClassName": "AlignGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

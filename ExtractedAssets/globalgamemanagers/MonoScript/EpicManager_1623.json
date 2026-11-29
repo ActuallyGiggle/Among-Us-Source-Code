@@ -1,0 +1,25 @@
+{
+  "m_Name": "EpicManager",
+  "m_ExecutionOrder": -16000,
+  "m_PropertiesHash": {
+    "bytes[0]": 111,
+    "bytes[1]": 26,
+    "bytes[2]": 220,
+    "bytes[3]": 196,
+    "bytes[4]": 64,
+    "bytes[5]": 144,
+    "bytes[6]": 27,
+    "bytes[7]": 171,
+    "bytes[8]": 232,
+    "bytes[9]": 239,
+    "bytes[10]": 24,
+    "bytes[11]": 44,
+    "bytes[12]": 142,
+    "bytes[13]": 211,
+    "bytes[14]": 83,
+    "bytes[15]": 180
+  },
+  "m_ClassName": "EpicManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

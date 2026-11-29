@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "pk01_PlagueVisorView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 5192401953625814224
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": -1214291988695282990
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": -318574573353861123
+  },
+  "MatchPlayerColor": 0
+}

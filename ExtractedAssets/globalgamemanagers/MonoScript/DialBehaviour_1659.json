@@ -1,0 +1,25 @@
+{
+  "m_Name": "DialBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 174,
+    "bytes[1]": 9,
+    "bytes[2]": 190,
+    "bytes[3]": 144,
+    "bytes[4]": 179,
+    "bytes[5]": 47,
+    "bytes[6]": 133,
+    "bytes[7]": 7,
+    "bytes[8]": 249,
+    "bytes[9]": 1,
+    "bytes[10]": 55,
+    "bytes[11]": 192,
+    "bytes[12]": 241,
+    "bytes[13]": 121,
+    "bytes[14]": 87,
+    "bytes[15]": 2
+  },
+  "m_ClassName": "DialBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

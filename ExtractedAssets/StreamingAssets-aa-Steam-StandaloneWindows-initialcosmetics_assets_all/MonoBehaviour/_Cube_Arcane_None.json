@@ -1,0 +1,131 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -934515704532273169
+    },
+    "m_Name": "_Cube_Arcane",
+    "StoreImageRef": {
+        "m_AssetGUID": "8cfcb0a7875664434bd309de44b1d5cc",
+        "m_SubObjectName": "cosmicube_arcane",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "CosmicubePrefabRef": {
+        "m_AssetGUID": "b31aa13925ac64c35a0d127f3e90d4c8",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "podIconRef": {
+        "m_AssetGUID": "6286777d688e64bf496cb60c131cdd46",
+        "m_SubObjectName": "UI_currency_Arcane",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "DateCreated": "",
+    "allUnlockables": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 6785151206365756213
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1858528702433269192
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5917894747149827775
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1117230310908017945
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7794410190233638869
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7616957734190680520
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3211092074973732961
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1558486476887668982
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6215405774961267354
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 738818738012529048
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3942392572871212887
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2402513601980532249
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8126616969612462822
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6328196330784576033
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2859233411735905564
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1588182156731371998
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1406870222089772762
+        }
+    ],
+    "starCost": 80,
+    "beanCost": 0,
+    "Order": 0,
+    "Free": 0,
+    "NotInStore": 0,
+    "XRange": {
+        "min": -0.25,
+        "max": 0.10999999940395355
+    },
+    "YRange": {
+        "min": -0.5,
+        "max": 0.30000001192092896
+    },
+    "podId": "arcane",
+    "productId": "cube_arcane",
+    "cosmicubeName": "Arcane",
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2021,
+            "limitedMonth": 11,
+            "limitedDay": 12,
+            "limitedHour": 19,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 2021,
+            "limitedMonth": 12,
+            "limitedDay": 31,
+            "limitedHour": 23,
+            "limitedMinute": 59
+        }
+    },
+    "epicId": ""
+}

@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3267223260163429090
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4608405410329075735
+  },
+  "m_Name": "",
+  "RoomId": 3,
+  "survCamera": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "roomArea": {
+    "m_FileID": 0,
+    "m_PathID": 5720103629734780646
+  },
+  "reactorCableLeft": {
+    "m_FileID": 0,
+    "m_PathID": 8508544921071195733
+  },
+  "reactorCableRight": {
+    "m_FileID": 0,
+    "m_PathID": -4530202531074957748
+  },
+  "reactorMain": {
+    "m_FileID": 0,
+    "m_PathID": 8408206106966197799
+  },
+  "reactorMainBroken": {
+    "m_FileID": 0,
+    "m_PathID": 884219618167033350
+  }
+}

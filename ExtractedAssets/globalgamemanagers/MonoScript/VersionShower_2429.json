@@ -1,0 +1,25 @@
+{
+  "m_Name": "VersionShower",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 200,
+    "bytes[1]": 189,
+    "bytes[2]": 74,
+    "bytes[3]": 41,
+    "bytes[4]": 214,
+    "bytes[5]": 181,
+    "bytes[6]": 176,
+    "bytes[7]": 64,
+    "bytes[8]": 154,
+    "bytes[9]": 41,
+    "bytes[10]": 217,
+    "bytes[11]": 135,
+    "bytes[12]": 82,
+    "bytes[13]": 92,
+    "bytes[14]": 178,
+    "bytes[15]": 17
+  },
+  "m_ClassName": "VersionShower",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

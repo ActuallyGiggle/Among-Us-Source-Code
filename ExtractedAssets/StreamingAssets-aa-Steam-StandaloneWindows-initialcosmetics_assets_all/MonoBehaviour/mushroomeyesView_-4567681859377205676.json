@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "mushroomeyesView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -2478015883710134744
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 5874853202498942875
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": -8120173315122725413
+  },
+  "MatchPlayerColor": 0
+}

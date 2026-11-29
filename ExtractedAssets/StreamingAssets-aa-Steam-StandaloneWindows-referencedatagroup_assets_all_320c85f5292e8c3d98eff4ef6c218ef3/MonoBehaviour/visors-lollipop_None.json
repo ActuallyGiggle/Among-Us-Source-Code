@@ -1,0 +1,21 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "visors-lollipop",
+    "ids": [
+        "visor_LolliRed",
+        "visor_LolliBlue",
+        "visor_LolliOrange",
+        "visor_LolliBrown",
+        "visor_lollipopLemon",
+        "visor_lollipopLime",
+        "visor_lollipopCrew"
+    ]
+}

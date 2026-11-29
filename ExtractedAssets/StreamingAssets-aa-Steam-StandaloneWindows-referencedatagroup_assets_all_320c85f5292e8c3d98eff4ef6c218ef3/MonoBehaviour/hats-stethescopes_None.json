@@ -1,0 +1,20 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "hats-stethescopes",
+    "ids": [
+        "hat_stethescope",
+        "hat_Doc_White",
+        "hat_Doc_black",
+        "hat_Doc_Orange",
+        "hat_Doc_Purple",
+        "hat_Doc_Red"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "MapRoom",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 106,
+    "bytes[1]": 172,
+    "bytes[2]": 21,
+    "bytes[3]": 246,
+    "bytes[4]": 124,
+    "bytes[5]": 39,
+    "bytes[6]": 123,
+    "bytes[7]": 134,
+    "bytes[8]": 29,
+    "bytes[9]": 192,
+    "bytes[10]": 156,
+    "bytes[11]": 47,
+    "bytes[12]": 164,
+    "bytes[13]": 224,
+    "bytes[14]": 247,
+    "bytes[15]": 75
+  },
+  "m_ClassName": "MapRoom",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

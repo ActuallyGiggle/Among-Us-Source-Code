@@ -1,0 +1,25 @@
+{
+  "m_Name": "HardwareJoystickMap",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 11,
+    "bytes[1]": 156,
+    "bytes[2]": 187,
+    "bytes[3]": 136,
+    "bytes[4]": 249,
+    "bytes[5]": 242,
+    "bytes[6]": 65,
+    "bytes[7]": 217,
+    "bytes[8]": 38,
+    "bytes[9]": 110,
+    "bytes[10]": 203,
+    "bytes[11]": 254,
+    "bytes[12]": 183,
+    "bytes[13]": 226,
+    "bytes[14]": 241,
+    "bytes[15]": 142
+  },
+  "m_ClassName": "HardwareJoystickMap",
+  "m_Namespace": "Rewired.Data.Mapping",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

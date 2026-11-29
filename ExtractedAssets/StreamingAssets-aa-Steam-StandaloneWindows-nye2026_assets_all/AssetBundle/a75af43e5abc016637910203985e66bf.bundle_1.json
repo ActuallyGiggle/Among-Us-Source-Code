@@ -1,0 +1,84 @@
+{
+  "m_Name": "a75af43e5abc016637910203985e66bf.bundle",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1358422269364335539
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6838839511289715637
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5541058653914766666
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2101359266053692862
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3300952141618674703
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7900659602368784802
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2743989221936199420
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5661567633812163582
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1658221293254134276
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8220587578661275728
+    }
+  ],
+  "m_Container": [
+    [
+      "Assets/Cosmetics/Hats/NewYear2026/2026nyeView.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 6,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7900659602368784802
+        }
+      }
+    ],
+    [
+      "Assets/Cosmetics/Previews/PreviewData/hat_2026nyePreviewData.asset",
+      {
+        "preloadIndex": 6,
+        "preloadSize": 4,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5661567633812163582
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "a75af43e5abc016637910203985e66bf.bundle",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 1,
+  "m_PathFlags": 0,
+  "m_SceneHashes": []
+}

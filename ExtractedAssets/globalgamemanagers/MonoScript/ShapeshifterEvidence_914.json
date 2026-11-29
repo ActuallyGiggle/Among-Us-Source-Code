@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShapeshifterEvidence",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 244,
+    "bytes[1]": 175,
+    "bytes[2]": 64,
+    "bytes[3]": 104,
+    "bytes[4]": 86,
+    "bytes[5]": 144,
+    "bytes[6]": 251,
+    "bytes[7]": 43,
+    "bytes[8]": 109,
+    "bytes[9]": 23,
+    "bytes[10]": 168,
+    "bytes[11]": 104,
+    "bytes[12]": 255,
+    "bytes[13]": 207,
+    "bytes[14]": 198,
+    "bytes[15]": 154
+  },
+  "m_ClassName": "ShapeshifterEvidence",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

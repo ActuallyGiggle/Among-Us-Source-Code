@@ -1,0 +1,53 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7983721313613410178
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1032338515343725499
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "EntryHeight": 0.5,
+  "EntryPool": {
+    "m_FileID": 0,
+    "m_PathID": -5215692959634681958
+  },
+  "LocationBgs": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5142892839255312461
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7170537667013220463
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6524259584354669148
+    }
+  ],
+  "SabText": {
+    "m_FileID": 0,
+    "m_PathID": 8662405732691004369
+  },
+  "ScreenHeight": 4.900000095367432,
+  "scroller": {
+    "m_FileID": 0,
+    "m_PathID": -6242811908362458340
+  }
+}

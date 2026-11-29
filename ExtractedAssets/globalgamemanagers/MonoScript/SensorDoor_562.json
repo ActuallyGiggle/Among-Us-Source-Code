@@ -1,0 +1,25 @@
+{
+  "m_Name": "SensorDoor",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 175,
+    "bytes[1]": 240,
+    "bytes[2]": 70,
+    "bytes[3]": 140,
+    "bytes[4]": 165,
+    "bytes[5]": 106,
+    "bytes[6]": 230,
+    "bytes[7]": 75,
+    "bytes[8]": 254,
+    "bytes[9]": 156,
+    "bytes[10]": 190,
+    "bytes[11]": 37,
+    "bytes[12]": 236,
+    "bytes[13]": 110,
+    "bytes[14]": 219,
+    "bytes[15]": 47
+  },
+  "m_ClassName": "SensorDoor",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

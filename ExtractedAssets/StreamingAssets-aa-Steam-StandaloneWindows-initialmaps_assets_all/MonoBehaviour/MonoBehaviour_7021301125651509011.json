@@ -1,0 +1,103 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 195936420167224854
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -962216254551116217
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "shellPrefabs": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2933058787829075845
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4130700791429123771
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7650801673911968226
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1087516797433898136
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6158305489868982803
+    }
+  ],
+  "spawnPositions": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 6108772160050020286
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2143470840573132638
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6704523428507384873
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1177220252507702849
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8784102049399366390
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5632584140470505337
+    }
+  ],
+  "numShellsRange": {
+    "min": 3,
+    "max": 5
+  },
+  "controllerCursor": {
+    "m_FileID": 0,
+    "m_PathID": -2514751470432779701
+  },
+  "handWipeObject": {
+    "m_FileID": 0,
+    "m_PathID": -897592297470088116
+  },
+  "dustSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 305886120050627152
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1911738766207604817
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5149612938165900738
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2010188496666755945
+    }
+  ]
+}

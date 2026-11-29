@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "W2021Vis_NutstacheView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -8851146997773802787
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 1766381896151738558
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 6166627616017817274
+  },
+  "MatchPlayerColor": 0
+}

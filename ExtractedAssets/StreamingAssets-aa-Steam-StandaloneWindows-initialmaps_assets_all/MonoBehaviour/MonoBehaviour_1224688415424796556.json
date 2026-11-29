@@ -1,0 +1,43 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -890406071898249094
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8313208170094848509
+  },
+  "m_Name": "",
+  "LabelBackground": {
+    "m_FileID": 0,
+    "m_PathID": 6796507331715464509
+  },
+  "Title": 133,
+  "AssociatedRole": 0,
+  "TitleText": {
+    "m_FileID": 0,
+    "m_PathID": -3474308207271485103
+  },
+  "ValueText": {
+    "m_FileID": 0,
+    "m_PathID": 2820101542055617411
+  },
+  "Value": 1.0,
+  "Increment": 1.0,
+  "ValidRange": {
+    "min": 1.0,
+    "max": 3.0
+  },
+  "FormatString": "0",
+  "ZeroIsInfinity": 0,
+  "SuffixType": 0,
+  "PlusBtn": {
+    "m_FileID": 0,
+    "m_PathID": -5761998504236026532
+  },
+  "MinusBtn": {
+    "m_FileID": 0,
+    "m_PathID": 7545021846604900939
+  }
+}

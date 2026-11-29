@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7704424156806447227
+  },
+  "m_Name": "hats-horns",
+  "ids": [
+    "hat_pkHW01_Horns",
+    "hat_devilhorns_yellow",
+    "hat_devilhorns_black",
+    "hat_devilhorns_crewcolor",
+    "hat_devilhorns_green",
+    "hat_devilhorns_murky",
+    "hat_devilhorns_white"
+  ]
+}

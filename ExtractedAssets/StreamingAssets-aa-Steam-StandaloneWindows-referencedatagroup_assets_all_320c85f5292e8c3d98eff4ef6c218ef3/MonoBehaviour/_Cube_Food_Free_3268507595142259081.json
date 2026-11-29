@@ -1,0 +1,183 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_Food_Free",
+  "StoreImageRef": {
+    "m_AssetGUID": "4f5930917cff58d479e8c818fe4614bf",
+    "m_SubObjectName": "cosmicube_food_free",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "b17b69ac820eef34c9771df71f0e5d31",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "e36ebea7e95ebf94791bf98d50d852f5",
+    "m_SubObjectName": "UI_currency_2022_food_Free",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "7/7/2022",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 418050657750927346
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3069305367481970786
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5370727136713674494
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5601938175258730408
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4206246592017165717
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2221494235451079329
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1542833126334874914
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8336450096228253717
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6279240416991877846
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2597926778575004819
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8689652033709567696
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2296709131676428876
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 112486375046286277
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7652455743682490642
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7047711929584009897
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3106334508253584706
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8168296797557487751
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -226362354819949020
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6044243584193063219
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2704800043627072647
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3898500548758026060
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8261672091654867276
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7750714360577095386
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1285421531024534126
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4511622652495787053
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8152742357458774476
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3625873145310860841
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4833402650662456259
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3774638839720991233
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 607870127168109361
+    }
+  ],
+  "starCost": 0,
+  "beanCost": 2500,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -0.6499999761581421,
+    "max": 0.6499999761581421
+  },
+  "YRange": {
+    "min": 0.15000000596046448,
+    "max": 0.75
+  },
+  "podId": "food_free",
+  "productId": "cube_food_free",
+  "cosmicubeName": "Snack",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

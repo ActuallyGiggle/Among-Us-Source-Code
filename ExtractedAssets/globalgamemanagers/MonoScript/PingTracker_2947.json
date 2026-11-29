@@ -1,0 +1,25 @@
+{
+  "m_Name": "PingTracker",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 82,
+    "bytes[1]": 97,
+    "bytes[2]": 172,
+    "bytes[3]": 64,
+    "bytes[4]": 17,
+    "bytes[5]": 175,
+    "bytes[6]": 180,
+    "bytes[7]": 113,
+    "bytes[8]": 30,
+    "bytes[9]": 23,
+    "bytes[10]": 148,
+    "bytes[11]": 17,
+    "bytes[12]": 14,
+    "bytes[13]": 194,
+    "bytes[14]": 202,
+    "bytes[15]": 185
+  },
+  "m_ClassName": "PingTracker",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "PermissionsRequest",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 248,
+    "bytes[1]": 53,
+    "bytes[2]": 3,
+    "bytes[3]": 109,
+    "bytes[4]": 206,
+    "bytes[5]": 120,
+    "bytes[6]": 129,
+    "bytes[7]": 183,
+    "bytes[8]": 36,
+    "bytes[9]": 137,
+    "bytes[10]": 228,
+    "bytes[11]": 126,
+    "bytes[12]": 87,
+    "bytes[13]": 89,
+    "bytes[14]": 178,
+    "bytes[15]": 25
+  },
+  "m_ClassName": "PermissionsRequest",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

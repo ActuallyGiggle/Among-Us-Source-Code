@@ -1,0 +1,25 @@
+{
+  "m_Name": "LobbyNotificationMessage",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 112,
+    "bytes[1]": 162,
+    "bytes[2]": 187,
+    "bytes[3]": 81,
+    "bytes[4]": 175,
+    "bytes[5]": 203,
+    "bytes[6]": 66,
+    "bytes[7]": 233,
+    "bytes[8]": 180,
+    "bytes[9]": 12,
+    "bytes[10]": 162,
+    "bytes[11]": 108,
+    "bytes[12]": 58,
+    "bytes[13]": 213,
+    "bytes[14]": 94,
+    "bytes[15]": 45
+  },
+  "m_ClassName": "LobbyNotificationMessage",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

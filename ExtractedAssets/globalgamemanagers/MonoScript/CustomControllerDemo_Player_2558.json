@@ -1,0 +1,25 @@
+{
+  "m_Name": "CustomControllerDemo_Player",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 248,
+    "bytes[1]": 101,
+    "bytes[2]": 174,
+    "bytes[3]": 240,
+    "bytes[4]": 69,
+    "bytes[5]": 12,
+    "bytes[6]": 1,
+    "bytes[7]": 211,
+    "bytes[8]": 59,
+    "bytes[9]": 156,
+    "bytes[10]": 47,
+    "bytes[11]": 148,
+    "bytes[12]": 121,
+    "bytes[13]": 145,
+    "bytes[14]": 174,
+    "bytes[15]": 146
+  },
+  "m_ClassName": "CustomControllerDemo_Player",
+  "m_Namespace": "Rewired.Demos",
+  "m_AssemblyName": "Assembly-CSharp"
+}

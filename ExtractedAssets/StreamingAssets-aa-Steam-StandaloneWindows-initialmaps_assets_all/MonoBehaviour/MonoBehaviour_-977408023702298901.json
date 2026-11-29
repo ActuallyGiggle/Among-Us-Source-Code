@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2716677025013018489
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6302338326238639319
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "cookingTimeSeconds": 10.0,
+  "cookableFishes": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1396571435364649948
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1487421356081645519
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5807257019272360875
+    }
+  ],
+  "timer": {
+    "m_FileID": 0,
+    "m_PathID": 8249212489185169018
+  },
+  "taskArrow": {
+    "m_FileID": 0,
+    "m_PathID": -93877879913844488
+  },
+  "onTimerDoneSfx": {
+    "m_FileID": 0,
+    "m_PathID": -7275589219844149417
+  }
+}

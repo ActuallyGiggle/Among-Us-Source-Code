@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6391821431180002460
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -268271798796716115
+  },
+  "m_Name": "",
+  "ColorTabPrefab": {
+    "m_FileID": 0,
+    "m_PathID": -859987827979240835
+  },
+  "PlayerPreview": {
+    "m_FileID": 0,
+    "m_PathID": 2724799116020236121
+  },
+  "XRange": {
+    "min": -1.75,
+    "max": 0.6499999761581421
+  },
+  "YStart": 1.649999976158142,
+  "YOffset": 0.6499999761581421,
+  "NumPerRow": 4,
+  "scroller": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ColorChips": [],
+  "ignoreLongMode": 0,
+  "ColorTabArea": {
+    "m_FileID": 0,
+    "m_PathID": -4293273373244271123
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "GaugeRandomizer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 189,
+    "bytes[1]": 147,
+    "bytes[2]": 153,
+    "bytes[3]": 153,
+    "bytes[4]": 252,
+    "bytes[5]": 189,
+    "bytes[6]": 159,
+    "bytes[7]": 206,
+    "bytes[8]": 39,
+    "bytes[9]": 183,
+    "bytes[10]": 247,
+    "bytes[11]": 104,
+    "bytes[12]": 148,
+    "bytes[13]": 127,
+    "bytes[14]": 4,
+    "bytes[15]": 96
+  },
+  "m_ClassName": "GaugeRandomizer",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

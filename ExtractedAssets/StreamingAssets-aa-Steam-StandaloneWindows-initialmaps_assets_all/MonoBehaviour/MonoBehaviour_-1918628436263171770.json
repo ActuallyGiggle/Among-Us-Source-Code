@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5055032617334550834
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5463903870730848536
+  },
+  "m_Name": "",
+  "SpawnArea": {
+    "min": {
+      "x": -6.0,
+      "y": -2.859999895095825
+    },
+    "max": {
+      "x": 6.0,
+      "y": -1.0700000524520874
+    }
+  },
+  "FirstWait": {
+    "min": 0.0,
+    "max": 3.0
+  },
+  "Frequency": {
+    "min": 0.75,
+    "max": 1.0
+  },
+  "myAnim": {
+    "m_FileID": 0,
+    "m_PathID": 6348813774478631488
+  },
+  "IgnoreAreas": [],
+  "FixDepth": 0
+}

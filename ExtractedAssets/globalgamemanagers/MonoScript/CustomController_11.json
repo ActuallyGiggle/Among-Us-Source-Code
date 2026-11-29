@@ -1,0 +1,25 @@
+{
+  "m_Name": "CustomController",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 185,
+    "bytes[1]": 22,
+    "bytes[2]": 211,
+    "bytes[3]": 241,
+    "bytes[4]": 7,
+    "bytes[5]": 161,
+    "bytes[6]": 194,
+    "bytes[7]": 109,
+    "bytes[8]": 14,
+    "bytes[9]": 151,
+    "bytes[10]": 231,
+    "bytes[11]": 255,
+    "bytes[12]": 71,
+    "bytes[13]": 154,
+    "bytes[14]": 123,
+    "bytes[15]": 185
+  },
+  "m_ClassName": "CustomController",
+  "m_Namespace": "Rewired.ComponentControls",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

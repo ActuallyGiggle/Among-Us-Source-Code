@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayerTab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 35,
+    "bytes[1]": 143,
+    "bytes[2]": 41,
+    "bytes[3]": 150,
+    "bytes[4]": 195,
+    "bytes[5]": 18,
+    "bytes[6]": 93,
+    "bytes[7]": 63,
+    "bytes[8]": 253,
+    "bytes[9]": 168,
+    "bytes[10]": 111,
+    "bytes[11]": 190,
+    "bytes[12]": 160,
+    "bytes[13]": 144,
+    "bytes[14]": 214,
+    "bytes[15]": 144
+  },
+  "m_ClassName": "PlayerTab",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

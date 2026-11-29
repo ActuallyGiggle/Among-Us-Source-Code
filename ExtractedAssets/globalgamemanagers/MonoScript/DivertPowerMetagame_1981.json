@@ -1,0 +1,25 @@
+{
+  "m_Name": "DivertPowerMetagame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 151,
+    "bytes[1]": 114,
+    "bytes[2]": 132,
+    "bytes[3]": 221,
+    "bytes[4]": 156,
+    "bytes[5]": 120,
+    "bytes[6]": 73,
+    "bytes[7]": 252,
+    "bytes[8]": 104,
+    "bytes[9]": 109,
+    "bytes[10]": 199,
+    "bytes[11]": 75,
+    "bytes[12]": 45,
+    "bytes[13]": 88,
+    "bytes[14]": 79,
+    "bytes[15]": 80
+  },
+  "m_ClassName": "DivertPowerMetagame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

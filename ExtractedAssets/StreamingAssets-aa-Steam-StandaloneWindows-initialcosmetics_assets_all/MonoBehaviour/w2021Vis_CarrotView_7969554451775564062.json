@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "w2021Vis_CarrotView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 1408259931339588953
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 4444898942999912079
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": -7947050470700774195
+  },
+  "MatchPlayerColor": 0
+}

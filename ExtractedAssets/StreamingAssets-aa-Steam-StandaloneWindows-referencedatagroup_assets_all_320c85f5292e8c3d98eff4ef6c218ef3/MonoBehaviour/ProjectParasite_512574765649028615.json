@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "ProjectParasite",
+  "ids": [
+    "hat_parasite_Blue",
+    "hat_parasite_Cyan",
+    "hat_parasite_Green",
+    "hat_parasite_Lime",
+    "hat_parasite_Purple",
+    "hat_parasite_Red",
+    "hat_parasite_Cook",
+    "nameplate_parasite_Impostor",
+    "pet_parasite_Stressball",
+    "skin_parasite_Black",
+    "skin_parasite_Blue",
+    "skin_parasite_Brown",
+    "skin_parasite_Cyan",
+    "skin_parasite_Green",
+    "skin_parasite_Lime",
+    "skin_parasite_Orange",
+    "skin_parasite_Purple",
+    "skin_parasite_Red",
+    "skin_parasite_White",
+    "skin_parasite_Yellow",
+    "visor_parasite_Black",
+    "visor_parasite_Lime"
+  ],
+  "date": "2026-6-5"
+}

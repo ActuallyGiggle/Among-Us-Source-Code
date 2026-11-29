@@ -1,0 +1,25 @@
+{
+  "m_Name": "DebugLogFilterButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 125,
+    "bytes[1]": 40,
+    "bytes[2]": 110,
+    "bytes[3]": 115,
+    "bytes[4]": 207,
+    "bytes[5]": 123,
+    "bytes[6]": 138,
+    "bytes[7]": 51,
+    "bytes[8]": 40,
+    "bytes[9]": 29,
+    "bytes[10]": 216,
+    "bytes[11]": 152,
+    "bytes[12]": 235,
+    "bytes[13]": 244,
+    "bytes[14]": 122,
+    "bytes[15]": 215
+  },
+  "m_ClassName": "DebugLogFilterButton",
+  "m_Namespace": "Innersloth.DebugTool",
+  "m_AssemblyName": "Assembly-CSharp"
+}

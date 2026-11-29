@@ -1,0 +1,163 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2627958346879661728
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2022584317393671210
+  },
+  "m_Name": "",
+  "RoomId": 3,
+  "survCamera": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "roomArea": {
+    "m_FileID": 0,
+    "m_PathID": -8237604253304018957
+  },
+  "AmbientSound": {
+    "m_FileID": 0,
+    "m_PathID": 3596139716022070551
+  },
+  "AmbientVolume": 0.699999988079071,
+  "AmbientMaxDist": 8.0,
+  "AmbientOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "FootStepSounds": {
+    "m_FileID": 0,
+    "m_PathID": -8997920665391565075
+  },
+  "normalManifolds": {
+    "m_FileID": 0,
+    "m_PathID": -2323042970712266917
+  },
+  "meltdownManifolds": {
+    "m_FileID": 0,
+    "m_PathID": 778424050384932146
+  },
+  "Manifolds": {
+    "m_FileID": 0,
+    "m_PathID": 580736880109955832
+  },
+  "normalReactor": {
+    "m_FileID": 0,
+    "m_PathID": -1274297918711521330
+  },
+  "meltdownReactor": {
+    "m_FileID": 0,
+    "m_PathID": 7929820371301311953
+  },
+  "Reactor": {
+    "m_FileID": 0,
+    "m_PathID": -3643874792249741758
+  },
+  "normalHighFloor": {
+    "m_FileID": 0,
+    "m_PathID": -5336248833985267667
+  },
+  "meltdownHighFloor": {
+    "m_FileID": 0,
+    "m_PathID": -4510591173026733810
+  },
+  "HighFloor": {
+    "m_FileID": 0,
+    "m_PathID": 6317232577168137011
+  },
+  "normalMidFloor": {
+    "m_FileID": 0,
+    "m_PathID": -7304152843129249257
+  },
+  "meltdownMidFloor": {
+    "m_FileID": 0,
+    "m_PathID": -157398189467585780
+  },
+  "MidFloor1": {
+    "m_FileID": 0,
+    "m_PathID": -2576669614633817236
+  },
+  "MidFloor2": {
+    "m_FileID": 0,
+    "m_PathID": -8248266666351635812
+  },
+  "normalLowFloor": {
+    "m_FileID": 0,
+    "m_PathID": 191041437846324470
+  },
+  "meltdownLowFloor": {
+    "m_FileID": 0,
+    "m_PathID": -2099008522613851937
+  },
+  "LowFloor": {
+    "m_FileID": 0,
+    "m_PathID": 5154395701639639561
+  },
+  "normalPipes": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8347967063615363491
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8679858099332909799
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7479349490085760618
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4041259410721741608
+    }
+  ],
+  "meltdownPipes": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1771576234475704630
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6637457445786311753
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2409281094505892387
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1760602934661113873
+    }
+  ],
+  "Pipes": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6315983535204611269
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6420040543591816022
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 787760061984912576
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5160068597561987061
+    }
+  ],
+  "Supressors": [],
+  "Orb": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "OrbGlass": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Arms": []
+}

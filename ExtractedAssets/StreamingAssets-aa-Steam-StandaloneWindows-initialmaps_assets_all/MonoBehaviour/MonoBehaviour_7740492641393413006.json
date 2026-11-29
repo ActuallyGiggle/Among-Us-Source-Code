@@ -1,0 +1,41 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3748802511769078421
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -912244364705362065
+  },
+  "m_Name": "",
+  "UpperDoor": {
+    "m_FileID": 0,
+    "m_PathID": 5534721620216265176
+  },
+  "LowerDoor": {
+    "m_FileID": 0,
+    "m_PathID": -8047592626050382974
+  },
+  "DoorOpenTime": 3.0,
+  "DeconTime": 3.0,
+  "SpraySound": {
+    "m_FileID": 0,
+    "m_PathID": -7752713674346581036
+  },
+  "Particles": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 590412663998927509
+    }
+  ],
+  "TargetSystem": 26,
+  "RoomArea": {
+    "m_FileID": 0,
+    "m_PathID": -6921863532817671703
+  },
+  "FloorText": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

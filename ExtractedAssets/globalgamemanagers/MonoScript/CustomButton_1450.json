@@ -1,0 +1,25 @@
+{
+  "m_Name": "CustomButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 241,
+    "bytes[1]": 251,
+    "bytes[2]": 8,
+    "bytes[3]": 43,
+    "bytes[4]": 81,
+    "bytes[5]": 146,
+    "bytes[6]": 30,
+    "bytes[7]": 243,
+    "bytes[8]": 200,
+    "bytes[9]": 16,
+    "bytes[10]": 214,
+    "bytes[11]": 85,
+    "bytes[12]": 3,
+    "bytes[13]": 64,
+    "bytes[14]": 50,
+    "bytes[15]": 75
+  },
+  "m_ClassName": "CustomButton",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

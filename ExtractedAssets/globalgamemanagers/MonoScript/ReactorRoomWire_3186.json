@@ -1,0 +1,25 @@
+{
+  "m_Name": "ReactorRoomWire",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 121,
+    "bytes[1]": 142,
+    "bytes[2]": 177,
+    "bytes[3]": 50,
+    "bytes[4]": 199,
+    "bytes[5]": 250,
+    "bytes[6]": 51,
+    "bytes[7]": 207,
+    "bytes[8]": 201,
+    "bytes[9]": 22,
+    "bytes[10]": 63,
+    "bytes[11]": 68,
+    "bytes[12]": 43,
+    "bytes[13]": 73,
+    "bytes[14]": 229,
+    "bytes[15]": 86
+  },
+  "m_ClassName": "ReactorRoomWire",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

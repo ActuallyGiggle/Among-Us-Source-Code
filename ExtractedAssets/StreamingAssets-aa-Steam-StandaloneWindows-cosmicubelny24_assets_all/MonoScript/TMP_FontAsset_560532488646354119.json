@@ -1,0 +1,25 @@
+{
+  "m_Name": "TMP_FontAsset",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 23,
+    "bytes[1]": 248,
+    "bytes[2]": 46,
+    "bytes[3]": 62,
+    "bytes[4]": 125,
+    "bytes[5]": 143,
+    "bytes[6]": 139,
+    "bytes[7]": 7,
+    "bytes[8]": 162,
+    "bytes[9]": 112,
+    "bytes[10]": 164,
+    "bytes[11]": 170,
+    "bytes[12]": 217,
+    "bytes[13]": 191,
+    "bytes[14]": 231,
+    "bytes[15]": 157
+  },
+  "m_ClassName": "TMP_FontAsset",
+  "m_Namespace": "TMPro",
+  "m_AssemblyName": "Unity.TextMeshPro"
+}

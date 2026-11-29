@@ -1,0 +1,75 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1776995217465056102
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1177828438334435285
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "timeToToasted": 5.0,
+  "timeToBurnt": 3.0,
+  "fireAnimator": {
+    "m_FileID": 0,
+    "m_PathID": -9083176238673804451
+  },
+  "bagAnimator": {
+    "m_FileID": 0,
+    "m_PathID": -1483086684314459824
+  },
+  "stickAnimator": {
+    "m_FileID": 0,
+    "m_PathID": -6027079505041552413
+  },
+  "marshmallowAnimator": {
+    "m_FileID": 0,
+    "m_PathID": -4963392706107192709
+  },
+  "toastedMarshmallow": {
+    "m_FileID": 0,
+    "m_PathID": 4710418508216545889
+  },
+  "bagMarshmallowButton": {
+    "m_FileID": 0,
+    "m_PathID": 2597446078000880977
+  },
+  "stickMarshmallowButton": {
+    "m_FileID": 0,
+    "m_PathID": -7307088587863789059
+  },
+  "sfxMarshmallowOnStick": {
+    "m_FileID": 0,
+    "m_PathID": -1299727986553028051
+  },
+  "sfxMarshmallowDone": {
+    "m_FileID": 0,
+    "m_PathID": -689020170358099896
+  },
+  "sfxTooSoon": {
+    "m_FileID": 0,
+    "m_PathID": 6204951064143511958
+  },
+  "sfxBurnt": {
+    "m_FileID": 0,
+    "m_PathID": -5608366635900772212
+  },
+  "sfxFireAmbience": {
+    "m_FileID": 0,
+    "m_PathID": 1033956956776177204
+  }
+}

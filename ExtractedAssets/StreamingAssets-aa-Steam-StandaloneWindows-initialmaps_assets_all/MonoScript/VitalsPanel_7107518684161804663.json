@@ -1,0 +1,25 @@
+{
+  "m_Name": "VitalsPanel",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 189,
+    "bytes[1]": 190,
+    "bytes[2]": 1,
+    "bytes[3]": 41,
+    "bytes[4]": 116,
+    "bytes[5]": 136,
+    "bytes[6]": 72,
+    "bytes[7]": 118,
+    "bytes[8]": 230,
+    "bytes[9]": 39,
+    "bytes[10]": 132,
+    "bytes[11]": 250,
+    "bytes[12]": 220,
+    "bytes[13]": 222,
+    "bytes[14]": 215,
+    "bytes[15]": 42
+  },
+  "m_ClassName": "VitalsPanel",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

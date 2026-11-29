@@ -1,0 +1,25 @@
+{
+  "m_Name": "ParallaxChild",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 132,
+    "bytes[1]": 66,
+    "bytes[2]": 47,
+    "bytes[3]": 43,
+    "bytes[4]": 124,
+    "bytes[5]": 209,
+    "bytes[6]": 136,
+    "bytes[7]": 240,
+    "bytes[8]": 241,
+    "bytes[9]": 15,
+    "bytes[10]": 195,
+    "bytes[11]": 202,
+    "bytes[12]": 89,
+    "bytes[13]": 253,
+    "bytes[14]": 161,
+    "bytes[15]": 214
+  },
+  "m_ClassName": "ParallaxChild",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "MatchInfoGuide",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 17,
+    "bytes[1]": 213,
+    "bytes[2]": 120,
+    "bytes[3]": 137,
+    "bytes[4]": 111,
+    "bytes[5]": 49,
+    "bytes[6]": 73,
+    "bytes[7]": 233,
+    "bytes[8]": 251,
+    "bytes[9]": 117,
+    "bytes[10]": 124,
+    "bytes[11]": 193,
+    "bytes[12]": 55,
+    "bytes[13]": 203,
+    "bytes[14]": 14,
+    "bytes[15]": 158
+  },
+  "m_ClassName": "MatchInfoGuide",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,211 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -934515704532273169
+    },
+    "m_Name": "_Cube_MIRA",
+    "StoreImageRef": {
+        "m_AssetGUID": "890cc9fedddfe4bc5ba14938ea49f776",
+        "m_SubObjectName": "cosmicube_MIRA",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "CosmicubePrefabRef": {
+        "m_AssetGUID": "ef289b4af30c6e84798711cebb81e204",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "podIconRef": {
+        "m_AssetGUID": "d71b1c0e41c744871ae23eb4cc99edc8",
+        "m_SubObjectName": "UI_Currency_MIRA",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "DateCreated": "",
+    "allUnlockables": [
+        {
+            "m_FileID": 0,
+            "m_PathID": -1950241502611675608
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2372380041444570711
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1109624293677958527
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6337656522391721805
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6797205492819462886
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6711463464526564119
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 9071311197492907358
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8656115103952864690
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8741653882517723626
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6134298125443557973
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -88352059611389523
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8228191981341834773
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8513454176444117074
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3070574645772877435
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1645754764471895867
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5058615533788432412
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4831479693689447731
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -540500265182761136
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2261742082368840011
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4361518158310264616
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4237010318907948656
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2808559446463255204
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1194333421580936375
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7476838383020089739
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3492774767770679267
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1081951675583359499
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 9212523505743645213
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7138339690404954341
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8296106892211879023
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7405704476480128676
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8405067798931865037
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1074594807030679372
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -739073998920918545
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1427032139682403349
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5257503210223854444
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3260467492749525752
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1608347582183886186
+        }
+    ],
+    "starCost": 0,
+    "beanCost": 0,
+    "Order": 0,
+    "Free": 1,
+    "NotInStore": 1,
+    "XRange": {
+        "min": -1.399999976158142,
+        "max": 1.399999976158142
+    },
+    "YRange": {
+        "min": -0.30000001192092896,
+        "max": 0.5699999928474426
+    },
+    "podId": "mira",
+    "productId": "cube_mira",
+    "cosmicubeName": "MIRA",
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "epicId": ""
+}

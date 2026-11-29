@@ -1,0 +1,25 @@
+{
+  "m_Name": "UISliderControl",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 27,
+    "bytes[1]": 57,
+    "bytes[2]": 171,
+    "bytes[3]": 166,
+    "bytes[4]": 28,
+    "bytes[5]": 90,
+    "bytes[6]": 248,
+    "bytes[7]": 6,
+    "bytes[8]": 12,
+    "bytes[9]": 106,
+    "bytes[10]": 227,
+    "bytes[11]": 31,
+    "bytes[12]": 183,
+    "bytes[13]": 77,
+    "bytes[14]": 144,
+    "bytes[15]": 74
+  },
+  "m_ClassName": "UISliderControl",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

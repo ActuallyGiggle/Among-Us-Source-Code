@@ -1,0 +1,25 @@
+{
+  "m_Name": "PetsTab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 228,
+    "bytes[1]": 253,
+    "bytes[2]": 234,
+    "bytes[3]": 28,
+    "bytes[4]": 30,
+    "bytes[5]": 65,
+    "bytes[6]": 232,
+    "bytes[7]": 198,
+    "bytes[8]": 181,
+    "bytes[9]": 21,
+    "bytes[10]": 98,
+    "bytes[11]": 132,
+    "bytes[12]": 45,
+    "bytes[13]": 232,
+    "bytes[14]": 254,
+    "bytes[15]": 38
+  },
+  "m_ClassName": "PetsTab",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

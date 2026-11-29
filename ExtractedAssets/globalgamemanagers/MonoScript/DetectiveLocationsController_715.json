@@ -1,0 +1,25 @@
+{
+  "m_Name": "DetectiveLocationsController",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 151,
+    "bytes[1]": 187,
+    "bytes[2]": 241,
+    "bytes[3]": 197,
+    "bytes[4]": 150,
+    "bytes[5]": 211,
+    "bytes[6]": 180,
+    "bytes[7]": 200,
+    "bytes[8]": 30,
+    "bytes[9]": 73,
+    "bytes[10]": 158,
+    "bytes[11]": 82,
+    "bytes[12]": 74,
+    "bytes[13]": 232,
+    "bytes[14]": 64,
+    "bytes[15]": 220
+  },
+  "m_ClassName": "DetectiveLocationsController",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

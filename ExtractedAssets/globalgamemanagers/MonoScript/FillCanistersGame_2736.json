@@ -1,0 +1,25 @@
+{
+  "m_Name": "FillCanistersGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 181,
+    "bytes[1]": 172,
+    "bytes[2]": 237,
+    "bytes[3]": 81,
+    "bytes[4]": 198,
+    "bytes[5]": 126,
+    "bytes[6]": 217,
+    "bytes[7]": 157,
+    "bytes[8]": 115,
+    "bytes[9]": 77,
+    "bytes[10]": 190,
+    "bytes[11]": 83,
+    "bytes[12]": 190,
+    "bytes[13]": 53,
+    "bytes[14]": 23,
+    "bytes[15]": 79
+  },
+  "m_ClassName": "FillCanistersGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

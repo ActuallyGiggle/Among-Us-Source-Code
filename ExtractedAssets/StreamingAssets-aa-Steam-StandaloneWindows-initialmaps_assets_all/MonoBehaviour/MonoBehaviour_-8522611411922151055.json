@@ -1,0 +1,100 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2726760119583702805
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1623493207724550618
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "BasketGauge": {
+    "m_FileID": 0,
+    "m_PathID": -2994751099635955367
+  },
+  "BasketHitbox": {
+    "m_FileID": 0,
+    "m_PathID": 645016240849712710
+  },
+  "Towels": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2324895477698424396
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4521113482607458711
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7205103052355070637
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5538352666535436
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7457030115825156208
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5809586692401911613
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6379634072686400419
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5763750898374090948
+    }
+  ],
+  "TowelGrab": {
+    "m_FileID": 0,
+    "m_PathID": 7786164271133281119
+  },
+  "TowelLand": {
+    "m_FileID": 0,
+    "m_PathID": -2080030620065200951
+  },
+  "interactionCursor": {
+    "m_FileID": 0,
+    "m_PathID": -3382599212987391406
+  },
+  "openHand": {
+    "m_FileID": 0,
+    "m_PathID": -198991831648147397
+  },
+  "holdingHand": {
+    "m_FileID": 0,
+    "m_PathID": -1776580985508286472
+  },
+  "ValidArea": {
+    "min": {
+      "x": -5.0,
+      "y": -3.0
+    },
+    "max": {
+      "x": 5.0,
+      "y": 3.0
+    }
+  },
+  "stickMoveSpeed": 8.0,
+  "stickHeldSpeed": 5.0,
+  "towelDragSpeed": 5.0
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "BuildSandcastleMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 5,
+    "bytes[1]": 40,
+    "bytes[2]": 67,
+    "bytes[3]": 110,
+    "bytes[4]": 15,
+    "bytes[5]": 10,
+    "bytes[6]": 0,
+    "bytes[7]": 131,
+    "bytes[8]": 175,
+    "bytes[9]": 200,
+    "bytes[10]": 31,
+    "bytes[11]": 231,
+    "bytes[12]": 68,
+    "bytes[13]": 230,
+    "bytes[14]": 49,
+    "bytes[15]": 113
+  },
+  "m_ClassName": "BuildSandcastleMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

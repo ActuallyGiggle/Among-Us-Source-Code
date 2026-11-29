@@ -1,0 +1,25 @@
+{
+  "m_Name": "FlatWaveBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 208,
+    "bytes[1]": 49,
+    "bytes[2]": 223,
+    "bytes[3]": 66,
+    "bytes[4]": 104,
+    "bytes[5]": 146,
+    "bytes[6]": 157,
+    "bytes[7]": 101,
+    "bytes[8]": 113,
+    "bytes[9]": 161,
+    "bytes[10]": 21,
+    "bytes[11]": 208,
+    "bytes[12]": 34,
+    "bytes[13]": 30,
+    "bytes[14]": 123,
+    "bytes[15]": 150
+  },
+  "m_ClassName": "FlatWaveBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

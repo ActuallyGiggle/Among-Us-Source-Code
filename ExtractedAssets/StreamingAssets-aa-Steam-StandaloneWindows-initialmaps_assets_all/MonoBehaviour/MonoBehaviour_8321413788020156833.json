@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8468675163152917652
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -999064188959671125
+  },
+  "m_Name": "",
+  "Children": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7251155029797077057
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5252607117156250450
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2140006150271219236
+    }
+  ],
+  "XScale": 1.5,
+  "YScale": 2.0
+}

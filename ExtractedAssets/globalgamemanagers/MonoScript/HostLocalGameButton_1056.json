@@ -1,0 +1,25 @@
+{
+  "m_Name": "HostLocalGameButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 5,
+    "bytes[1]": 102,
+    "bytes[2]": 129,
+    "bytes[3]": 187,
+    "bytes[4]": 84,
+    "bytes[5]": 244,
+    "bytes[6]": 154,
+    "bytes[7]": 212,
+    "bytes[8]": 79,
+    "bytes[9]": 3,
+    "bytes[10]": 114,
+    "bytes[11]": 180,
+    "bytes[12]": 118,
+    "bytes[13]": 40,
+    "bytes[14]": 219,
+    "bytes[15]": 94
+  },
+  "m_ClassName": "HostLocalGameButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

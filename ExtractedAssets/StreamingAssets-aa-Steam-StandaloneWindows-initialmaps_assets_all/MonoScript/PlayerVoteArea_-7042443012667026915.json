@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayerVoteArea",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 36,
+    "bytes[1]": 126,
+    "bytes[2]": 70,
+    "bytes[3]": 216,
+    "bytes[4]": 250,
+    "bytes[5]": 197,
+    "bytes[6]": 84,
+    "bytes[7]": 14,
+    "bytes[8]": 86,
+    "bytes[9]": 218,
+    "bytes[10]": 111,
+    "bytes[11]": 9,
+    "bytes[12]": 110,
+    "bytes[13]": 113,
+    "bytes[14]": 50,
+    "bytes[15]": 233
+  },
+  "m_ClassName": "PlayerVoteArea",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "VerticalSpriteGauge",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 141,
+    "bytes[1]": 34,
+    "bytes[2]": 104,
+    "bytes[3]": 98,
+    "bytes[4]": 226,
+    "bytes[5]": 76,
+    "bytes[6]": 115,
+    "bytes[7]": 103,
+    "bytes[8]": 251,
+    "bytes[9]": 198,
+    "bytes[10]": 94,
+    "bytes[11]": 142,
+    "bytes[12]": 82,
+    "bytes[13]": 0,
+    "bytes[14]": 53,
+    "bytes[15]": 166
+  },
+  "m_ClassName": "VerticalSpriteGauge",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

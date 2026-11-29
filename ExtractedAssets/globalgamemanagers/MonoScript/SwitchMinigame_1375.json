@@ -1,0 +1,25 @@
+{
+  "m_Name": "SwitchMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 234,
+    "bytes[1]": 149,
+    "bytes[2]": 178,
+    "bytes[3]": 103,
+    "bytes[4]": 59,
+    "bytes[5]": 162,
+    "bytes[6]": 238,
+    "bytes[7]": 224,
+    "bytes[8]": 197,
+    "bytes[9]": 107,
+    "bytes[10]": 127,
+    "bytes[11]": 161,
+    "bytes[12]": 55,
+    "bytes[13]": 6,
+    "bytes[14]": 48,
+    "bytes[15]": 89
+  },
+  "m_ClassName": "SwitchMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

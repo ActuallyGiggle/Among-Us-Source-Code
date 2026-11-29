@@ -1,0 +1,72 @@
+{
+  "m_Name": "MushroomMixupScreenTintMaterial",
+  "m_Shader": {
+    "m_FileID": 0,
+    "m_PathID": -6516924457356774513
+  },
+  "m_ValidKeywords": [],
+  "m_InvalidKeywords": [],
+  "m_LightmapFlags": 4,
+  "m_EnableInstancingVariants": false,
+  "m_DoubleSidedGI": false,
+  "m_CustomRenderQueue": -1,
+  "stringTagMap": [],
+  "disabledShaderPasses": [],
+  "m_SavedProperties": {
+    "m_TexEnvs": [],
+    "m_Ints": [],
+    "m_Floats": [
+      [
+        "_Mask",
+        0.0
+      ],
+      [
+        "_Opacity",
+        1.0
+      ],
+      [
+        "_Rad",
+        1.0
+      ]
+    ],
+    "m_Colors": [
+      [
+        "_Color",
+        {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      ],
+      [
+        "_ColorInner",
+        {
+          "r": 0.8313725590705872,
+          "g": 0.0,
+          "b": 0.6901960968971252,
+          "a": 0.38823530077934265
+        }
+      ],
+      [
+        "_ColorOuter",
+        {
+          "r": 0.4627451002597809,
+          "g": 0.0,
+          "b": 0.32549020648002625,
+          "a": 0.6823529601097107
+        }
+      ],
+      [
+        "_Offset",
+        {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ]
+    ]
+  },
+  "m_BuildTextureStacks": []
+}

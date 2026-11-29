@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2539902954006387196
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7568133108508489552
+  },
+  "m_Name": "",
+  "RoomType": 24,
+  "pool": {
+    "m_FileID": 0,
+    "m_PathID": -551552822780508137
+  },
+  "XOffset": 0.30000001192092896,
+  "YOffset": 0.30000001192092896,
+  "MaxWidth": 5,
+  "MaxColumns": 5,
+  "DetectiveExclusiveLocation": 0
+}

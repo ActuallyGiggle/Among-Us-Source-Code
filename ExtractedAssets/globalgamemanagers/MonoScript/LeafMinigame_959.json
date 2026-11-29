@@ -1,0 +1,25 @@
+{
+  "m_Name": "LeafMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 167,
+    "bytes[1]": 212,
+    "bytes[2]": 27,
+    "bytes[3]": 224,
+    "bytes[4]": 65,
+    "bytes[5]": 85,
+    "bytes[6]": 122,
+    "bytes[7]": 58,
+    "bytes[8]": 94,
+    "bytes[9]": 28,
+    "bytes[10]": 50,
+    "bytes[11]": 59,
+    "bytes[12]": 66,
+    "bytes[13]": 36,
+    "bytes[14]": 159,
+    "bytes[15]": 112
+  },
+  "m_ClassName": "LeafMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,171 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 6798189591375361170
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5927576553449947950
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "barbell": {
+    "m_FileID": 0,
+    "m_PathID": 6309142326143071179
+  },
+  "actionButton": {
+    "m_FileID": 0,
+    "m_PathID": -6447798284310355203
+  },
+  "top": {
+    "m_FileID": 0,
+    "m_PathID": -1279085363507789097
+  },
+  "bottom": {
+    "m_FileID": 0,
+    "m_PathID": 5813398071673322219
+  },
+  "liftSpeedCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 3.403305768966675,
+        "outSlope": 3.403305768966675,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.02702699787914753
+      },
+      {
+        "time": 0.1035713255405426,
+        "value": 0.10067449510097504,
+        "inSlope": -0.2103438675403595,
+        "outSlope": -0.2103438675403595,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.0545925572514534
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "dropSpeedCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.019999999552965164,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 0.03999999910593033,
+        "inSlope": 0.019999999552965164,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "secondsToLift": 2.0,
+  "counters": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5725484197615803739
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6193707264291376052
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1686150373462365378
+    }
+  ],
+  "fillBarParent": {
+    "m_FileID": 0,
+    "m_PathID": 8150801577145419299
+  },
+  "fillBar": {
+    "m_FileID": 0,
+    "m_PathID": 3957182541592893209
+  },
+  "validIndicator": {
+    "m_FileID": 0,
+    "m_PathID": -8988092620039786201
+  },
+  "fillBarScaleRange": {
+    "min": 0.0,
+    "max": 4.0
+  },
+  "validFillPercentRange": {
+    "min": 0.699999988079071,
+    "max": 0.8999999761581421
+  },
+  "buffSprite": {
+    "m_FileID": 0,
+    "m_PathID": -591969211017098384
+  },
+  "weakSprite": {
+    "m_FileID": 0,
+    "m_PathID": 4600691478367479071
+  },
+  "buffButton": {
+    "m_FileID": 0,
+    "m_PathID": -5857455755546511314
+  },
+  "hands": {
+    "m_FileID": 0,
+    "m_PathID": 221610999936581556
+  },
+  "startLiftingSound": {
+    "m_FileID": 0,
+    "m_PathID": 8250283797693418348
+  },
+  "barfillSound": {
+    "m_FileID": 0,
+    "m_PathID": -3152883574451292189
+  },
+  "completeRepSound": {
+    "m_FileID": 0,
+    "m_PathID": 4792353696253921090
+  },
+  "completeAllRepsSound": {
+    "m_FileID": 0,
+    "m_PathID": -6115129427645425336
+  },
+  "failRepSound": {
+    "m_FileID": 0,
+    "m_PathID": 5084348661681789998
+  }
+}

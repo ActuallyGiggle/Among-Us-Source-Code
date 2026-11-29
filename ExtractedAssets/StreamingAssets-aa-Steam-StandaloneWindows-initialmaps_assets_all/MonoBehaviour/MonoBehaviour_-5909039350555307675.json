@@ -1,0 +1,49 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4346072322766437587
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3124857215842997966
+  },
+  "m_Name": "",
+  "OwnerPool": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "PoolIndex": 0,
+  "handRenderer": {
+    "m_FileID": 0,
+    "m_PathID": 9018844446383190532
+  },
+  "spriteAnim": {
+    "m_FileID": 0,
+    "m_PathID": 7932078532121641829
+  },
+  "DownIntroAnim": {
+    "m_FileID": 0,
+    "m_PathID": -5573338007174407050
+  },
+  "DownLoopAnim": {
+    "m_FileID": 0,
+    "m_PathID": 2113943089456851796
+  },
+  "DownOutroAnim": {
+    "m_FileID": 0,
+    "m_PathID": 8568817490695926396
+  },
+  "UpIntroAnim": {
+    "m_FileID": 0,
+    "m_PathID": -1834576929034084469
+  },
+  "UpLoopAnim": {
+    "m_FileID": 0,
+    "m_PathID": -8436611889216361328
+  },
+  "UpOutroAnim": {
+    "m_FileID": 0,
+    "m_PathID": 2605319175550856979
+  }
+}

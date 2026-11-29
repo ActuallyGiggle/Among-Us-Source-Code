@@ -1,0 +1,25 @@
+{
+  "m_Name": "FriendsListBar",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 42,
+    "bytes[1]": 234,
+    "bytes[2]": 82,
+    "bytes[3]": 25,
+    "bytes[4]": 42,
+    "bytes[5]": 186,
+    "bytes[6]": 126,
+    "bytes[7]": 156,
+    "bytes[8]": 27,
+    "bytes[9]": 234,
+    "bytes[10]": 203,
+    "bytes[11]": 222,
+    "bytes[12]": 24,
+    "bytes[13]": 228,
+    "bytes[14]": 208,
+    "bytes[15]": 208
+  },
+  "m_ClassName": "FriendsListBar",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

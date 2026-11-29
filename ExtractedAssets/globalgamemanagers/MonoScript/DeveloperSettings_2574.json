@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeveloperSettings",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 98,
+    "bytes[1]": 27,
+    "bytes[2]": 192,
+    "bytes[3]": 125,
+    "bytes[4]": 117,
+    "bytes[5]": 81,
+    "bytes[6]": 196,
+    "bytes[7]": 45,
+    "bytes[8]": 10,
+    "bytes[9]": 105,
+    "bytes[10]": 172,
+    "bytes[11]": 49,
+    "bytes[12]": 254,
+    "bytes[13]": 75,
+    "bytes[14]": 221,
+    "bytes[15]": 218
+  },
+  "m_ClassName": "DeveloperSettings",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

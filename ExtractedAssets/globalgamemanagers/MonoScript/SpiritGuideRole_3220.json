@@ -1,0 +1,25 @@
+{
+  "m_Name": "SpiritGuideRole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 93,
+    "bytes[1]": 12,
+    "bytes[2]": 61,
+    "bytes[3]": 210,
+    "bytes[4]": 76,
+    "bytes[5]": 140,
+    "bytes[6]": 11,
+    "bytes[7]": 2,
+    "bytes[8]": 247,
+    "bytes[9]": 80,
+    "bytes[10]": 83,
+    "bytes[11]": 8,
+    "bytes[12]": 215,
+    "bytes[13]": 235,
+    "bytes[14]": 236,
+    "bytes[15]": 241
+  },
+  "m_ClassName": "SpiritGuideRole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

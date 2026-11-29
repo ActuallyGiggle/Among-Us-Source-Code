@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3147545462896512800
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5735958779165866748
+  },
+  "m_Name": "",
+  "Handle": {
+    "m_FileID": 0,
+    "m_PathID": 7547407065015990580
+  },
+  "Body": {
+    "m_FileID": 0,
+    "m_PathID": 6892997763086957278
+  },
+  "Success": {
+    "m_FileID": 0,
+    "m_PathID": 6446863090316092847
+  },
+  "Hitbox": {
+    "m_FileID": 0,
+    "m_PathID": 2777421084155239945
+  }
+}

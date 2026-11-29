@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayerController",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 22,
+    "bytes[1]": 198,
+    "bytes[2]": 204,
+    "bytes[3]": 48,
+    "bytes[4]": 177,
+    "bytes[5]": 165,
+    "bytes[6]": 66,
+    "bytes[7]": 105,
+    "bytes[8]": 204,
+    "bytes[9]": 126,
+    "bytes[10]": 213,
+    "bytes[11]": 93,
+    "bytes[12]": 44,
+    "bytes[13]": 22,
+    "bytes[14]": 38,
+    "bytes[15]": 192
+  },
+  "m_ClassName": "PlayerController",
+  "m_Namespace": "Rewired.Components",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

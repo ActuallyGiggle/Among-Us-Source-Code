@@ -1,0 +1,30 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1161560638008306973
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1231999667727228544
+  },
+  "m_Name": "",
+  "Id": 0,
+  "SpotArea": {
+    "m_FileID": 0,
+    "m_PathID": -6859706588752827479
+  },
+  "IsTop": 1,
+  "Destination": {
+    "m_FileID": 0,
+    "m_PathID": -4474718633920327911
+  },
+  "UseSound": {
+    "m_FileID": 0,
+    "m_PathID": 6209251948428173113
+  },
+  "Image": {
+    "m_FileID": 0,
+    "m_PathID": -7078029165924409935
+  }
+}

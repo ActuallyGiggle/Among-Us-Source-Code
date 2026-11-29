@@ -1,0 +1,25 @@
+{
+  "m_Name": "ScreenJoystick",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 110,
+    "bytes[1]": 17,
+    "bytes[2]": 185,
+    "bytes[3]": 149,
+    "bytes[4]": 42,
+    "bytes[5]": 44,
+    "bytes[6]": 151,
+    "bytes[7]": 60,
+    "bytes[8]": 195,
+    "bytes[9]": 254,
+    "bytes[10]": 185,
+    "bytes[11]": 5,
+    "bytes[12]": 73,
+    "bytes[13]": 164,
+    "bytes[14]": 58,
+    "bytes[15]": 67
+  },
+  "m_ClassName": "ScreenJoystick",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

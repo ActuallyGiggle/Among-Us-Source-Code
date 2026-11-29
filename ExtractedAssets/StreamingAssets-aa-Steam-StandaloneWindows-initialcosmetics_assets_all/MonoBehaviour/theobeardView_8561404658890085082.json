@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "theobeardView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 380676360122069378
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": -2302185722716145357
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 8381317586947801157
+  },
+  "MatchPlayerColor": 0
+}

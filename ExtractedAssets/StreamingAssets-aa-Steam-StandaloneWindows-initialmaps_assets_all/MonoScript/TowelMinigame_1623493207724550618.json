@@ -1,0 +1,25 @@
+{
+  "m_Name": "TowelMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 151,
+    "bytes[1]": 48,
+    "bytes[2]": 246,
+    "bytes[3]": 44,
+    "bytes[4]": 102,
+    "bytes[5]": 88,
+    "bytes[6]": 102,
+    "bytes[7]": 204,
+    "bytes[8]": 181,
+    "bytes[9]": 131,
+    "bytes[10]": 82,
+    "bytes[11]": 11,
+    "bytes[12]": 11,
+    "bytes[13]": 62,
+    "bytes[14]": 89,
+    "bytes[15]": 175
+  },
+  "m_ClassName": "TowelMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

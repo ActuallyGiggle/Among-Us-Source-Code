@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "IceCreamStrawberryVisorView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 2284646527672399216
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": -7441507955123075882
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": -1999226348042758057
+  },
+  "MatchPlayerColor": 0
+}

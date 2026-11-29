@@ -1,0 +1,33 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "2024_Bean Bundle 1",
+    "ids": [
+        "hat_bb1_bucketHatBee",
+        "hat_bb1_bucketHatBlack",
+        "hat_bb1_bucketHatCamo",
+        "hat_bb1_bucketHatFlowers",
+        "hat_bb1_bucketHatWhite",
+        "hat_bb1_bunnyBlack",
+        "hat_bb1_sunHatGreen",
+        "hat_bb1_sunHatYellow",
+        "hat_bb1_lilShroomRed",
+        "hat_bb1_lilShroomBlue",
+        "hat_bb1_lilShroomGlowing",
+        "skin_bb1_rainbowTube",
+        "skin_bb1_fungleDress",
+        "nameplate_bb1_disco",
+        "nameplate_bb1_hackerman",
+        "nameplate_bb1_ram",
+        "nameplate_bb1_rave",
+        "nameplate_bb1_zen"
+    ],
+    "date": "2024-06-04"
+}

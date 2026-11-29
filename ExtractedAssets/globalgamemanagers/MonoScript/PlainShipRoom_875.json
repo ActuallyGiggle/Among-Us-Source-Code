@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlainShipRoom",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 69,
+    "bytes[1]": 191,
+    "bytes[2]": 124,
+    "bytes[3]": 64,
+    "bytes[4]": 98,
+    "bytes[5]": 152,
+    "bytes[6]": 132,
+    "bytes[7]": 85,
+    "bytes[8]": 96,
+    "bytes[9]": 58,
+    "bytes[10]": 171,
+    "bytes[11]": 165,
+    "bytes[12]": 2,
+    "bytes[13]": 177,
+    "bytes[14]": 59,
+    "bytes[15]": 155
+  },
+  "m_ClassName": "PlainShipRoom",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

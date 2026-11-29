@@ -1,0 +1,25 @@
+{
+  "m_Name": "MatchMaker",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 128,
+    "bytes[1]": 38,
+    "bytes[2]": 15,
+    "bytes[3]": 59,
+    "bytes[4]": 75,
+    "bytes[5]": 236,
+    "bytes[6]": 84,
+    "bytes[7]": 115,
+    "bytes[8]": 212,
+    "bytes[9]": 60,
+    "bytes[10]": 210,
+    "bytes[11]": 119,
+    "bytes[12]": 85,
+    "bytes[13]": 4,
+    "bytes[14]": 28,
+    "bytes[15]": 151
+  },
+  "m_ClassName": "MatchMaker",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

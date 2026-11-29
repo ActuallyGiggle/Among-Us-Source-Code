@@ -1,0 +1,25 @@
+{
+  "m_Name": "PoolableBehavior",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 29,
+    "bytes[1]": 92,
+    "bytes[2]": 33,
+    "bytes[3]": 62,
+    "bytes[4]": 239,
+    "bytes[5]": 165,
+    "bytes[6]": 153,
+    "bytes[7]": 221,
+    "bytes[8]": 124,
+    "bytes[9]": 147,
+    "bytes[10]": 116,
+    "bytes[11]": 71,
+    "bytes[12]": 206,
+    "bytes[13]": 163,
+    "bytes[14]": 250,
+    "bytes[15]": 124
+  },
+  "m_ClassName": "PoolableBehavior",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

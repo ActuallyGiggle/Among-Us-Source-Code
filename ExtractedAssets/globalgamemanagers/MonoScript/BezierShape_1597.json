@@ -1,0 +1,25 @@
+{
+  "m_Name": "BezierShape",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 25,
+    "bytes[1]": 199,
+    "bytes[2]": 9,
+    "bytes[3]": 78,
+    "bytes[4]": 28,
+    "bytes[5]": 27,
+    "bytes[6]": 21,
+    "bytes[7]": 16,
+    "bytes[8]": 87,
+    "bytes[9]": 195,
+    "bytes[10]": 114,
+    "bytes[11]": 137,
+    "bytes[12]": 14,
+    "bytes[13]": 87,
+    "bytes[14]": 244,
+    "bytes[15]": 111
+  },
+  "m_ClassName": "BezierShape",
+  "m_Namespace": "UnityEngine.ProBuilder",
+  "m_AssemblyName": "Unity.ProBuilder"
+}

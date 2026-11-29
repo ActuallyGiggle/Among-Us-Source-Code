@@ -1,0 +1,25 @@
+{
+  "m_Name": "MineOreMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 212,
+    "bytes[1]": 51,
+    "bytes[2]": 212,
+    "bytes[3]": 234,
+    "bytes[4]": 91,
+    "bytes[5]": 81,
+    "bytes[6]": 214,
+    "bytes[7]": 245,
+    "bytes[8]": 202,
+    "bytes[9]": 193,
+    "bytes[10]": 224,
+    "bytes[11]": 147,
+    "bytes[12]": 217,
+    "bytes[13]": 154,
+    "bytes[14]": 194,
+    "bytes[15]": 176
+  },
+  "m_ClassName": "MineOreMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "Vent",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 98,
+    "bytes[1]": 4,
+    "bytes[2]": 139,
+    "bytes[3]": 85,
+    "bytes[4]": 139,
+    "bytes[5]": 90,
+    "bytes[6]": 38,
+    "bytes[7]": 47,
+    "bytes[8]": 49,
+    "bytes[9]": 120,
+    "bytes[10]": 231,
+    "bytes[11]": 60,
+    "bytes[12]": 160,
+    "bytes[13]": 189,
+    "bytes[14]": 17,
+    "bytes[15]": 232
+  },
+  "m_ClassName": "Vent",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

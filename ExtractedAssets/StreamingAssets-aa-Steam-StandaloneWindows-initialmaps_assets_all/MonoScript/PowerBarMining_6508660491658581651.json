@@ -1,0 +1,25 @@
+{
+  "m_Name": "PowerBarMining",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 98,
+    "bytes[1]": 248,
+    "bytes[2]": 187,
+    "bytes[3]": 65,
+    "bytes[4]": 73,
+    "bytes[5]": 221,
+    "bytes[6]": 120,
+    "bytes[7]": 39,
+    "bytes[8]": 217,
+    "bytes[9]": 93,
+    "bytes[10]": 122,
+    "bytes[11]": 86,
+    "bytes[12]": 168,
+    "bytes[13]": 164,
+    "bytes[14]": 215,
+    "bytes[15]": 243
+  },
+  "m_ClassName": "PowerBarMining",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

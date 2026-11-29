@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5358
+  },
+  "m_Enabled": 1,
+  "m_Animation": {
+    "m_FileID": 0,
+    "m_PathID": 283
+  },
+  "m_Animations": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 283
+    }
+  ],
+  "m_WrapMode": 0,
+  "m_PlayAutomatically": true,
+  "m_AnimatePhysics": false,
+  "m_CullingType": 0
+}

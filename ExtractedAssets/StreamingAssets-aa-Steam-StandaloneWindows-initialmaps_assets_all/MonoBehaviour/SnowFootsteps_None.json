@@ -1,0 +1,42 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 784456856049889669
+    },
+    "m_Name": "SnowFootsteps",
+    "Clips": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 1521127894576545132
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3085176176970498034
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8735241174721584163
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4581150441881319448
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2050095727723041717
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8367595152952924233
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 433664419008410668
+        }
+    ]
+}

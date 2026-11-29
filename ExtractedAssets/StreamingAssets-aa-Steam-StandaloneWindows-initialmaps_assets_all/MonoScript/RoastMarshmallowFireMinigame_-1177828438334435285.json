@@ -1,0 +1,25 @@
+{
+  "m_Name": "RoastMarshmallowFireMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 116,
+    "bytes[1]": 78,
+    "bytes[2]": 61,
+    "bytes[3]": 5,
+    "bytes[4]": 69,
+    "bytes[5]": 126,
+    "bytes[6]": 116,
+    "bytes[7]": 107,
+    "bytes[8]": 31,
+    "bytes[9]": 214,
+    "bytes[10]": 199,
+    "bytes[11]": 80,
+    "bytes[12]": 215,
+    "bytes[13]": 167,
+    "bytes[14]": 162,
+    "bytes[15]": 54
+  },
+  "m_ClassName": "RoastMarshmallowFireMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

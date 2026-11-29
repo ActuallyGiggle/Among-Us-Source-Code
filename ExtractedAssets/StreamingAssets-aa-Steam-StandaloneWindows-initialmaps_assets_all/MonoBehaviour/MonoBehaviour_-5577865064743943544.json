@@ -1,0 +1,69 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5580928493764325093
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -9204774935951802292
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "Controls": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4949307652723298353
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 989772287208400578
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5997295143101087032
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9152323807528812817
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2128587285444131962
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3001571047694271274
+    }
+  ],
+  "buttonGlyph": {
+    "m_FileID": 0,
+    "m_PathID": 6979495510761070603
+  },
+  "buttonGlyphOffset_Off": {
+    "x": -2.7039999961853027,
+    "y": -0.014000000432133675,
+    "z": 0.0
+  },
+  "buttonGlyphOffset_On": {
+    "x": -2.688999891281128,
+    "y": 0.024000000208616257,
+    "z": 0.0
+  },
+  "SwitchSound": {
+    "m_FileID": 0,
+    "m_PathID": 7459592423357938472
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "NintendoSwitchInputManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 133,
+    "bytes[1]": 13,
+    "bytes[2]": 136,
+    "bytes[3]": 34,
+    "bytes[4]": 253,
+    "bytes[5]": 20,
+    "bytes[6]": 170,
+    "bytes[7]": 100,
+    "bytes[8]": 108,
+    "bytes[9]": 154,
+    "bytes[10]": 33,
+    "bytes[11]": 219,
+    "bytes[12]": 96,
+    "bytes[13]": 80,
+    "bytes[14]": 81,
+    "bytes[15]": 99
+  },
+  "m_ClassName": "NintendoSwitchInputManager",
+  "m_Namespace": "Rewired.Platforms.Switch",
+  "m_AssemblyName": "Assembly-CSharp"
+}

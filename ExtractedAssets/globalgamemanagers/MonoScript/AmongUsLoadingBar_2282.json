@@ -1,0 +1,25 @@
+{
+  "m_Name": "AmongUsLoadingBar",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 139,
+    "bytes[1]": 83,
+    "bytes[2]": 253,
+    "bytes[3]": 249,
+    "bytes[4]": 138,
+    "bytes[5]": 12,
+    "bytes[6]": 35,
+    "bytes[7]": 5,
+    "bytes[8]": 165,
+    "bytes[9]": 119,
+    "bytes[10]": 90,
+    "bytes[11]": 228,
+    "bytes[12]": 97,
+    "bytes[13]": 109,
+    "bytes[14]": 9,
+    "bytes[15]": 36
+  },
+  "m_ClassName": "AmongUsLoadingBar",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

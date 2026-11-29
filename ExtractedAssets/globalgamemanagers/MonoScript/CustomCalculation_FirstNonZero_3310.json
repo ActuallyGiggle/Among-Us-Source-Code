@@ -1,0 +1,25 @@
+{
+  "m_Name": "CustomCalculation_FirstNonZero",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 91,
+    "bytes[1]": 182,
+    "bytes[2]": 73,
+    "bytes[3]": 222,
+    "bytes[4]": 169,
+    "bytes[5]": 70,
+    "bytes[6]": 234,
+    "bytes[7]": 135,
+    "bytes[8]": 77,
+    "bytes[9]": 237,
+    "bytes[10]": 67,
+    "bytes[11]": 164,
+    "bytes[12]": 56,
+    "bytes[13]": 183,
+    "bytes[14]": 215,
+    "bytes[15]": 67
+  },
+  "m_ClassName": "CustomCalculation_FirstNonZero",
+  "m_Namespace": "Rewired.Data.Mapping",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

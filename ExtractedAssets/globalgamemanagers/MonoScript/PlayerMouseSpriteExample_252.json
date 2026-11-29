@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayerMouseSpriteExample",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 221,
+    "bytes[1]": 112,
+    "bytes[2]": 114,
+    "bytes[3]": 160,
+    "bytes[4]": 26,
+    "bytes[5]": 63,
+    "bytes[6]": 66,
+    "bytes[7]": 252,
+    "bytes[8]": 12,
+    "bytes[9]": 170,
+    "bytes[10]": 58,
+    "bytes[11]": 166,
+    "bytes[12]": 214,
+    "bytes[13]": 251,
+    "bytes[14]": 237,
+    "bytes[15]": 183
+  },
+  "m_ClassName": "PlayerMouseSpriteExample",
+  "m_Namespace": "Rewired.Demos",
+  "m_AssemblyName": "Assembly-CSharp"
+}

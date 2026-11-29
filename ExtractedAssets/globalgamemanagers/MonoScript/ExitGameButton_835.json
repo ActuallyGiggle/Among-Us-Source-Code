@@ -1,0 +1,25 @@
+{
+  "m_Name": "ExitGameButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 200,
+    "bytes[1]": 109,
+    "bytes[2]": 77,
+    "bytes[3]": 172,
+    "bytes[4]": 58,
+    "bytes[5]": 223,
+    "bytes[6]": 207,
+    "bytes[7]": 35,
+    "bytes[8]": 79,
+    "bytes[9]": 52,
+    "bytes[10]": 195,
+    "bytes[11]": 183,
+    "bytes[12]": 13,
+    "bytes[13]": 230,
+    "bytes[14]": 19,
+    "bytes[15]": 92
+  },
+  "m_ClassName": "ExitGameButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

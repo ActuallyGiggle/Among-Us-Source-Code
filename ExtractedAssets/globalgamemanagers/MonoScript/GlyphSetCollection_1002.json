@@ -1,0 +1,25 @@
+{
+  "m_Name": "GlyphSetCollection",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 213,
+    "bytes[1]": 66,
+    "bytes[2]": 214,
+    "bytes[3]": 45,
+    "bytes[4]": 164,
+    "bytes[5]": 102,
+    "bytes[6]": 12,
+    "bytes[7]": 211,
+    "bytes[8]": 53,
+    "bytes[9]": 17,
+    "bytes[10]": 9,
+    "bytes[11]": 22,
+    "bytes[12]": 254,
+    "bytes[13]": 244,
+    "bytes[14]": 249,
+    "bytes[15]": 157
+  },
+  "m_ClassName": "GlyphSetCollection",
+  "m_Namespace": "Rewired.Glyphs",
+  "m_AssemblyName": "Assembly-CSharp"
+}

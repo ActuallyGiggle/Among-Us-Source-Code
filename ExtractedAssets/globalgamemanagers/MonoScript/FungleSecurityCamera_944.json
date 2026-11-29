@@ -1,0 +1,25 @@
+{
+  "m_Name": "FungleSecurityCamera",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 205,
+    "bytes[1]": 103,
+    "bytes[2]": 7,
+    "bytes[3]": 122,
+    "bytes[4]": 59,
+    "bytes[5]": 103,
+    "bytes[6]": 105,
+    "bytes[7]": 6,
+    "bytes[8]": 55,
+    "bytes[9]": 24,
+    "bytes[10]": 144,
+    "bytes[11]": 213,
+    "bytes[12]": 71,
+    "bytes[13]": 37,
+    "bytes[14]": 216,
+    "bytes[15]": 235
+  },
+  "m_ClassName": "FungleSecurityCamera",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

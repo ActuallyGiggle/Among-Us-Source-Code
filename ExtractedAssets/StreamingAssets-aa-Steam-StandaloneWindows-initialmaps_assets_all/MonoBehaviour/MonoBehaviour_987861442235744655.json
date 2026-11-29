@@ -1,0 +1,44 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2024784212360336689
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1203274348019469174
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "navigationDelay": 0.20000000298023224,
+  "collectables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5782370592229652939
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2272316306629286206
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 17586062257505527
+    }
+  ],
+  "selectionChangedSfx": {
+    "m_FileID": 0,
+    "m_PathID": 6727036584742582422
+  }
+}

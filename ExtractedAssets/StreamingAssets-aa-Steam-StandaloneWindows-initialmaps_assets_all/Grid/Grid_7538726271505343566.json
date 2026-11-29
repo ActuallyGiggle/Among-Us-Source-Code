@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2128841241923276510
+  },
+  "m_Enabled": 1,
+  "m_CellSize": {
+    "x": 0.3100000023841858,
+    "y": 0.3100000023841858,
+    "z": 0.0
+  },
+  "m_CellGap": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "m_CellLayout": 0,
+  "m_CellSwizzle": 0
+}

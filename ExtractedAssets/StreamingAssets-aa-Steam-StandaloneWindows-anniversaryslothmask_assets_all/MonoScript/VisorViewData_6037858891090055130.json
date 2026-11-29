@@ -1,0 +1,25 @@
+{
+  "m_Name": "VisorViewData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 183,
+    "bytes[1]": 230,
+    "bytes[2]": 165,
+    "bytes[3]": 180,
+    "bytes[4]": 105,
+    "bytes[5]": 230,
+    "bytes[6]": 162,
+    "bytes[7]": 119,
+    "bytes[8]": 104,
+    "bytes[9]": 92,
+    "bytes[10]": 165,
+    "bytes[11]": 217,
+    "bytes[12]": 8,
+    "bytes[13]": 237,
+    "bytes[14]": 239,
+    "bytes[15]": 137
+  },
+  "m_ClassName": "VisorViewData",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

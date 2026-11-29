@@ -1,0 +1,25 @@
+{
+  "m_Name": "TutorialDebugCommands",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 97,
+    "bytes[1]": 142,
+    "bytes[2]": 228,
+    "bytes[3]": 176,
+    "bytes[4]": 126,
+    "bytes[5]": 109,
+    "bytes[6]": 186,
+    "bytes[7]": 102,
+    "bytes[8]": 10,
+    "bytes[9]": 237,
+    "bytes[10]": 163,
+    "bytes[11]": 134,
+    "bytes[12]": 123,
+    "bytes[13]": 104,
+    "bytes[14]": 14,
+    "bytes[15]": 29
+  },
+  "m_ClassName": "TutorialDebugCommands",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

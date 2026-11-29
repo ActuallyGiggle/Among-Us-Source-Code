@@ -1,0 +1,25 @@
+{
+  "m_Name": "CubeCellPurchaseButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 245,
+    "bytes[1]": 96,
+    "bytes[2]": 181,
+    "bytes[3]": 174,
+    "bytes[4]": 157,
+    "bytes[5]": 176,
+    "bytes[6]": 4,
+    "bytes[7]": 247,
+    "bytes[8]": 164,
+    "bytes[9]": 144,
+    "bytes[10]": 226,
+    "bytes[11]": 169,
+    "bytes[12]": 37,
+    "bytes[13]": 150,
+    "bytes[14]": 248,
+    "bytes[15]": 100
+  },
+  "m_ClassName": "CubeCellPurchaseButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

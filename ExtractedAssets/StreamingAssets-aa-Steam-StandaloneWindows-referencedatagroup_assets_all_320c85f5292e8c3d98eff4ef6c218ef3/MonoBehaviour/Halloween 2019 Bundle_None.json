@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Halloween 2019 Bundle",
+    "ids": [
+        "hat_pkHW01_BatWings",
+        "hat_pkHW01_CatEyes",
+        "hat_pkHW01_Horns",
+        "hat_pkHW01_Machete",
+        "hat_pkHW01_Mohawk",
+        "hat_pkHW01_Pirate",
+        "hat_pkHW01_PlagueHat",
+        "hat_pkHW01_Pumpkin",
+        "hat_pkHW01_ScaryBag",
+        "hat_pkHW01_Witch",
+        "hat_pkHW01_Wolf",
+        "visor_pk01_FredVisor",
+        "visor_pk01_PaperMaskVisor",
+        "visor_pk01_PlagueVisor"
+    ],
+    "date": "2019-10-31"
+}

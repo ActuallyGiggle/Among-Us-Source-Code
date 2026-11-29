@@ -1,0 +1,238 @@
+{
+  "m_Name": "MainMixer",
+  "m_OutputGroup": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_MasterGroup": {
+    "m_FileID": 0,
+    "m_PathID": 93
+  },
+  "m_Snapshots": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 98
+    }
+  ],
+  "m_StartSnapshot": {
+    "m_FileID": 0,
+    "m_PathID": 98
+  },
+  "m_SuspendThreshold": -80.0,
+  "m_EnableSuspend": true,
+  "m_UpdateMode": 0,
+  "m_MixerConstant": {
+    "groups": [
+      {
+        "parentConstantIndex": -1,
+        "volumeIndex": 0,
+        "pitchIndex": 1,
+        "mute": false,
+        "solo": false,
+        "bypassEffects": false
+      },
+      {
+        "parentConstantIndex": 0,
+        "volumeIndex": 2,
+        "pitchIndex": 3,
+        "mute": false,
+        "solo": false,
+        "bypassEffects": false
+      },
+      {
+        "parentConstantIndex": 0,
+        "volumeIndex": 4,
+        "pitchIndex": 5,
+        "mute": false,
+        "solo": false,
+        "bypassEffects": false
+      },
+      {
+        "parentConstantIndex": 2,
+        "volumeIndex": 6,
+        "pitchIndex": 7,
+        "mute": false,
+        "solo": false,
+        "bypassEffects": false
+      },
+      {
+        "parentConstantIndex": 2,
+        "volumeIndex": 8,
+        "pitchIndex": 9,
+        "mute": false,
+        "solo": false,
+        "bypassEffects": false
+      }
+    ],
+    "groupGUIDs": [
+      {
+        "data[0]": 960009982,
+        "data[1]": 1109026455,
+        "data[2]": 1728980137,
+        "data[3]": 2055271135
+      },
+      {
+        "data[0]": 2379890372,
+        "data[1]": 1306898035,
+        "data[2]": 3141942700,
+        "data[3]": 3158679918
+      },
+      {
+        "data[0]": 615183279,
+        "data[1]": 1253352018,
+        "data[2]": 2017129140,
+        "data[3]": 1019741895
+      },
+      {
+        "data[0]": 3199198549,
+        "data[1]": 1125515153,
+        "data[2]": 3472615570,
+        "data[3]": 2525440084
+      },
+      {
+        "data[0]": 3236489598,
+        "data[1]": 1178245192,
+        "data[2]": 1344370863,
+        "data[3]": 2382140103
+      }
+    ],
+    "effects": [
+      {
+        "type": -2,
+        "groupConstantIndex": 4,
+        "sendTargetEffectIndex": 4294967295,
+        "wetMixLevelIndex": 4294967295,
+        "prevEffectIndex": 4294967295,
+        "bypass": false,
+        "parameterIndices": []
+      },
+      {
+        "type": 5,
+        "groupConstantIndex": 4,
+        "sendTargetEffectIndex": 4294967295,
+        "wetMixLevelIndex": 4294967295,
+        "prevEffectIndex": 0,
+        "bypass": false,
+        "parameterIndices": [
+          10,
+          11
+        ]
+      }
+    ],
+    "effectGUIDs": [
+      {
+        "data[0]": 739422946,
+        "data[1]": 1077417126,
+        "data[2]": 2514831006,
+        "data[3]": 2683025957
+      },
+      {
+        "data[0]": 2099625573,
+        "data[1]": 1293568104,
+        "data[2]": 2649786283,
+        "data[3]": 2286208059
+      }
+    ],
+    "numSideChainBuffers": 0,
+    "snapshots": [
+      {
+        "nameHash": 3577444195,
+        "values": [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          9.925883293151855,
+          1.0,
+          5000.0,
+          1.0
+        ],
+        "transitionTypes": [],
+        "transitionIndices": []
+      }
+    ],
+    "snapshotGUIDs": [
+      {
+        "data[0]": 116183494,
+        "data[1]": 1135615239,
+        "data[2]": 3636936335,
+        "data[3]": 173339585
+      }
+    ],
+    "groupNameBuffer": [
+      77,
+      97,
+      115,
+      116,
+      101,
+      114,
+      0,
+      77,
+      117,
+      115,
+      105,
+      99,
+      0,
+      83,
+      70,
+      88,
+      0,
+      65,
+      109,
+      98,
+      105,
+      101,
+      110,
+      99,
+      101,
+      0,
+      65,
+      109,
+      98,
+      105,
+      101,
+      110,
+      99,
+      101,
+      72,
+      105,
+      103,
+      104,
+      80,
+      97,
+      115,
+      115,
+      0,
+      0
+    ],
+    "snapshotNameBuffer": [
+      83,
+      110,
+      97,
+      112,
+      115,
+      104,
+      111,
+      116,
+      0,
+      0
+    ],
+    "pluginEffectNameBuffer": [
+      0
+    ],
+    "exposedParameterNames": [
+      2152970009,
+      3575369835,
+      1797338918
+    ],
+    "exposedParameterIndices": [
+      6,
+      2,
+      4
+    ]
+  }
+}

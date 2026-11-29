@@ -1,0 +1,25 @@
+{
+  "m_Name": "StarBundle",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 124,
+    "bytes[1]": 129,
+    "bytes[2]": 245,
+    "bytes[3]": 89,
+    "bytes[4]": 161,
+    "bytes[5]": 176,
+    "bytes[6]": 9,
+    "bytes[7]": 104,
+    "bytes[8]": 202,
+    "bytes[9]": 252,
+    "bytes[10]": 2,
+    "bytes[11]": 180,
+    "bytes[12]": 230,
+    "bytes[13]": 230,
+    "bytes[14]": 228,
+    "bytes[15]": 72
+  },
+  "m_ClassName": "StarBundle",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

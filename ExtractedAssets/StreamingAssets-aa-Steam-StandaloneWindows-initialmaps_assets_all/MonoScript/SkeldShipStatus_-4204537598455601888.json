@@ -1,0 +1,25 @@
+{
+  "m_Name": "SkeldShipStatus",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 58,
+    "bytes[1]": 154,
+    "bytes[2]": 216,
+    "bytes[3]": 221,
+    "bytes[4]": 35,
+    "bytes[5]": 162,
+    "bytes[6]": 73,
+    "bytes[7]": 218,
+    "bytes[8]": 143,
+    "bytes[9]": 6,
+    "bytes[10]": 7,
+    "bytes[11]": 168,
+    "bytes[12]": 49,
+    "bytes[13]": 65,
+    "bytes[14]": 60,
+    "bytes[15]": 231
+  },
+  "m_ClassName": "SkeldShipStatus",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

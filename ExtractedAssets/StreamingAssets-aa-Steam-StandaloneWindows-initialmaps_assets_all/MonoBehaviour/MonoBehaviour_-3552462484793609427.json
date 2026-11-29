@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -9192794225799384738
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8948001598329009492
+  },
+  "m_Name": "",
+  "StaticOutImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "RolloverAnim": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "HoverSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

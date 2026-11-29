@@ -1,0 +1,25 @@
+{
+  "m_Name": "RadioWaveBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 25,
+    "bytes[1]": 103,
+    "bytes[2]": 145,
+    "bytes[3]": 55,
+    "bytes[4]": 247,
+    "bytes[5]": 243,
+    "bytes[6]": 99,
+    "bytes[7]": 173,
+    "bytes[8]": 169,
+    "bytes[9]": 245,
+    "bytes[10]": 37,
+    "bytes[11]": 95,
+    "bytes[12]": 44,
+    "bytes[13]": 25,
+    "bytes[14]": 91,
+    "bytes[15]": 142
+  },
+  "m_ClassName": "RadioWaveBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

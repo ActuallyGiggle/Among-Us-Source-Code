@@ -1,0 +1,25 @@
+{
+  "m_Name": "ActionMapGlyphDisplay",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 205,
+    "bytes[1]": 62,
+    "bytes[2]": 178,
+    "bytes[3]": 136,
+    "bytes[4]": 177,
+    "bytes[5]": 161,
+    "bytes[6]": 126,
+    "bytes[7]": 228,
+    "bytes[8]": 68,
+    "bytes[9]": 27,
+    "bytes[10]": 150,
+    "bytes[11]": 251,
+    "bytes[12]": 154,
+    "bytes[13]": 87,
+    "bytes[14]": 111,
+    "bytes[15]": 80
+  },
+  "m_ClassName": "ActionMapGlyphDisplay",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

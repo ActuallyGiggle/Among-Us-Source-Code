@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShowIfCrossplayEnabled",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 103,
+    "bytes[1]": 148,
+    "bytes[2]": 36,
+    "bytes[3]": 211,
+    "bytes[4]": 78,
+    "bytes[5]": 119,
+    "bytes[6]": 43,
+    "bytes[7]": 181,
+    "bytes[8]": 201,
+    "bytes[9]": 92,
+    "bytes[10]": 194,
+    "bytes[11]": 105,
+    "bytes[12]": 54,
+    "bytes[13]": 255,
+    "bytes[14]": 172,
+    "bytes[15]": 173
+  },
+  "m_ClassName": "ShowIfCrossplayEnabled",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

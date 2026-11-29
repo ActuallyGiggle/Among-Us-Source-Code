@@ -1,0 +1,25 @@
+{
+  "m_Name": "ColorChip",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 47,
+    "bytes[1]": 195,
+    "bytes[2]": 23,
+    "bytes[3]": 101,
+    "bytes[4]": 133,
+    "bytes[5]": 173,
+    "bytes[6]": 136,
+    "bytes[7]": 45,
+    "bytes[8]": 124,
+    "bytes[9]": 122,
+    "bytes[10]": 111,
+    "bytes[11]": 109,
+    "bytes[12]": 129,
+    "bytes[13]": 80,
+    "bytes[14]": 113,
+    "bytes[15]": 145
+  },
+  "m_ClassName": "ColorChip",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

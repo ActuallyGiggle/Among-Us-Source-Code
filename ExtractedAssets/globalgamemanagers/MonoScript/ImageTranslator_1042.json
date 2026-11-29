@@ -1,0 +1,25 @@
+{
+  "m_Name": "ImageTranslator",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 119,
+    "bytes[1]": 122,
+    "bytes[2]": 247,
+    "bytes[3]": 141,
+    "bytes[4]": 69,
+    "bytes[5]": 167,
+    "bytes[6]": 29,
+    "bytes[7]": 243,
+    "bytes[8]": 94,
+    "bytes[9]": 13,
+    "bytes[10]": 119,
+    "bytes[11]": 144,
+    "bytes[12]": 225,
+    "bytes[13]": 237,
+    "bytes[14]": 188,
+    "bytes[15]": 84
+  },
+  "m_ClassName": "ImageTranslator",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

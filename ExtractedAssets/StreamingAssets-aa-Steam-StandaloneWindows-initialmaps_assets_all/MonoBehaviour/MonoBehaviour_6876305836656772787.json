@@ -1,0 +1,23 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4711032618280433339
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5141366518217017388
+  },
+  "m_Name": "",
+  "MonthStart": 10,
+  "DayStart": 1,
+  "HourStart": 7,
+  "MonthEnd": 11,
+  "DayEnd": 1,
+  "HourEnd": 7,
+  "IsYearly": 1,
+  "YearStart": 0,
+  "YearEnd": 0,
+  "ControlledByParent": 0,
+  "DisabledYears": []
+}

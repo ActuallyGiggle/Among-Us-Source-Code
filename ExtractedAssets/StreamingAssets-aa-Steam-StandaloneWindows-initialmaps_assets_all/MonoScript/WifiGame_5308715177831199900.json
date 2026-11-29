@@ -1,0 +1,25 @@
+{
+  "m_Name": "WifiGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 37,
+    "bytes[1]": 224,
+    "bytes[2]": 68,
+    "bytes[3]": 132,
+    "bytes[4]": 191,
+    "bytes[5]": 166,
+    "bytes[6]": 64,
+    "bytes[7]": 192,
+    "bytes[8]": 218,
+    "bytes[9]": 41,
+    "bytes[10]": 52,
+    "bytes[11]": 65,
+    "bytes[12]": 156,
+    "bytes[13]": 140,
+    "bytes[14]": 74,
+    "bytes[15]": 25
+  },
+  "m_ClassName": "WifiGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

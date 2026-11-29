@@ -1,0 +1,131 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4413380618193696490
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3125777837194740255
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "photos": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8467237965210089903
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7951153357122142932
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4366409074684656572
+    }
+  ],
+  "PhotoContents": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -678514992353174004
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2281152767843260902
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2304024546741818902
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1611011651253002601
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5522749688567970477
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2008874064628967751
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6298067829439795853
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1640309354339913586
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2704558893109828128
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1802526623335509076
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -869211935116276009
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2051436076180720010
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9052228769925340723
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -88456251109024489
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -893290950028675974
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5724504191441288956
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1395067993983207467
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7939779942660700417
+    }
+  ],
+  "PoolHitbox": {
+    "m_FileID": 0,
+    "m_PathID": -3859641600683925298
+  },
+  "selectorObject": {
+    "m_FileID": 0,
+    "m_PathID": 7268912840785888471
+  },
+  "selectorHand": {
+    "m_FileID": 0,
+    "m_PathID": -9011100228896784877
+  },
+  "PolaroidBounds": {
+    "x": -2.5,
+    "y": -1.600000023841858,
+    "width": 6.0,
+    "height": 3.5399999618530273
+  }
+}

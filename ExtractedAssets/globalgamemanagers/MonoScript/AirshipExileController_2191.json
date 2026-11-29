@@ -1,0 +1,25 @@
+{
+  "m_Name": "AirshipExileController",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 61,
+    "bytes[1]": 231,
+    "bytes[2]": 203,
+    "bytes[3]": 255,
+    "bytes[4]": 90,
+    "bytes[5]": 220,
+    "bytes[6]": 239,
+    "bytes[7]": 27,
+    "bytes[8]": 92,
+    "bytes[9]": 233,
+    "bytes[10]": 121,
+    "bytes[11]": 42,
+    "bytes[12]": 179,
+    "bytes[13]": 149,
+    "bytes[14]": 63,
+    "bytes[15]": 26
+  },
+  "m_ClassName": "AirshipExileController",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

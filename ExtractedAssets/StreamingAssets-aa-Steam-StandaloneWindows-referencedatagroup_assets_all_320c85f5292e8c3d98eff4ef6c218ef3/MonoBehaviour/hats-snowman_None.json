@@ -1,0 +1,19 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "hats-snowman",
+    "ids": [
+        "hat_pk06_Snowman",
+        "hat_w21_snowman_swe",
+        "hat_w21_snowman_evil",
+        "hat_w21_snowman_greenred",
+        "hat_w21_snowman_redgreen"
+    ]
+}

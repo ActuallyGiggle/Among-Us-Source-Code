@@ -1,0 +1,21 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Polus Bundle",
+    "ids": [
+        "hat_pk04_Archae",
+        "hat_pk04_MinerCap",
+        "hat_pk04_WinterHat",
+        "skin_Archae",
+        "skin_Miner",
+        "skin_Winter"
+    ],
+    "date": "2021-01-14"
+}

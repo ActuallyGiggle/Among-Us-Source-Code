@@ -1,0 +1,25 @@
+{
+  "m_Name": "AmongUsControlMapper",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 148,
+    "bytes[1]": 218,
+    "bytes[2]": 54,
+    "bytes[3]": 161,
+    "bytes[4]": 190,
+    "bytes[5]": 172,
+    "bytes[6]": 3,
+    "bytes[7]": 155,
+    "bytes[8]": 163,
+    "bytes[9]": 165,
+    "bytes[10]": 37,
+    "bytes[11]": 10,
+    "bytes[12]": 200,
+    "bytes[13]": 208,
+    "bytes[14]": 130,
+    "bytes[15]": 11
+  },
+  "m_ClassName": "AmongUsControlMapper",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

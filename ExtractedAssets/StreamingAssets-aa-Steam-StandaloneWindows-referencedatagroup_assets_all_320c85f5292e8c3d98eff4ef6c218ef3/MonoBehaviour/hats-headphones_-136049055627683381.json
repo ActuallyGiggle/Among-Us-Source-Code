@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7704424156806447227
+  },
+  "m_Name": "hats-headphones",
+  "ids": [
+    "hat_pk03_Headphones",
+    "hat_GovtHeadset",
+    "hat_mira_headset_blue",
+    "hat_mira_headset_pink",
+    "hat_mira_headset_yellow"
+  ]
+}

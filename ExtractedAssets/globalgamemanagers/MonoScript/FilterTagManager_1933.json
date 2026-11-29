@@ -1,0 +1,25 @@
+{
+  "m_Name": "FilterTagManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 145,
+    "bytes[1]": 188,
+    "bytes[2]": 201,
+    "bytes[3]": 228,
+    "bytes[4]": 203,
+    "bytes[5]": 116,
+    "bytes[6]": 61,
+    "bytes[7]": 86,
+    "bytes[8]": 44,
+    "bytes[9]": 34,
+    "bytes[10]": 134,
+    "bytes[11]": 118,
+    "bytes[12]": 215,
+    "bytes[13]": 64,
+    "bytes[14]": 184,
+    "bytes[15]": 206
+  },
+  "m_ClassName": "FilterTagManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

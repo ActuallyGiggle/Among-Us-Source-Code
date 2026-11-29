@@ -1,0 +1,25 @@
+{
+  "m_Name": "InnerDiscover",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 193,
+    "bytes[1]": 131,
+    "bytes[2]": 85,
+    "bytes[3]": 166,
+    "bytes[4]": 9,
+    "bytes[5]": 189,
+    "bytes[6]": 44,
+    "bytes[7]": 124,
+    "bytes[8]": 114,
+    "bytes[9]": 181,
+    "bytes[10]": 231,
+    "bytes[11]": 25,
+    "bytes[12]": 169,
+    "bytes[13]": 179,
+    "bytes[14]": 80,
+    "bytes[15]": 56
+  },
+  "m_ClassName": "InnerDiscover",
+  "m_Namespace": "InnerNet",
+  "m_AssemblyName": "Assembly-CSharp"
+}

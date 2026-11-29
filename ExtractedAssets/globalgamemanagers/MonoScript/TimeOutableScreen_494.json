@@ -1,0 +1,25 @@
+{
+  "m_Name": "TimeOutableScreen",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 93,
+    "bytes[1]": 179,
+    "bytes[2]": 8,
+    "bytes[3]": 42,
+    "bytes[4]": 7,
+    "bytes[5]": 76,
+    "bytes[6]": 161,
+    "bytes[7]": 252,
+    "bytes[8]": 39,
+    "bytes[9]": 172,
+    "bytes[10]": 182,
+    "bytes[11]": 208,
+    "bytes[12]": 231,
+    "bytes[13]": 85,
+    "bytes[14]": 113,
+    "bytes[15]": 95
+  },
+  "m_ClassName": "TimeOutableScreen",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

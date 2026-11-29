@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7049934692477613338
+  },
+  "m_Name": "Star Bundle 300",
+  "epicId": "96b4e30e6c85496384f2442c1c5d8728",
+  "productId": "star_bundle_300",
+  "SteamAppId": "5",
+  "SteamPrice": "",
+  "price": 24.989999771118164,
+  "starAmount": 300,
+  "StoreImage": {
+    "m_FileID": 0,
+    "m_PathID": 3090418641914725879
+  },
+  "StoreBackImage": {
+    "m_FileID": 0,
+    "m_PathID": -189325105017317740
+  }
+}

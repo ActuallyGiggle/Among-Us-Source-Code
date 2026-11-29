@@ -1,0 +1,25 @@
+{
+  "m_Name": "CosmicubeManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 180,
+    "bytes[1]": 7,
+    "bytes[2]": 226,
+    "bytes[3]": 141,
+    "bytes[4]": 251,
+    "bytes[5]": 255,
+    "bytes[6]": 8,
+    "bytes[7]": 95,
+    "bytes[8]": 224,
+    "bytes[9]": 148,
+    "bytes[10]": 176,
+    "bytes[11]": 163,
+    "bytes[12]": 49,
+    "bytes[13]": 255,
+    "bytes[14]": 61,
+    "bytes[15]": 252
+  },
+  "m_ClassName": "CosmicubeManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

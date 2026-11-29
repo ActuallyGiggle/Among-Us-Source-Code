@@ -1,0 +1,25 @@
+{
+  "m_Name": "InputRow",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 103,
+    "bytes[1]": 173,
+    "bytes[2]": 45,
+    "bytes[3]": 80,
+    "bytes[4]": 217,
+    "bytes[5]": 120,
+    "bytes[6]": 196,
+    "bytes[7]": 169,
+    "bytes[8]": 27,
+    "bytes[9]": 255,
+    "bytes[10]": 87,
+    "bytes[11]": 18,
+    "bytes[12]": 169,
+    "bytes[13]": 221,
+    "bytes[14]": 186,
+    "bytes[15]": 62
+  },
+  "m_ClassName": "InputRow",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

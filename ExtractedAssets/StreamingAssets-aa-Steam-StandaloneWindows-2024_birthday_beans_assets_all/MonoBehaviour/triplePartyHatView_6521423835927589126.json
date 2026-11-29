@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "triplePartyHatView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -2784279542319708528
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": -4253946404987241924
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": -3503460950008968943
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 2009654721639703463
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 9024703892592610837
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 7954997640479240221
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

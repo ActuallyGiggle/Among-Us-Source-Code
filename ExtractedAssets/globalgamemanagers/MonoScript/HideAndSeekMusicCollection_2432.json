@@ -1,0 +1,25 @@
+{
+  "m_Name": "HideAndSeekMusicCollection",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 162,
+    "bytes[1]": 133,
+    "bytes[2]": 223,
+    "bytes[3]": 128,
+    "bytes[4]": 118,
+    "bytes[5]": 126,
+    "bytes[6]": 91,
+    "bytes[7]": 40,
+    "bytes[8]": 127,
+    "bytes[9]": 176,
+    "bytes[10]": 236,
+    "bytes[11]": 9,
+    "bytes[12]": 114,
+    "bytes[13]": 241,
+    "bytes[14]": 110,
+    "bytes[15]": 1
+  },
+  "m_ClassName": "HideAndSeekMusicCollection",
+  "m_Namespace": "Amongus.GameModes.HideAndSeek",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,84 @@
+{
+  "m_Name": "fc1e6729207070a8aafaaae0ae4ba30a.bundle",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2743989221936199420
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8599871562193408257
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 863879917491905540
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5353976601471295594
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6037858891090055130
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5427432986618466383
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1853363038285893695
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 978218971182514561
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1574548491291421784
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2456739739733991573
+    }
+  ],
+  "m_Container": [
+    [
+      "Assets/Cosmetics/Previews/PreviewData/visor_impostorShinePreviewData.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 4,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8599871562193408257
+        }
+      }
+    ],
+    [
+      "Assets/Cosmetics/Visors/2026_ImpostorMonth/impostorShineView.asset",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 6,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 978218971182514561
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "fc1e6729207070a8aafaaae0ae4ba30a.bundle",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 1,
+  "m_PathFlags": 0,
+  "m_SceneHashes": []
+}

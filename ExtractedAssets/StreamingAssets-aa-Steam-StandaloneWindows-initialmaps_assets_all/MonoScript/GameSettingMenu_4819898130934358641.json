@@ -1,0 +1,25 @@
+{
+  "m_Name": "GameSettingMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 64,
+    "bytes[1]": 251,
+    "bytes[2]": 27,
+    "bytes[3]": 139,
+    "bytes[4]": 57,
+    "bytes[5]": 84,
+    "bytes[6]": 84,
+    "bytes[7]": 183,
+    "bytes[8]": 87,
+    "bytes[9]": 126,
+    "bytes[10]": 162,
+    "bytes[11]": 153,
+    "bytes[12]": 91,
+    "bytes[13]": 71,
+    "bytes[14]": 114,
+    "bytes[15]": 73
+  },
+  "m_ClassName": "GameSettingMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

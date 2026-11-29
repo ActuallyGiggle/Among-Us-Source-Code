@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "visor_vr_Vr-WhiteView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 814937456728827084
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": -3716196579102463891
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 9026645881826732729
+  },
+  "MatchPlayerColor": 0
+}

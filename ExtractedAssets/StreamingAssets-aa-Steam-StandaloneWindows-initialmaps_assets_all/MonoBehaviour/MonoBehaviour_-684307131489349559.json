@@ -1,0 +1,44 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7541254964556395529
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4194075447067503037
+  },
+  "m_Name": "",
+  "Text": {
+    "m_FileID": 0,
+    "m_PathID": -6237845330563172643
+  },
+  "Overlay": {
+    "m_FileID": 0,
+    "m_PathID": -3357105220910790497
+  },
+  "FileImage": {
+    "m_FileID": 0,
+    "m_PathID": -3902247210989801765
+  },
+  "RolloverHandler": {
+    "m_FileID": 0,
+    "m_PathID": -3758875748742395471
+  },
+  "CheckImage": {
+    "m_FileID": 0,
+    "m_PathID": 7689932009335839379
+  },
+  "ExImage": {
+    "m_FileID": 0,
+    "m_PathID": 3116677832082768843
+  },
+  "MyTask": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Button": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

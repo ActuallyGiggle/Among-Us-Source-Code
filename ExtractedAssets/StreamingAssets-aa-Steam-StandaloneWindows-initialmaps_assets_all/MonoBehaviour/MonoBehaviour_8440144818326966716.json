@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8804735320441897467
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6908548348478951349
+  },
+  "m_Name": "",
+  "Votes": [],
+  "VoteRange": {
+    "min": -0.44999998807907104,
+    "max": 1.149999976158142
+  },
+  "maxVotesBeforeSmoosh": 6,
+  "CounterY": -0.1599999964237213,
+  "adjustRate": 4.0
+}

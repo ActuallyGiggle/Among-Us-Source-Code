@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 784456856049889669
+  },
+  "m_Name": "GlassFootsteps",
+  "Clips": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8086245997128544197
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7023938413058241947
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 360020781429432570
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3327268807235170510
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -470429695171745411
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8842210276397097540
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6242076768546006397
+    }
+  ]
+}

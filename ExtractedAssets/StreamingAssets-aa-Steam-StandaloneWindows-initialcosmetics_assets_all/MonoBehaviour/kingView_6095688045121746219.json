@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "kingView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -1490375289623760976
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 3524405558558738275
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 6631036292631521997
+  },
+  "MatchPlayerColor": 0
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "ViewSettingsInfoPanelRoleVariant",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 105,
+    "bytes[1]": 19,
+    "bytes[2]": 149,
+    "bytes[3]": 124,
+    "bytes[4]": 183,
+    "bytes[5]": 203,
+    "bytes[6]": 43,
+    "bytes[7]": 192,
+    "bytes[8]": 91,
+    "bytes[9]": 52,
+    "bytes[10]": 99,
+    "bytes[11]": 146,
+    "bytes[12]": 255,
+    "bytes[13]": 30,
+    "bytes[14]": 62,
+    "bytes[15]": 80
+  },
+  "m_ClassName": "ViewSettingsInfoPanelRoleVariant",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

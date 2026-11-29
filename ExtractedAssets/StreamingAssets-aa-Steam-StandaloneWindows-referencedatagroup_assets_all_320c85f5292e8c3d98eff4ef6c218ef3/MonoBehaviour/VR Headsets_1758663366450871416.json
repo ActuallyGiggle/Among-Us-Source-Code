@@ -1,0 +1,17 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "VR Headsets",
+  "ids": [
+    "visor_vr_Vr-Black",
+    "visor_vr_Vr-White"
+  ],
+  "date": "2022-10-12"
+}

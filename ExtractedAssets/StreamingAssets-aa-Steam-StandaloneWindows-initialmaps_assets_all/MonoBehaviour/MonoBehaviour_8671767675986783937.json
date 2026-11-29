@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 726437400873060308
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6452483173107857736
+  },
+  "m_Name": "",
+  "DrinkImage": {
+    "m_FileID": 0,
+    "m_PathID": 7373782427269102696
+  },
+  "GlassImage": {
+    "m_FileID": 0,
+    "m_PathID": -819702581442457916
+  }
+}

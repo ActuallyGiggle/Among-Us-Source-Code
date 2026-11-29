@@ -1,0 +1,25 @@
+{
+  "m_Name": "TrophyManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 132,
+    "bytes[1]": 239,
+    "bytes[2]": 113,
+    "bytes[3]": 42,
+    "bytes[4]": 254,
+    "bytes[5]": 201,
+    "bytes[6]": 91,
+    "bytes[7]": 69,
+    "bytes[8]": 57,
+    "bytes[9]": 81,
+    "bytes[10]": 189,
+    "bytes[11]": 182,
+    "bytes[12]": 173,
+    "bytes[13]": 130,
+    "bytes[14]": 249,
+    "bytes[15]": 184
+  },
+  "m_ClassName": "TrophyManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

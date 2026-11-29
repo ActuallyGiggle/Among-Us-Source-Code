@@ -1,0 +1,25 @@
+{
+  "m_Name": "LoadingMarquee",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 228,
+    "bytes[1]": 55,
+    "bytes[2]": 229,
+    "bytes[3]": 86,
+    "bytes[4]": 212,
+    "bytes[5]": 246,
+    "bytes[6]": 182,
+    "bytes[7]": 48,
+    "bytes[8]": 107,
+    "bytes[9]": 243,
+    "bytes[10]": 85,
+    "bytes[11]": 108,
+    "bytes[12]": 186,
+    "bytes[13]": 229,
+    "bytes[14]": 55,
+    "bytes[15]": 200
+  },
+  "m_ClassName": "LoadingMarquee",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

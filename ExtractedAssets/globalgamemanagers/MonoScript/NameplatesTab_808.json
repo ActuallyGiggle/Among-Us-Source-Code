@@ -1,0 +1,25 @@
+{
+  "m_Name": "NameplatesTab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 152,
+    "bytes[1]": 108,
+    "bytes[2]": 15,
+    "bytes[3]": 2,
+    "bytes[4]": 155,
+    "bytes[5]": 111,
+    "bytes[6]": 181,
+    "bytes[7]": 153,
+    "bytes[8]": 36,
+    "bytes[9]": 203,
+    "bytes[10]": 165,
+    "bytes[11]": 22,
+    "bytes[12]": 91,
+    "bytes[13]": 186,
+    "bytes[14]": 208,
+    "bytes[15]": 96
+  },
+  "m_ClassName": "NameplatesTab",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

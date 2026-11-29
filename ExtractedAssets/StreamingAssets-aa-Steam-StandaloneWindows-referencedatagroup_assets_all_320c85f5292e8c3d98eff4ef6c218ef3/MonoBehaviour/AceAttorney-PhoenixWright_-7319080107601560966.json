@@ -1,0 +1,17 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "AceAttorney-PhoenixWright",
+  "ids": [
+    "hat_phoenix_wright",
+    "skin_phoenix_wright"
+  ],
+  "date": "2026-2-17"
+}

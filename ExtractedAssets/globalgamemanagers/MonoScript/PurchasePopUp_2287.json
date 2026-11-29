@@ -1,0 +1,25 @@
+{
+  "m_Name": "PurchasePopUp",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 120,
+    "bytes[1]": 94,
+    "bytes[2]": 58,
+    "bytes[3]": 192,
+    "bytes[4]": 91,
+    "bytes[5]": 249,
+    "bytes[6]": 122,
+    "bytes[7]": 186,
+    "bytes[8]": 229,
+    "bytes[9]": 195,
+    "bytes[10]": 114,
+    "bytes[11]": 98,
+    "bytes[12]": 55,
+    "bytes[13]": 15,
+    "bytes[14]": 4,
+    "bytes[15]": 214
+  },
+  "m_ClassName": "PurchasePopUp",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

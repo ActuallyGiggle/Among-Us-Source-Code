@@ -1,0 +1,69 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4057729913421439464
+    },
+    "m_Name": "Bundle_map_mira",
+    "BundleSize": 1,
+    "productId": "map_mira",
+    "beanCost": 0,
+    "starCost": 20,
+    "cosmetics": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 5816063447978412793
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5822006351834266346
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2373816355141382181
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2198729404050636737
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8852679231460963500
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4388711491167434689
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -9190565604693983684
+        }
+    ],
+    "StoreImage": {
+        "m_FileID": 0,
+        "m_PathID": -1310332104980394255
+    },
+    "NotInStore": 0,
+    "Free": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    }
+}

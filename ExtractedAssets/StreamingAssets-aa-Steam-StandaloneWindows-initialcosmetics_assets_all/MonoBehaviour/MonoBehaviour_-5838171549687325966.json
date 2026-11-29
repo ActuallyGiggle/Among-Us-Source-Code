@@ -1,0 +1,89 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7834050310774913107
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7665714141409185870
+  },
+  "m_Name": "",
+  "parent": {
+    "m_FileID": 0,
+    "m_PathID": 7121541012645486694
+  },
+  "northChild": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "southChild": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "eastChild": {
+    "m_FileID": 0,
+    "m_PathID": 6030796799541616508
+  },
+  "westChild": {
+    "m_FileID": 0,
+    "m_PathID": -3519250093465628512
+  },
+  "icon": {
+    "m_FileID": 0,
+    "m_PathID": 5292977826506756383
+  },
+  "costText": {
+    "m_FileID": 0,
+    "m_PathID": 7193765716976571007
+  },
+  "cellSprite": {
+    "m_FileID": 0,
+    "m_PathID": 6160742894973779845
+  },
+  "qualitySprite": {
+    "m_FileID": 0,
+    "m_PathID": -2099265700646918599
+  },
+  "glowSprite": {
+    "m_FileID": 0,
+    "m_PathID": -4238516877913841834
+  },
+  "MaskArea": {
+    "m_FileID": 0,
+    "m_PathID": 8467207838774619761
+  },
+  "SelectionHighlight": {
+    "m_FileID": 0,
+    "m_PathID": 5346949638340527637
+  },
+  "data": {
+    "m_FileID": 0,
+    "m_PathID": 1280228910591417031
+  },
+  "unlocked": 0,
+  "Animator": {
+    "m_FileID": 0,
+    "m_PathID": 6990662066884238586
+  },
+  "PurchaseAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 6933359461498971795
+  },
+  "cosmetic": {
+    "m_FileID": 0,
+    "m_PathID": -7676804525298394557
+  },
+  "iconMaterial": {
+    "m_FileID": 0,
+    "m_PathID": -7996605037541124377
+  },
+  "iconColoredMaterial": {
+    "m_FileID": 0,
+    "m_PathID": -8981613816560329596
+  },
+  "maskMaterial": {
+    "m_FileID": 0,
+    "m_PathID": -2401437776374555107
+  }
+}

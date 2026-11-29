@@ -1,0 +1,69 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3731590835365578483
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 942322846512657705
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "spawnPoints": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7769492795059015683
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7137260991471095607
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5461358512966508111
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 408781226100732929
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8025736517652857547
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -729455744193652066
+    }
+  ],
+  "collectableSamples": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2439570771887006121
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8590007171718884946
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4922713515990259496
+    }
+  ],
+  "hand": {
+    "m_FileID": 0,
+    "m_PathID": -3526882072964565381
+  }
+}

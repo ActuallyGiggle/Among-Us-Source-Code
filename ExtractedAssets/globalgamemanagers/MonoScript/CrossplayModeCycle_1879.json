@@ -1,0 +1,25 @@
+{
+  "m_Name": "CrossplayModeCycle",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 141,
+    "bytes[1]": 176,
+    "bytes[2]": 129,
+    "bytes[3]": 228,
+    "bytes[4]": 147,
+    "bytes[5]": 124,
+    "bytes[6]": 227,
+    "bytes[7]": 18,
+    "bytes[8]": 123,
+    "bytes[9]": 118,
+    "bytes[10]": 201,
+    "bytes[11]": 97,
+    "bytes[12]": 87,
+    "bytes[13]": 168,
+    "bytes[14]": 175,
+    "bytes[15]": 62
+  },
+  "m_ClassName": "CrossplayModeCycle",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

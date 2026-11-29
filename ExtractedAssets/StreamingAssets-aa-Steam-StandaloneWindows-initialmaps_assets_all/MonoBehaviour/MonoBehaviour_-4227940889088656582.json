@@ -1,0 +1,41 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7512277948180794606
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8767032671399573670
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "RightWireParent": {
+    "m_FileID": 0,
+    "m_PathID": -8873546333532785439
+  },
+  "LeftWireParent": {
+    "m_FileID": 0,
+    "m_PathID": -7780779819213315722
+  },
+  "Switch": {
+    "m_FileID": 0,
+    "m_PathID": -742448317229493838
+  },
+  "SwitchSound": {
+    "m_FileID": 0,
+    "m_PathID": -5958648302087070885
+  }
+}

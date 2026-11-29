@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "pk03_HeadphonesView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -6744356635956524343
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": -6508739743579711849
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": -2735201167624723703
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 1804256554832686808
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -6360096466363472148
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 5296490420092544877
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

@@ -1,0 +1,56 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4528563090933768435
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4078465686195511666
+  },
+  "m_Name": "",
+  "Inner": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "PlayerEquippedForeground": {
+    "m_FileID": 0,
+    "m_PathID": 8584627719897103783
+  },
+  "InUseForeground": {
+    "m_FileID": 0,
+    "m_PathID": 8584627719897103783
+  },
+  "Button": {
+    "m_FileID": 0,
+    "m_PathID": 5075353680890889535
+  },
+  "SelectionHighlight": {
+    "m_FileID": 0,
+    "m_PathID": 8517024562080357734
+  },
+  "image": {
+    "m_FileID": 0,
+    "m_PathID": 1242390595226324811
+  },
+  "cubeTitle": {
+    "m_FileID": 0,
+    "m_PathID": 4026903626358921481
+  },
+  "percentCompleteText": {
+    "m_FileID": 0,
+    "m_PathID": 1237400261379511492
+  },
+  "podAmount": {
+    "m_FileID": 0,
+    "m_PathID": 629361911648404621
+  },
+  "ImageMask": {
+    "m_FileID": 0,
+    "m_PathID": 2660541972393573170
+  },
+  "podIcon": {
+    "m_FileID": 0,
+    "m_PathID": 5824499980978305804
+  }
+}

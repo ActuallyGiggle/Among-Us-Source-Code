@@ -1,0 +1,25 @@
+{
+  "m_Name": "FixShowerMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 237,
+    "bytes[1]": 131,
+    "bytes[2]": 153,
+    "bytes[3]": 5,
+    "bytes[4]": 131,
+    "bytes[5]": 49,
+    "bytes[6]": 174,
+    "bytes[7]": 216,
+    "bytes[8]": 185,
+    "bytes[9]": 210,
+    "bytes[10]": 139,
+    "bytes[11]": 135,
+    "bytes[12]": 79,
+    "bytes[13]": 206,
+    "bytes[14]": 22,
+    "bytes[15]": 24
+  },
+  "m_ClassName": "FixShowerMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

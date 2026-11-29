@@ -1,0 +1,25 @@
+{
+  "m_Name": "MushroomDoorSabotageMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 122,
+    "bytes[1]": 205,
+    "bytes[2]": 61,
+    "bytes[3]": 214,
+    "bytes[4]": 250,
+    "bytes[5]": 178,
+    "bytes[6]": 205,
+    "bytes[7]": 142,
+    "bytes[8]": 81,
+    "bytes[9]": 219,
+    "bytes[10]": 251,
+    "bytes[11]": 186,
+    "bytes[12]": 66,
+    "bytes[13]": 108,
+    "bytes[14]": 114,
+    "bytes[15]": 54
+  },
+  "m_ClassName": "MushroomDoorSabotageMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

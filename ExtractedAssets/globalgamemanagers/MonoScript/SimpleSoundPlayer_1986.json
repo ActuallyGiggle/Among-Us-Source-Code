@@ -1,0 +1,25 @@
+{
+  "m_Name": "SimpleSoundPlayer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 3,
+    "bytes[1]": 142,
+    "bytes[2]": 203,
+    "bytes[3]": 221,
+    "bytes[4]": 158,
+    "bytes[5]": 248,
+    "bytes[6]": 90,
+    "bytes[7]": 160,
+    "bytes[8]": 215,
+    "bytes[9]": 193,
+    "bytes[10]": 220,
+    "bytes[11]": 132,
+    "bytes[12]": 42,
+    "bytes[13]": 186,
+    "bytes[14]": 127,
+    "bytes[15]": 36
+  },
+  "m_ClassName": "SimpleSoundPlayer",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

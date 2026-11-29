@@ -1,0 +1,25 @@
+{
+  "m_Name": "SimonSaysGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 148,
+    "bytes[1]": 39,
+    "bytes[2]": 184,
+    "bytes[3]": 60,
+    "bytes[4]": 229,
+    "bytes[5]": 38,
+    "bytes[6]": 48,
+    "bytes[7]": 107,
+    "bytes[8]": 86,
+    "bytes[9]": 36,
+    "bytes[10]": 217,
+    "bytes[11]": 39,
+    "bytes[12]": 237,
+    "bytes[13]": 85,
+    "bytes[14]": 137,
+    "bytes[15]": 44
+  },
+  "m_ClassName": "SimonSaysGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

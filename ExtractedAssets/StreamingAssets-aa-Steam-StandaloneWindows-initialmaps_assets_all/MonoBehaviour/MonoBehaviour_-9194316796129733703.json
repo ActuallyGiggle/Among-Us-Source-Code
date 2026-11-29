@@ -1,0 +1,119 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2650699500535980711
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 92130519863614212
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "LeafPrefab": {
+    "m_FileID": 0,
+    "m_PathID": -3377536160906470080
+  },
+  "ValidArea": {
+    "min": {
+      "x": -1.0,
+      "y": -2.0
+    },
+    "max": {
+      "x": 1.75,
+      "y": 2.0
+    }
+  },
+  "Arrows": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5871496096467800931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5768070105880015595
+    }
+  ],
+  "Inactive": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1463931301539064427
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1463931301539064427
+    }
+  ],
+  "Active": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 3967296800080268107
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3107695973252536062
+    }
+  ],
+  "Complete": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2264377700260448232
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4996430416716890760
+    }
+  ],
+  "LeaveSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7638310563665315107
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 847901588452874799
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4396580325680631546
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5463956249044066572
+    }
+  ],
+  "SuckSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -574130242721387501
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1605077048169120040
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6199172402832281536
+    }
+  ],
+  "interactionCursor": {
+    "m_FileID": 0,
+    "m_PathID": -4562046709141692838
+  },
+  "interactionCursorCenterDot": {
+    "m_FileID": 0,
+    "m_PathID": -3645031604650086281
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "UIPointer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 8,
+    "bytes[1]": 250,
+    "bytes[2]": 199,
+    "bytes[3]": 165,
+    "bytes[4]": 77,
+    "bytes[5]": 101,
+    "bytes[6]": 113,
+    "bytes[7]": 127,
+    "bytes[8]": 208,
+    "bytes[9]": 17,
+    "bytes[10]": 87,
+    "bytes[11]": 76,
+    "bytes[12]": 131,
+    "bytes[13]": 75,
+    "bytes[14]": 230,
+    "bytes[15]": 180
+  },
+  "m_ClassName": "UIPointer",
+  "m_Namespace": "Rewired.Demos",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "FungleSunsetParallax",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 179,
+    "bytes[1]": 66,
+    "bytes[2]": 162,
+    "bytes[3]": 237,
+    "bytes[4]": 193,
+    "bytes[5]": 8,
+    "bytes[6]": 66,
+    "bytes[7]": 124,
+    "bytes[8]": 102,
+    "bytes[9]": 108,
+    "bytes[10]": 210,
+    "bytes[11]": 114,
+    "bytes[12]": 96,
+    "bytes[13]": 211,
+    "bytes[14]": 20,
+    "bytes[15]": 205
+  },
+  "m_ClassName": "FungleSunsetParallax",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

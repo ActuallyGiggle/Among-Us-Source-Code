@@ -1,0 +1,25 @@
+{
+  "m_Name": "CrystalMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 130,
+    "bytes[1]": 200,
+    "bytes[2]": 224,
+    "bytes[3]": 20,
+    "bytes[4]": 124,
+    "bytes[5]": 57,
+    "bytes[6]": 21,
+    "bytes[7]": 70,
+    "bytes[8]": 135,
+    "bytes[9]": 182,
+    "bytes[10]": 32,
+    "bytes[11]": 105,
+    "bytes[12]": 150,
+    "bytes[13]": 252,
+    "bytes[14]": 220,
+    "bytes[15]": 178
+  },
+  "m_ClassName": "CrystalMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "HatParent",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 203,
+    "bytes[1]": 110,
+    "bytes[2]": 27,
+    "bytes[3]": 236,
+    "bytes[4]": 34,
+    "bytes[5]": 1,
+    "bytes[6]": 237,
+    "bytes[7]": 159,
+    "bytes[8]": 223,
+    "bytes[9]": 156,
+    "bytes[10]": 2,
+    "bytes[11]": 151,
+    "bytes[12]": 220,
+    "bytes[13]": 9,
+    "bytes[14]": 67,
+    "bytes[15]": 180
+  },
+  "m_ClassName": "HatParent",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

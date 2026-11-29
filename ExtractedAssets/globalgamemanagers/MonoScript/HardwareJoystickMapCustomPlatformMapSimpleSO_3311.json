@@ -1,0 +1,25 @@
+{
+  "m_Name": "HardwareJoystickMapCustomPlatformMapSimpleSO",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 71,
+    "bytes[1]": 104,
+    "bytes[2]": 118,
+    "bytes[3]": 55,
+    "bytes[4]": 51,
+    "bytes[5]": 133,
+    "bytes[6]": 43,
+    "bytes[7]": 235,
+    "bytes[8]": 230,
+    "bytes[9]": 37,
+    "bytes[10]": 184,
+    "bytes[11]": 29,
+    "bytes[12]": 62,
+    "bytes[13]": 127,
+    "bytes[14]": 204,
+    "bytes[15]": 84
+  },
+  "m_ClassName": "HardwareJoystickMapCustomPlatformMapSimpleSO",
+  "m_Namespace": "Rewired.Platforms.Custom",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

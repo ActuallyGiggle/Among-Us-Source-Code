@@ -1,0 +1,25 @@
+{
+  "m_Name": "BuildDefineConditionalObject",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 78,
+    "bytes[1]": 195,
+    "bytes[2]": 129,
+    "bytes[3]": 68,
+    "bytes[4]": 173,
+    "bytes[5]": 136,
+    "bytes[6]": 231,
+    "bytes[7]": 8,
+    "bytes[8]": 63,
+    "bytes[9]": 169,
+    "bytes[10]": 236,
+    "bytes[11]": 28,
+    "bytes[12]": 194,
+    "bytes[13]": 158,
+    "bytes[14]": 229,
+    "bytes[15]": 52
+  },
+  "m_ClassName": "BuildDefineConditionalObject",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

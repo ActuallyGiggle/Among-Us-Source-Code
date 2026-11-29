@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3970690811493562994
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8550115969307943999
+  },
+  "m_Name": "",
+  "Range": {
+    "min": 1.100000023841858,
+    "max": 1.2999999523162842
+  },
+  "Gauge": {
+    "m_FileID": 0,
+    "m_PathID": -2072438771004932609
+  },
+  "Frequency": 5.0,
+  "Offset": 10.0
+}

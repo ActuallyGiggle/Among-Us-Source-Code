@@ -1,0 +1,123 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -594785207598179792
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3695593212527380033
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "Targets": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 6979076587827287914
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9111281467271416510
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8864106958728520910
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7599516764609180074
+    }
+  ],
+  "Sliders": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -514966882558004507
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6873626173599360488
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4837295622185459148
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6317782070575926637
+    }
+  ],
+  "Fills": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4706392096326879166
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -922756895455339952
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5998863240827705909
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7766550059265613831
+    }
+  ],
+  "YRange": {
+    "min": -1.100000023841858,
+    "max": 1.2999999523162842
+  },
+  "RandomRanges": [
+    {
+      "min": 0.0,
+      "max": 1.2999999523162842
+    },
+    {
+      "min": -1.100000023841858,
+      "max": 0.5
+    },
+    {
+      "min": -0.5,
+      "max": 1.2999999523162842
+    },
+    {
+      "min": -1.100000023841858,
+      "max": 0.0
+    }
+  ],
+  "DragSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8987731218791389050
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5200796620567511258
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4814012998588832728
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 732016572281553960
+    }
+  ],
+  "selectorObject": {
+    "m_FileID": 0,
+    "m_PathID": 1615640633738591032
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "DivertPowerTask",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 117,
+    "bytes[1]": 223,
+    "bytes[2]": 162,
+    "bytes[3]": 245,
+    "bytes[4]": 54,
+    "bytes[5]": 40,
+    "bytes[6]": 159,
+    "bytes[7]": 46,
+    "bytes[8]": 40,
+    "bytes[9]": 227,
+    "bytes[10]": 246,
+    "bytes[11]": 54,
+    "bytes[12]": 137,
+    "bytes[13]": 237,
+    "bytes[14]": 74,
+    "bytes[15]": 107
+  },
+  "m_ClassName": "DivertPowerTask",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

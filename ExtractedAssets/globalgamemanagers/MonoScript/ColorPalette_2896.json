@@ -1,0 +1,25 @@
+{
+  "m_Name": "ColorPalette",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 253,
+    "bytes[1]": 220,
+    "bytes[2]": 29,
+    "bytes[3]": 8,
+    "bytes[4]": 21,
+    "bytes[5]": 55,
+    "bytes[6]": 12,
+    "bytes[7]": 65,
+    "bytes[8]": 151,
+    "bytes[9]": 38,
+    "bytes[10]": 112,
+    "bytes[11]": 170,
+    "bytes[12]": 247,
+    "bytes[13]": 140,
+    "bytes[14]": 188,
+    "bytes[15]": 154
+  },
+  "m_ClassName": "ColorPalette",
+  "m_Namespace": "UnityEngine.ProBuilder",
+  "m_AssemblyName": "Unity.ProBuilder"
+}

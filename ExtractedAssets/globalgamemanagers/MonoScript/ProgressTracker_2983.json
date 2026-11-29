@@ -1,0 +1,25 @@
+{
+  "m_Name": "ProgressTracker",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 127,
+    "bytes[1]": 239,
+    "bytes[2]": 244,
+    "bytes[3]": 23,
+    "bytes[4]": 81,
+    "bytes[5]": 162,
+    "bytes[6]": 128,
+    "bytes[7]": 141,
+    "bytes[8]": 103,
+    "bytes[9]": 242,
+    "bytes[10]": 85,
+    "bytes[11]": 62,
+    "bytes[12]": 50,
+    "bytes[13]": 170,
+    "bytes[14]": 64,
+    "bytes[15]": 67
+  },
+  "m_ClassName": "ProgressTracker",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "FallbackJoystickIdentificationDemo",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 10,
+    "bytes[1]": 75,
+    "bytes[2]": 161,
+    "bytes[3]": 40,
+    "bytes[4]": 67,
+    "bytes[5]": 84,
+    "bytes[6]": 70,
+    "bytes[7]": 21,
+    "bytes[8]": 238,
+    "bytes[9]": 102,
+    "bytes[10]": 195,
+    "bytes[11]": 3,
+    "bytes[12]": 111,
+    "bytes[13]": 132,
+    "bytes[14]": 55,
+    "bytes[15]": 48
+  },
+  "m_ClassName": "FallbackJoystickIdentificationDemo",
+  "m_Namespace": "Rewired.Demos",
+  "m_AssemblyName": "Assembly-CSharp"
+}

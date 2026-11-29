@@ -1,0 +1,25 @@
+{
+  "m_Name": "ProgressionScreen",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 95,
+    "bytes[1]": 100,
+    "bytes[2]": 93,
+    "bytes[3]": 247,
+    "bytes[4]": 9,
+    "bytes[5]": 163,
+    "bytes[6]": 144,
+    "bytes[7]": 226,
+    "bytes[8]": 223,
+    "bytes[9]": 51,
+    "bytes[10]": 148,
+    "bytes[11]": 160,
+    "bytes[12]": 229,
+    "bytes[13]": 168,
+    "bytes[14]": 115,
+    "bytes[15]": 103
+  },
+  "m_ClassName": "ProgressionScreen",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

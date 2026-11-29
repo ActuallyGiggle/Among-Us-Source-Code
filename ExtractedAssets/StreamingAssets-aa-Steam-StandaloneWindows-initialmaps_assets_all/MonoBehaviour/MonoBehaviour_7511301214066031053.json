@@ -1,0 +1,173 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8134272821683805533
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5882755013784440101
+  },
+  "m_Name": "",
+  "cosmicubeMenuTab": {
+    "m_FileID": 0,
+    "m_PathID": 3144174795212789543
+  },
+  "cubesTab": {
+    "m_FileID": 0,
+    "m_PathID": 326101343672551721
+  },
+  "Tabs": [
+    {
+      "tabText": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "Button": {
+        "m_FileID": 0,
+        "m_PathID": -1916315789555072162
+      },
+      "Tab": {
+        "m_FileID": 0,
+        "m_PathID": -6299909093699200105
+      }
+    },
+    {
+      "tabText": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "Button": {
+        "m_FileID": 0,
+        "m_PathID": 7032946192816584582
+      },
+      "Tab": {
+        "m_FileID": 0,
+        "m_PathID": 979168991625593079
+      }
+    },
+    {
+      "tabText": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "Button": {
+        "m_FileID": 0,
+        "m_PathID": 1990633011622359807
+      },
+      "Tab": {
+        "m_FileID": 0,
+        "m_PathID": 6285286876110683052
+      }
+    },
+    {
+      "tabText": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "Button": {
+        "m_FileID": 0,
+        "m_PathID": -1912108217843084606
+      },
+      "Tab": {
+        "m_FileID": 0,
+        "m_PathID": 3302433319457333876
+      }
+    },
+    {
+      "tabText": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "Button": {
+        "m_FileID": 0,
+        "m_PathID": 3590860551675922399
+      },
+      "Tab": {
+        "m_FileID": 0,
+        "m_PathID": 2348543805646650409
+      }
+    },
+    {
+      "tabText": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "Button": {
+        "m_FileID": 0,
+        "m_PathID": -3113806868118816836
+      },
+      "Tab": {
+        "m_FileID": 0,
+        "m_PathID": -7989388231955778557
+      }
+    },
+    {
+      "tabText": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "Button": {
+        "m_FileID": 0,
+        "m_PathID": 7874212588047591538
+      },
+      "Tab": {
+        "m_FileID": 0,
+        "m_PathID": 326101343672551721
+      }
+    }
+  ],
+  "swapTabSound": {
+    "m_FileID": 0,
+    "m_PathID": -583070260494416817
+  },
+  "PreviewArea": {
+    "m_FileID": 0,
+    "m_PathID": 2724799116020236121
+  },
+  "equipButton": {
+    "m_FileID": 0,
+    "m_PathID": -8753362994267191606
+  },
+  "equippedText": {
+    "m_FileID": 0,
+    "m_PathID": 6858509296187933039
+  },
+  "nameplateMaskArea": {
+    "m_FileID": 0,
+    "m_PathID": -8804735320441897467
+  },
+  "cubeArea": {
+    "m_FileID": 0,
+    "m_PathID": 6045513862572470786
+  },
+  "cosmicubeMenu": {
+    "m_FileID": 0,
+    "m_PathID": 2760047695256436617
+  },
+  "itemName": {
+    "m_FileID": 0,
+    "m_PathID": 8135466761285717636
+  },
+  "AprilFoolText": {
+    "m_FileID": 0,
+    "m_PathID": 3795110153521198750
+  },
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": 6184758338368093850
+  },
+  "DefaultButtonSelected": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ControllerSelectable": [],
+  "glyphL": {
+    "m_FileID": 0,
+    "m_PathID": -1186166271613298345
+  },
+  "glyphR": {
+    "m_FileID": 0,
+    "m_PathID": -399593377887418710
+  }
+}

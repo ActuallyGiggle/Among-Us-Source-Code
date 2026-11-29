@@ -1,0 +1,25 @@
+{
+  "m_Name": "VentCleaningConsole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 240,
+    "bytes[1]": 219,
+    "bytes[2]": 86,
+    "bytes[3]": 191,
+    "bytes[4]": 124,
+    "bytes[5]": 238,
+    "bytes[6]": 78,
+    "bytes[7]": 115,
+    "bytes[8]": 228,
+    "bytes[9]": 249,
+    "bytes[10]": 70,
+    "bytes[11]": 148,
+    "bytes[12]": 18,
+    "bytes[13]": 254,
+    "bytes[14]": 3,
+    "bytes[15]": 238
+  },
+  "m_ClassName": "VentCleaningConsole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

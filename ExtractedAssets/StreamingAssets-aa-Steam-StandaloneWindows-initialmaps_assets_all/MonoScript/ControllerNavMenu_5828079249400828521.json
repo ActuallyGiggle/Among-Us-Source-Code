@@ -1,0 +1,25 @@
+{
+  "m_Name": "ControllerNavMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 132,
+    "bytes[1]": 116,
+    "bytes[2]": 201,
+    "bytes[3]": 20,
+    "bytes[4]": 108,
+    "bytes[5]": 16,
+    "bytes[6]": 251,
+    "bytes[7]": 167,
+    "bytes[8]": 31,
+    "bytes[9]": 182,
+    "bytes[10]": 216,
+    "bytes[11]": 81,
+    "bytes[12]": 207,
+    "bytes[13]": 135,
+    "bytes[14]": 7,
+    "bytes[15]": 19
+  },
+  "m_ClassName": "ControllerNavMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

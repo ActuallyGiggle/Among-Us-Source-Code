@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7704424156806447227
+  },
+  "m_Name": "hats-candycanes",
+  "ids": [
+    "hat_pk06_Candycanes",
+    "hat_w21_candycane_mint",
+    "hat_w21_candycane_blue",
+    "hat_w21_candycane_bubble",
+    "hat_w21_candycane_chocolate"
+  ]
+}

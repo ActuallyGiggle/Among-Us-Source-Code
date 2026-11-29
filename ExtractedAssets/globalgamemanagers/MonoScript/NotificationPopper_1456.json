@@ -1,0 +1,25 @@
+{
+  "m_Name": "NotificationPopper",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 103,
+    "bytes[1]": 251,
+    "bytes[2]": 39,
+    "bytes[3]": 104,
+    "bytes[4]": 173,
+    "bytes[5]": 254,
+    "bytes[6]": 155,
+    "bytes[7]": 9,
+    "bytes[8]": 184,
+    "bytes[9]": 32,
+    "bytes[10]": 184,
+    "bytes[11]": 122,
+    "bytes[12]": 100,
+    "bytes[13]": 93,
+    "bytes[14]": 83,
+    "bytes[15]": 94
+  },
+  "m_ClassName": "NotificationPopper",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

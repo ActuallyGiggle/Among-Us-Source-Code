@@ -1,0 +1,25 @@
+{
+  "m_Name": "PooledMapIcon",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 78,
+    "bytes[1]": 78,
+    "bytes[2]": 30,
+    "bytes[3]": 255,
+    "bytes[4]": 203,
+    "bytes[5]": 160,
+    "bytes[6]": 97,
+    "bytes[7]": 35,
+    "bytes[8]": 162,
+    "bytes[9]": 97,
+    "bytes[10]": 153,
+    "bytes[11]": 30,
+    "bytes[12]": 142,
+    "bytes[13]": 200,
+    "bytes[14]": 130,
+    "bytes[15]": 102
+  },
+  "m_ClassName": "PooledMapIcon",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,35 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7966178140926168896
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6211690986404130844
+  },
+  "m_Name": "",
+  "RoomId": 6,
+  "survCamera": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "roomArea": {
+    "m_FileID": 0,
+    "m_PathID": 5629598595982626305
+  },
+  "AmbientSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "AmbientVolume": 0.699999988079071,
+  "AmbientMaxDist": 8.0,
+  "AmbientOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "FootStepSounds": {
+    "m_FileID": 0,
+    "m_PathID": 8850861359601077228
+  }
+}

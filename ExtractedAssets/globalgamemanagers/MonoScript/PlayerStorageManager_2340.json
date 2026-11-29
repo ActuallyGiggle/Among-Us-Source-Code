@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayerStorageManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 112,
+    "bytes[1]": 36,
+    "bytes[2]": 225,
+    "bytes[3]": 75,
+    "bytes[4]": 36,
+    "bytes[5]": 17,
+    "bytes[6]": 56,
+    "bytes[7]": 76,
+    "bytes[8]": 93,
+    "bytes[9]": 36,
+    "bytes[10]": 17,
+    "bytes[11]": 182,
+    "bytes[12]": 43,
+    "bytes[13]": 160,
+    "bytes[14]": 158,
+    "bytes[15]": 252
+  },
+  "m_ClassName": "PlayerStorageManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

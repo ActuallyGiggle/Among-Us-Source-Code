@@ -1,0 +1,25 @@
+{
+  "m_Name": "ScrollRectSelectableChild",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 12,
+    "bytes[1]": 193,
+    "bytes[2]": 6,
+    "bytes[3]": 53,
+    "bytes[4]": 198,
+    "bytes[5]": 140,
+    "bytes[6]": 184,
+    "bytes[7]": 64,
+    "bytes[8]": 103,
+    "bytes[9]": 58,
+    "bytes[10]": 90,
+    "bytes[11]": 21,
+    "bytes[12]": 134,
+    "bytes[13]": 232,
+    "bytes[14]": 192,
+    "bytes[15]": 45
+  },
+  "m_ClassName": "ScrollRectSelectableChild",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

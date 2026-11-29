@@ -1,0 +1,25 @@
+{
+  "m_Name": "LanguageData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 66,
+    "bytes[1]": 155,
+    "bytes[2]": 75,
+    "bytes[3]": 149,
+    "bytes[4]": 69,
+    "bytes[5]": 199,
+    "bytes[6]": 13,
+    "bytes[7]": 76,
+    "bytes[8]": 25,
+    "bytes[9]": 191,
+    "bytes[10]": 161,
+    "bytes[11]": 214,
+    "bytes[12]": 221,
+    "bytes[13]": 18,
+    "bytes[14]": 75,
+    "bytes[15]": 66
+  },
+  "m_ClassName": "LanguageData",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

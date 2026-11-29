@@ -1,0 +1,25 @@
+{
+  "m_Name": "RewiredStandaloneInputModule",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 182,
+    "bytes[1]": 89,
+    "bytes[2]": 250,
+    "bytes[3]": 71,
+    "bytes[4]": 56,
+    "bytes[5]": 166,
+    "bytes[6]": 14,
+    "bytes[7]": 38,
+    "bytes[8]": 154,
+    "bytes[9]": 18,
+    "bytes[10]": 243,
+    "bytes[11]": 98,
+    "bytes[12]": 160,
+    "bytes[13]": 101,
+    "bytes[14]": 199,
+    "bytes[15]": 159
+  },
+  "m_ClassName": "RewiredStandaloneInputModule",
+  "m_Namespace": "Rewired.Integration.UnityUI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

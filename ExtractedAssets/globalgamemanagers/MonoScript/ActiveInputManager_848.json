@@ -1,0 +1,25 @@
+{
+  "m_Name": "ActiveInputManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 4,
+    "bytes[1]": 189,
+    "bytes[2]": 212,
+    "bytes[3]": 177,
+    "bytes[4]": 193,
+    "bytes[5]": 74,
+    "bytes[6]": 147,
+    "bytes[7]": 108,
+    "bytes[8]": 200,
+    "bytes[9]": 120,
+    "bytes[10]": 194,
+    "bytes[11]": 59,
+    "bytes[12]": 196,
+    "bytes[13]": 209,
+    "bytes[14]": 147,
+    "bytes[15]": 238
+  },
+  "m_ClassName": "ActiveInputManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

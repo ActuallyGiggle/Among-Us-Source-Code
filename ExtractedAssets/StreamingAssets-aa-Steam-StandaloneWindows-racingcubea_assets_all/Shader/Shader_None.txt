@@ -1,0 +1,35 @@
+//////////////////////////////////////////
+//
+// NOTE: This is *not* a valid shader file
+//
+///////////////////////////////////////////
+Shader "Unlit/PlayerShader" {
+Properties {
+
+_MainTex ("Texture", 2D) = "white" { }
+
+_BackColor ("Shadow Color", Color) = (1,0,0,1)
+
+_BodyColor ("Body Color", Color) = (1,1,0,1)
+
+_VisorColor ("VisorColor", Color) = (0,1,1,1)
+
+_Outline ("Outline", Range(0, 1)) = 0.0
+
+_OutlineColor ("OutlineColor", Color) = (1,1,1,1)
+
+_Desaturate ("Desaturate", Range(0, 1)) = 0.0
+
+_MaskLayer ("Mask Layer", Float) = 1.0
+
+}
+SubShader {
+ Tags { "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+ Pass {
+  Tags { "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+ ZWrite Off
+ Cull Off
+  GpuProgramID 22699
+}
+}
+}

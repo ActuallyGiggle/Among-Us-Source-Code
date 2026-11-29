@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "erisBandageView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": -1157357701016387018
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 7694083269726861234
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": 4404927466410177574
+    },
+    "MatchPlayerColor": 0
+}

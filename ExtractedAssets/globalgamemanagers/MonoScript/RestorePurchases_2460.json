@@ -1,0 +1,25 @@
+{
+  "m_Name": "RestorePurchases",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 183,
+    "bytes[1]": 91,
+    "bytes[2]": 243,
+    "bytes[3]": 210,
+    "bytes[4]": 195,
+    "bytes[5]": 29,
+    "bytes[6]": 39,
+    "bytes[7]": 91,
+    "bytes[8]": 3,
+    "bytes[9]": 218,
+    "bytes[10]": 85,
+    "bytes[11]": 62,
+    "bytes[12]": 124,
+    "bytes[13]": 69,
+    "bytes[14]": 56,
+    "bytes[15]": 140
+  },
+  "m_ClassName": "RestorePurchases",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

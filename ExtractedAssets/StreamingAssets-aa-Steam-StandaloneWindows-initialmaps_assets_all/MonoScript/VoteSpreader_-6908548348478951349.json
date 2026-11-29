@@ -1,0 +1,25 @@
+{
+  "m_Name": "VoteSpreader",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 62,
+    "bytes[1]": 128,
+    "bytes[2]": 122,
+    "bytes[3]": 74,
+    "bytes[4]": 104,
+    "bytes[5]": 196,
+    "bytes[6]": 207,
+    "bytes[7]": 236,
+    "bytes[8]": 58,
+    "bytes[9]": 165,
+    "bytes[10]": 248,
+    "bytes[11]": 194,
+    "bytes[12]": 252,
+    "bytes[13]": 218,
+    "bytes[14]": 119,
+    "bytes[15]": 126
+  },
+  "m_ClassName": "VoteSpreader",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

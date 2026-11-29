@@ -1,0 +1,25 @@
+{
+  "m_Name": "OpenHyperlinks",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 241,
+    "bytes[1]": 140,
+    "bytes[2]": 65,
+    "bytes[3]": 126,
+    "bytes[4]": 10,
+    "bytes[5]": 202,
+    "bytes[6]": 3,
+    "bytes[7]": 229,
+    "bytes[8]": 129,
+    "bytes[9]": 193,
+    "bytes[10]": 120,
+    "bytes[11]": 83,
+    "bytes[12]": 106,
+    "bytes[13]": 144,
+    "bytes[14]": 52,
+    "bytes[15]": 243
+  },
+  "m_ClassName": "OpenHyperlinks",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

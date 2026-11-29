@@ -1,0 +1,25 @@
+{
+  "m_Name": "OnGUIHelper",
+  "m_ExecutionOrder": -31990,
+  "m_PropertiesHash": {
+    "bytes[0]": 230,
+    "bytes[1]": 189,
+    "bytes[2]": 10,
+    "bytes[3]": 46,
+    "bytes[4]": 181,
+    "bytes[5]": 179,
+    "bytes[6]": 109,
+    "bytes[7]": 87,
+    "bytes[8]": 248,
+    "bytes[9]": 198,
+    "bytes[10]": 234,
+    "bytes[11]": 217,
+    "bytes[12]": 87,
+    "bytes[13]": 155,
+    "bytes[14]": 227,
+    "bytes[15]": 210
+  },
+  "m_ClassName": "OnGUIHelper",
+  "m_Namespace": "Rewired.Internal",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

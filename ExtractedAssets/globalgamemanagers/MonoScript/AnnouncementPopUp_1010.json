@@ -1,0 +1,25 @@
+{
+  "m_Name": "AnnouncementPopUp",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 222,
+    "bytes[1]": 62,
+    "bytes[2]": 186,
+    "bytes[3]": 190,
+    "bytes[4]": 107,
+    "bytes[5]": 188,
+    "bytes[6]": 57,
+    "bytes[7]": 214,
+    "bytes[8]": 254,
+    "bytes[9]": 201,
+    "bytes[10]": 236,
+    "bytes[11]": 83,
+    "bytes[12]": 214,
+    "bytes[13]": 154,
+    "bytes[14]": 92,
+    "bytes[15]": 39
+  },
+  "m_ClassName": "AnnouncementPopUp",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "SortGameObject",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 175,
+    "bytes[1]": 147,
+    "bytes[2]": 184,
+    "bytes[3]": 39,
+    "bytes[4]": 89,
+    "bytes[5]": 107,
+    "bytes[6]": 0,
+    "bytes[7]": 8,
+    "bytes[8]": 63,
+    "bytes[9]": 99,
+    "bytes[10]": 39,
+    "bytes[11]": 219,
+    "bytes[12]": 104,
+    "bytes[13]": 34,
+    "bytes[14]": 161,
+    "bytes[15]": 212
+  },
+  "m_ClassName": "SortGameObject",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

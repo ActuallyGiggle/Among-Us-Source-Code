@@ -1,0 +1,25 @@
+{
+  "m_Name": "FreeChatInputField",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 158,
+    "bytes[1]": 139,
+    "bytes[2]": 82,
+    "bytes[3]": 45,
+    "bytes[4]": 244,
+    "bytes[5]": 187,
+    "bytes[6]": 6,
+    "bytes[7]": 78,
+    "bytes[8]": 242,
+    "bytes[9]": 213,
+    "bytes[10]": 116,
+    "bytes[11]": 170,
+    "bytes[12]": 147,
+    "bytes[13]": 132,
+    "bytes[14]": 64,
+    "bytes[15]": 254
+  },
+  "m_ClassName": "FreeChatInputField",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

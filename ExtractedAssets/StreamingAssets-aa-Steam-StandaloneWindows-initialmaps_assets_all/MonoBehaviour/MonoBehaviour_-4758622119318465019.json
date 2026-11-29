@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5309870825666509812
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2643377781779895765
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "actualSignal": {
+    "m_FileID": 0,
+    "m_PathID": -3081231040359397387
+  },
+  "dial": {
+    "m_FileID": 0,
+    "m_PathID": -5083293643556414243
+  },
+  "redLight": {
+    "m_FileID": 0,
+    "m_PathID": -903822973739510980
+  },
+  "greenLight": {
+    "m_FileID": 0,
+    "m_PathID": 7627879716094304853
+  },
+  "Tolerance": 0.17499999701976776,
+  "targetAngle": 70.6500015258789,
+  "finished": 0,
+  "StaticSound": {
+    "m_FileID": 0,
+    "m_PathID": 4207253188155192518
+  },
+  "RadioSound": {
+    "m_FileID": 0,
+    "m_PathID": -6421175049462089137
+  }
+}

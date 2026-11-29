@@ -1,0 +1,25 @@
+{
+  "m_Name": "CurrencyEarned",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 70,
+    "bytes[1]": 75,
+    "bytes[2]": 186,
+    "bytes[3]": 31,
+    "bytes[4]": 86,
+    "bytes[5]": 48,
+    "bytes[6]": 219,
+    "bytes[7]": 191,
+    "bytes[8]": 238,
+    "bytes[9]": 107,
+    "bytes[10]": 145,
+    "bytes[11]": 40,
+    "bytes[12]": 100,
+    "bytes[13]": 181,
+    "bytes[14]": 18,
+    "bytes[15]": 150
+  },
+  "m_ClassName": "CurrencyEarned",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

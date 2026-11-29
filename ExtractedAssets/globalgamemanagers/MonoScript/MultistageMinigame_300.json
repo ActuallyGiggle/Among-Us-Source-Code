@@ -1,0 +1,25 @@
+{
+  "m_Name": "MultistageMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 206,
+    "bytes[1]": 197,
+    "bytes[2]": 251,
+    "bytes[3]": 37,
+    "bytes[4]": 139,
+    "bytes[5]": 3,
+    "bytes[6]": 130,
+    "bytes[7]": 107,
+    "bytes[8]": 146,
+    "bytes[9]": 253,
+    "bytes[10]": 242,
+    "bytes[11]": 122,
+    "bytes[12]": 38,
+    "bytes[13]": 94,
+    "bytes[14]": 127,
+    "bytes[15]": 43
+  },
+  "m_ClassName": "MultistageMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

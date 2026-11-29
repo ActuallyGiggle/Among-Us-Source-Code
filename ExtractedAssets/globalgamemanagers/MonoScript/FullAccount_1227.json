@@ -1,0 +1,25 @@
+{
+  "m_Name": "FullAccount",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 95,
+    "bytes[1]": 85,
+    "bytes[2]": 110,
+    "bytes[3]": 142,
+    "bytes[4]": 211,
+    "bytes[5]": 107,
+    "bytes[6]": 232,
+    "bytes[7]": 164,
+    "bytes[8]": 81,
+    "bytes[9]": 158,
+    "bytes[10]": 253,
+    "bytes[11]": 244,
+    "bytes[12]": 104,
+    "bytes[13]": 111,
+    "bytes[14]": 51,
+    "bytes[15]": 133
+  },
+  "m_ClassName": "FullAccount",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

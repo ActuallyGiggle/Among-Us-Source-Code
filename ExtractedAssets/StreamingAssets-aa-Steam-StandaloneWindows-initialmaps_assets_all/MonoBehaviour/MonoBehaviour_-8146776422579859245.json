@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4141924033490479932
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6572507273477008327
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "CaseImage": {
+    "m_FileID": 0,
+    "m_PathID": -9113131961198967422
+  },
+  "statusText": {
+    "m_FileID": 0,
+    "m_PathID": 6429127846499809640
+  },
+  "Buttons": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7845637169192248880
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8284487666906017193
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7985165777681224389
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5093531860487620853
+    }
+  ],
+  "BadAnim": {
+    "m_FileID": 0,
+    "m_PathID": 2116698239872386895
+  },
+  "ButtonSound": {
+    "m_FileID": 0,
+    "m_PathID": -2152563835984415216
+  }
+}

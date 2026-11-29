@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeconControl",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 102,
+    "bytes[1]": 93,
+    "bytes[2]": 174,
+    "bytes[3]": 113,
+    "bytes[4]": 14,
+    "bytes[5]": 23,
+    "bytes[6]": 158,
+    "bytes[7]": 112,
+    "bytes[8]": 254,
+    "bytes[9]": 138,
+    "bytes[10]": 194,
+    "bytes[11]": 136,
+    "bytes[12]": 229,
+    "bytes[13]": 247,
+    "bytes[14]": 164,
+    "bytes[15]": 109
+  },
+  "m_ClassName": "DeconControl",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

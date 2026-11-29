@@ -1,0 +1,25 @@
+{
+  "m_Name": "TimerTextTMP",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 10,
+    "bytes[1]": 179,
+    "bytes[2]": 17,
+    "bytes[3]": 234,
+    "bytes[4]": 86,
+    "bytes[5]": 156,
+    "bytes[6]": 112,
+    "bytes[7]": 9,
+    "bytes[8]": 88,
+    "bytes[9]": 99,
+    "bytes[10]": 18,
+    "bytes[11]": 135,
+    "bytes[12]": 69,
+    "bytes[13]": 51,
+    "bytes[14]": 17,
+    "bytes[15]": 175
+  },
+  "m_ClassName": "TimerTextTMP",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

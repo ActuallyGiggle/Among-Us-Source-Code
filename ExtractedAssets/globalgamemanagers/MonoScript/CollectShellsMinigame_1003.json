@@ -1,0 +1,25 @@
+{
+  "m_Name": "CollectShellsMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 202,
+    "bytes[1]": 177,
+    "bytes[2]": 61,
+    "bytes[3]": 154,
+    "bytes[4]": 39,
+    "bytes[5]": 209,
+    "bytes[6]": 60,
+    "bytes[7]": 32,
+    "bytes[8]": 155,
+    "bytes[9]": 15,
+    "bytes[10]": 86,
+    "bytes[11]": 16,
+    "bytes[12]": 148,
+    "bytes[13]": 44,
+    "bytes[14]": 140,
+    "bytes[15]": 255
+  },
+  "m_ClassName": "CollectShellsMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

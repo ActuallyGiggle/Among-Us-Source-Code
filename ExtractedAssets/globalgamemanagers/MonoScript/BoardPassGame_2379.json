@@ -1,0 +1,25 @@
+{
+  "m_Name": "BoardPassGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 173,
+    "bytes[1]": 159,
+    "bytes[2]": 144,
+    "bytes[3]": 87,
+    "bytes[4]": 92,
+    "bytes[5]": 245,
+    "bytes[6]": 122,
+    "bytes[7]": 120,
+    "bytes[8]": 219,
+    "bytes[9]": 95,
+    "bytes[10]": 96,
+    "bytes[11]": 163,
+    "bytes[12]": 184,
+    "bytes[13]": 169,
+    "bytes[14]": 107,
+    "bytes[15]": 39
+  },
+  "m_ClassName": "BoardPassGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

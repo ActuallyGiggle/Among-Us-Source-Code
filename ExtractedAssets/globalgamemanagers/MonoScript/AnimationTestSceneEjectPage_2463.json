@@ -1,0 +1,25 @@
+{
+  "m_Name": "AnimationTestSceneEjectPage",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 250,
+    "bytes[1]": 76,
+    "bytes[2]": 25,
+    "bytes[3]": 105,
+    "bytes[4]": 51,
+    "bytes[5]": 164,
+    "bytes[6]": 188,
+    "bytes[7]": 235,
+    "bytes[8]": 89,
+    "bytes[9]": 167,
+    "bytes[10]": 238,
+    "bytes[11]": 184,
+    "bytes[12]": 29,
+    "bytes[13]": 90,
+    "bytes[14]": 157,
+    "bytes[15]": 32
+  },
+  "m_ClassName": "AnimationTestSceneEjectPage",
+  "m_Namespace": "AmongUs.AnimationTestScene",
+  "m_AssemblyName": "Assembly-CSharp"
+}

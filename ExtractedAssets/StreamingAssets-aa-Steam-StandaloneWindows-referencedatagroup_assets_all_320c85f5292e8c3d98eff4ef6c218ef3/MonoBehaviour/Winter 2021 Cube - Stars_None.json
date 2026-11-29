@@ -1,0 +1,38 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Winter 2021 Cube - Stars",
+    "ids": [
+        "hat_w21_gingerbread",
+        "hat_w21_holly",
+        "hat_w21_krampus",
+        "hat_w21_log",
+        "hat_w21_mistletoe",
+        "hat_w21_mittens",
+        "hat_w21_nutcracker",
+        "hat_w21_pinecone",
+        "hat_w21_snowflake",
+        "hat_w21_snowman",
+        "hat_w21_winterpuff",
+        "nameplate_w21_fireplace",
+        "nameplate_w21_snow",
+        "nameplate_w21_tree",
+        "skin_w21_deer",
+        "skin_w21_elf",
+        "skin_w21_msclaus",
+        "skin_w21_nutcracker",
+        "skin_w21_santa",
+        "skin_w21_snowmate",
+        "visor_w21_carrot",
+        "visor_w21_nutstache",
+        "visor_w21_santabeard"
+    ],
+    "date": "2021-12-25"
+}

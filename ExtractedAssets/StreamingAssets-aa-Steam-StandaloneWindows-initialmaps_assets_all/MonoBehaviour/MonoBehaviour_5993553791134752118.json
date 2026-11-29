@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2433917013106358537
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5305224012256721408
+  },
+  "m_Name": "",
+  "CustomPosition": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -50.0
+  },
+  "HostOnly": 0,
+  "MenuPrefab": {
+    "m_FileID": 0,
+    "m_PathID": -8134272821683805533
+  },
+  "Outline": {
+    "m_FileID": 0,
+    "m_PathID": -2831705659594086950
+  },
+  "CustomUseIcon": 40
+}

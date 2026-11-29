@@ -1,0 +1,32 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2096421296996844580
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -120040257048994215
+  },
+  "m_Name": "",
+  "Highlit": {
+    "m_FileID": 0,
+    "m_PathID": -5508158418944810397
+  },
+  "Inserted": {
+    "m_FileID": 0,
+    "m_PathID": 520258998259640644
+  },
+  "Finished": {
+    "m_FileID": 0,
+    "m_PathID": 2498690255556096942
+  },
+  "Image": {
+    "m_FileID": 0,
+    "m_PathID": -4964388969033350115
+  },
+  "Hitbox": {
+    "m_FileID": 0,
+    "m_PathID": 3309386119839342960
+  }
+}

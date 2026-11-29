@@ -1,0 +1,49 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8373060711311123650
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6551440485246543557
+  },
+  "m_Name": "",
+  "CloudImages": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5615972508248599598
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4440054710972976795
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6307965309037522001
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9043129737947164053
+    }
+  ],
+  "NumClouds": 500,
+  "Length": 7.0,
+  "Width": 2.0,
+  "Direction": {
+    "x": -0.75,
+    "y": 0.0
+  },
+  "Rates": {
+    "min": 0.15000000596046448,
+    "max": 0.20000000298023224
+  },
+  "Sizes": {
+    "min": 0.75,
+    "max": 1.0
+  },
+  "Depth": 1,
+  "MaxDepth": 13.800000190734863,
+  "ParallaxOffset": 1.0,
+  "ParallaxStrength": 0.5
+}

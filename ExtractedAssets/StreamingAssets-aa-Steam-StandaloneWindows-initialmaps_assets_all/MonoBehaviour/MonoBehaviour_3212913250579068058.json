@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8433254554450189721
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -384986592145081556
+  },
+  "m_Name": "",
+  "Target": {
+    "m_FileID": 0,
+    "m_PathID": -1909086329891234030
+  },
+  "ScrollSpeed": 1.0,
+  "PauseTime": 1.0,
+  "AreaWidth": 3.799999952316284,
+  "IgnoreTextChanges": 0
+}

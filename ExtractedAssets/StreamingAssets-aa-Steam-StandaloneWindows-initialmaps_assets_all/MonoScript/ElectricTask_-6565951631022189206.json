@@ -1,0 +1,25 @@
+{
+  "m_Name": "ElectricTask",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 7,
+    "bytes[1]": 100,
+    "bytes[2]": 142,
+    "bytes[3]": 92,
+    "bytes[4]": 106,
+    "bytes[5]": 58,
+    "bytes[6]": 220,
+    "bytes[7]": 242,
+    "bytes[8]": 105,
+    "bytes[9]": 201,
+    "bytes[10]": 33,
+    "bytes[11]": 0,
+    "bytes[12]": 35,
+    "bytes[13]": 154,
+    "bytes[14]": 238,
+    "bytes[15]": 7
+  },
+  "m_ClassName": "ElectricTask",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

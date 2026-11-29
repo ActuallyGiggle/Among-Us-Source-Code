@@ -1,0 +1,25 @@
+{
+  "m_Name": "UnityUIGlyphOrText",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 237,
+    "bytes[1]": 193,
+    "bytes[2]": 182,
+    "bytes[3]": 104,
+    "bytes[4]": 49,
+    "bytes[5]": 240,
+    "bytes[6]": 96,
+    "bytes[7]": 246,
+    "bytes[8]": 243,
+    "bytes[9]": 92,
+    "bytes[10]": 136,
+    "bytes[11]": 237,
+    "bytes[12]": 129,
+    "bytes[13]": 224,
+    "bytes[14]": 141,
+    "bytes[15]": 168
+  },
+  "m_ClassName": "UnityUIGlyphOrText",
+  "m_Namespace": "Rewired.Glyphs.UnityUI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "DualShock4SpecialFeaturesExample",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 115,
+    "bytes[1]": 187,
+    "bytes[2]": 46,
+    "bytes[3]": 92,
+    "bytes[4]": 203,
+    "bytes[5]": 158,
+    "bytes[6]": 177,
+    "bytes[7]": 71,
+    "bytes[8]": 23,
+    "bytes[9]": 59,
+    "bytes[10]": 214,
+    "bytes[11]": 88,
+    "bytes[12]": 119,
+    "bytes[13]": 5,
+    "bytes[14]": 173,
+    "bytes[15]": 95
+  },
+  "m_ClassName": "DualShock4SpecialFeaturesExample",
+  "m_Namespace": "Rewired.Demos",
+  "m_AssemblyName": "Assembly-CSharp"
+}

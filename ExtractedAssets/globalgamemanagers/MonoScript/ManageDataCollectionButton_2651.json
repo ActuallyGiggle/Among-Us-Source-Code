@@ -1,0 +1,25 @@
+{
+  "m_Name": "ManageDataCollectionButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 161,
+    "bytes[1]": 107,
+    "bytes[2]": 109,
+    "bytes[3]": 76,
+    "bytes[4]": 110,
+    "bytes[5]": 242,
+    "bytes[6]": 155,
+    "bytes[7]": 75,
+    "bytes[8]": 155,
+    "bytes[9]": 159,
+    "bytes[10]": 70,
+    "bytes[11]": 176,
+    "bytes[12]": 124,
+    "bytes[13]": 228,
+    "bytes[14]": 63,
+    "bytes[15]": 110
+  },
+  "m_ClassName": "ManageDataCollectionButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

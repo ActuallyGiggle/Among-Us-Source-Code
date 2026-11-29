@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5606129512289253059
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4654405596332638669
+  },
+  "m_Name": "",
+  "Hitbox": {
+    "m_FileID": 0,
+    "m_PathID": -3943995378225850836
+  },
+  "GrabSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "DropSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ToppingType": 6,
+  "Offset": 0.0
+}

@@ -1,0 +1,18 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -2700075428080540893
+    },
+    "m_Name": "vis_D2CGoggles_unlockable",
+    "quality": 3,
+    "unlockableCosmetic": {
+        "m_FileID": 0,
+        "m_PathID": -6049448622042204979
+    },
+    "cost": 75
+}

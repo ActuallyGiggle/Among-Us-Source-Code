@@ -1,0 +1,25 @@
+{
+  "m_Name": "PetData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 38,
+    "bytes[1]": 213,
+    "bytes[2]": 23,
+    "bytes[3]": 190,
+    "bytes[4]": 126,
+    "bytes[5]": 77,
+    "bytes[6]": 191,
+    "bytes[7]": 0,
+    "bytes[8]": 184,
+    "bytes[9]": 208,
+    "bytes[10]": 134,
+    "bytes[11]": 77,
+    "bytes[12]": 61,
+    "bytes[13]": 202,
+    "bytes[14]": 245,
+    "bytes[15]": 103
+  },
+  "m_ClassName": "PetData",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

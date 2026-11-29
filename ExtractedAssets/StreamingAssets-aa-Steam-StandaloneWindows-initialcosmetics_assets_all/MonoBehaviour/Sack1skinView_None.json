@@ -1,0 +1,116 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 8531578825728089891
+    },
+    "m_Name": "Sack1skinView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 5655748170539164919
+    },
+    "EjectFrame": {
+        "m_FileID": 0,
+        "m_PathID": -5148224017995590234
+    },
+    "RelatedHat": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "RelatedVisor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0,
+    "IdleAnim": {
+        "m_FileID": 0,
+        "m_PathID": 8505376948598498976
+    },
+    "IdleLeftAnim": {
+        "m_FileID": 0,
+        "m_PathID": -80392488418811873
+    },
+    "RunAnim": {
+        "m_FileID": 0,
+        "m_PathID": 5062660079243704396
+    },
+    "RunLeftAnim": {
+        "m_FileID": 0,
+        "m_PathID": 2030985617863046696
+    },
+    "EnterVentAnim": {
+        "m_FileID": 0,
+        "m_PathID": 4591187961122703684
+    },
+    "ExitVentAnim": {
+        "m_FileID": 0,
+        "m_PathID": 3125148315390959218
+    },
+    "EnterLeftVentAnim": {
+        "m_FileID": 0,
+        "m_PathID": 7718536267347660035
+    },
+    "ExitLeftVentAnim": {
+        "m_FileID": 0,
+        "m_PathID": -5021314027564493459
+    },
+    "ClimbAnim": {
+        "m_FileID": 0,
+        "m_PathID": 2200463367296697013
+    },
+    "ClimbDownAnim": {
+        "m_FileID": 0,
+        "m_PathID": 6019395318272901153
+    },
+    "SpawnAnim": {
+        "m_FileID": 0,
+        "m_PathID": 3510446346980830762
+    },
+    "SpawnLeftAnim": {
+        "m_FileID": 0,
+        "m_PathID": 3725669599707638751
+    },
+    "KillTongueImpostor": {
+        "m_FileID": 0,
+        "m_PathID": 597143226005064111
+    },
+    "KillTongueVictim": {
+        "m_FileID": 0,
+        "m_PathID": 4210611055024701043
+    },
+    "KillShootImpostor": {
+        "m_FileID": 0,
+        "m_PathID": 6853469249353977615
+    },
+    "KillShootVictim": {
+        "m_FileID": 0,
+        "m_PathID": 8661535922443171333
+    },
+    "KillNeckImpostor": {
+        "m_FileID": 0,
+        "m_PathID": -3843189587201292452
+    },
+    "KillNeckVictim": {
+        "m_FileID": 0,
+        "m_PathID": 5819726965609702670
+    },
+    "KillStabImpostor": {
+        "m_FileID": 0,
+        "m_PathID": 2616911844001687046
+    },
+    "KillStabVictim": {
+        "m_FileID": 0,
+        "m_PathID": -4908779342279576218
+    },
+    "KillRHMVictim": {
+        "m_FileID": 0,
+        "m_PathID": 7329128631492140251
+    },
+    "CustomKillAnimID": 0,
+    "VisorID_KillAnim": "",
+    "HatID_KillAnim": ""
+}

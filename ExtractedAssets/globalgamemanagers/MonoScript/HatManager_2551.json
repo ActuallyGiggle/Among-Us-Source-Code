@@ -1,0 +1,25 @@
+{
+  "m_Name": "HatManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 4,
+    "bytes[1]": 209,
+    "bytes[2]": 138,
+    "bytes[3]": 22,
+    "bytes[4]": 170,
+    "bytes[5]": 87,
+    "bytes[6]": 205,
+    "bytes[7]": 92,
+    "bytes[8]": 120,
+    "bytes[9]": 150,
+    "bytes[10]": 226,
+    "bytes[11]": 38,
+    "bytes[12]": 100,
+    "bytes[13]": 231,
+    "bytes[14]": 255,
+    "bytes[15]": 208
+  },
+  "m_ClassName": "HatManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

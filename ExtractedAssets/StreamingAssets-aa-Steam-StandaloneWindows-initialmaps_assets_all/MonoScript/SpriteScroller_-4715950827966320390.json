@@ -1,0 +1,25 @@
+{
+  "m_Name": "SpriteScroller",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 118,
+    "bytes[1]": 140,
+    "bytes[2]": 60,
+    "bytes[3]": 81,
+    "bytes[4]": 3,
+    "bytes[5]": 12,
+    "bytes[6]": 180,
+    "bytes[7]": 182,
+    "bytes[8]": 244,
+    "bytes[9]": 157,
+    "bytes[10]": 13,
+    "bytes[11]": 12,
+    "bytes[12]": 197,
+    "bytes[13]": 174,
+    "bytes[14]": 127,
+    "bytes[15]": 101
+  },
+  "m_ClassName": "SpriteScroller",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

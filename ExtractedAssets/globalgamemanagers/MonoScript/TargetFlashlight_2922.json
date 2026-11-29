@@ -1,0 +1,25 @@
+{
+  "m_Name": "TargetFlashlight",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 6,
+    "bytes[1]": 157,
+    "bytes[2]": 66,
+    "bytes[3]": 246,
+    "bytes[4]": 224,
+    "bytes[5]": 128,
+    "bytes[6]": 194,
+    "bytes[7]": 45,
+    "bytes[8]": 93,
+    "bytes[9]": 133,
+    "bytes[10]": 83,
+    "bytes[11]": 139,
+    "bytes[12]": 150,
+    "bytes[13]": 196,
+    "bytes[14]": 247,
+    "bytes[15]": 147
+  },
+  "m_ClassName": "TargetFlashlight",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,73 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 429669160425642230
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6073905342157641668
+  },
+  "m_Name": "",
+  "Button": {
+    "m_FileID": 0,
+    "m_PathID": -6389794538262113852
+  },
+  "MapIcon": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2526626468836314162
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4266709343405917046
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 505256529974376687
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7076240262673688170
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8178523438081038295
+    }
+  ],
+  "allSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5623601904668810855
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1345418511686281823
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7668433487283353944
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2189290332891581376
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3203965106298911224
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4144364337458316472
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 505256529974376687
+    }
+  ],
+  "boxCollider": {
+    "m_FileID": 0,
+    "m_PathID": -5132210213188999758
+  },
+  "MapID": -1
+}

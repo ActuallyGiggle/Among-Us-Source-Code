@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "EdgeworthHatView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -7521385835669929256
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 3469705088400535599
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 88646589991648276
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 7234978858735585184
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -5742248457189337624
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": -1037049553446113351
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

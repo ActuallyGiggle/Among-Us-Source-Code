@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 784456856049889669
+  },
+  "m_Name": "DirtFootsteps",
+  "Clips": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 6212812252850299312
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6984085990361390336
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2245213519632847019
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6825143647276854189
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 235117180117709797
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4074444445421289944
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1706467043491507775
+    }
+  ]
+}

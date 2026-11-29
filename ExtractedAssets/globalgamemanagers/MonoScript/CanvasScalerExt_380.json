@@ -1,0 +1,25 @@
+{
+  "m_Name": "CanvasScalerExt",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 90,
+    "bytes[1]": 217,
+    "bytes[2]": 26,
+    "bytes[3]": 12,
+    "bytes[4]": 4,
+    "bytes[5]": 9,
+    "bytes[6]": 14,
+    "bytes[7]": 159,
+    "bytes[8]": 25,
+    "bytes[9]": 12,
+    "bytes[10]": 250,
+    "bytes[11]": 129,
+    "bytes[12]": 140,
+    "bytes[13]": 40,
+    "bytes[14]": 236,
+    "bytes[15]": 236
+  },
+  "m_ClassName": "CanvasScalerExt",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

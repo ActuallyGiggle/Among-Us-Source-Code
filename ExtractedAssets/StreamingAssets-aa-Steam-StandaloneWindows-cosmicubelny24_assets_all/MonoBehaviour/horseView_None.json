@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "horseView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": 3579741113795950427
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": 4817107625873260494
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": -3673032492749014694
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": -705473770101384839
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": -7097349474198769345
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 1
+}

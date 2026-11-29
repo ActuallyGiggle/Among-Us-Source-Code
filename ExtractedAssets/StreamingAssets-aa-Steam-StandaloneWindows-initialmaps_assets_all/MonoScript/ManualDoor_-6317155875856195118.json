@@ -1,0 +1,25 @@
+{
+  "m_Name": "ManualDoor",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 65,
+    "bytes[1]": 206,
+    "bytes[2]": 156,
+    "bytes[3]": 100,
+    "bytes[4]": 2,
+    "bytes[5]": 174,
+    "bytes[6]": 147,
+    "bytes[7]": 85,
+    "bytes[8]": 94,
+    "bytes[9]": 178,
+    "bytes[10]": 243,
+    "bytes[11]": 114,
+    "bytes[12]": 136,
+    "bytes[13]": 125,
+    "bytes[14]": 125,
+    "bytes[15]": 138
+  },
+  "m_ClassName": "ManualDoor",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

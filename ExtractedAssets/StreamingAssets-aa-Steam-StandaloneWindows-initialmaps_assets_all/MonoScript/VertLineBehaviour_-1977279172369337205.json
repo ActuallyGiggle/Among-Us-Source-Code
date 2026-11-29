@@ -1,0 +1,25 @@
+{
+  "m_Name": "VertLineBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 8,
+    "bytes[1]": 134,
+    "bytes[2]": 10,
+    "bytes[3]": 7,
+    "bytes[4]": 46,
+    "bytes[5]": 134,
+    "bytes[6]": 0,
+    "bytes[7]": 160,
+    "bytes[8]": 205,
+    "bytes[9]": 62,
+    "bytes[10]": 187,
+    "bytes[11]": 56,
+    "bytes[12]": 95,
+    "bytes[13]": 188,
+    "bytes[14]": 199,
+    "bytes[15]": 223
+  },
+  "m_ClassName": "VertLineBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

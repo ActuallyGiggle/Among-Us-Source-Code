@@ -1,0 +1,26 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 7049934692477613338
+    },
+    "m_Name": "Star Bundle 110",
+    "epicId": "4186cd307edc4f55810e6a64404c220a",
+    "productId": "star_bundle_110",
+    "SteamAppId": "4",
+    "SteamPrice": "",
+    "price": 9.989999771118164,
+    "starAmount": 110,
+    "StoreImage": {
+        "m_FileID": 0,
+        "m_PathID": 3981468717804877746
+    },
+    "StoreBackImage": {
+        "m_FileID": 0,
+        "m_PathID": -189325105017317740
+    }
+}

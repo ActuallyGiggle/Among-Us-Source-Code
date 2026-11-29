@@ -1,0 +1,93 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8804735320441897467
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7042443012667026915
+  },
+  "m_Name": "",
+  "Buttons": {
+    "m_FileID": 0,
+    "m_PathID": -7472483528548790084
+  },
+  "ConfirmButton": {
+    "m_FileID": 0,
+    "m_PathID": 1044658543335776376
+  },
+  "CancelButton": {
+    "m_FileID": 0,
+    "m_PathID": 7341103134424860782
+  },
+  "PlayerButton": {
+    "m_FileID": 0,
+    "m_PathID": -6828932287845901817
+  },
+  "Background": {
+    "m_FileID": 0,
+    "m_PathID": -2997111161059540894
+  },
+  "MaskArea": {
+    "m_FileID": 0,
+    "m_PathID": 8291458122943583476
+  },
+  "Flag": {
+    "m_FileID": 0,
+    "m_PathID": -1800311044321410870
+  },
+  "Megaphone": {
+    "m_FileID": 0,
+    "m_PathID": 8174795702392908387
+  },
+  "Overlay": {
+    "m_FileID": 0,
+    "m_PathID": -6794195751173450149
+  },
+  "XMark": {
+    "m_FileID": 0,
+    "m_PathID": 2595514457135457441
+  },
+  "ThumbsDown": {
+    "m_FileID": 0,
+    "m_PathID": -1570192439695387568
+  },
+  "HighlightedFX": {
+    "m_FileID": 0,
+    "m_PathID": 4562909529283796026
+  },
+  "NameText": {
+    "m_FileID": 0,
+    "m_PathID": 456466874097189026
+  },
+  "LevelNumberText": {
+    "m_FileID": 0,
+    "m_PathID": -7212528475804317524
+  },
+  "ColorBlindName": {
+    "m_FileID": 0,
+    "m_PathID": 2728038125276383266
+  },
+  "AnimateButtonsFromLeft": 0,
+  "PlayerIcon": {
+    "m_FileID": 0,
+    "m_PathID": -662601378817879645
+  },
+  "JudgeOverruleButton": {
+    "m_FileID": 0,
+    "m_PathID": -2364372433102032879
+  },
+  "JudgeOverruleButtonCommsDisable": {
+    "m_FileID": 0,
+    "m_PathID": -679058878358530442
+  },
+  "JudgeUsedLabel": {
+    "m_FileID": 0,
+    "m_PathID": 8486697464826106169
+  },
+  "JudgeHandMaterial": {
+    "m_FileID": 0,
+    "m_PathID": 8416222293980097662
+  }
+}

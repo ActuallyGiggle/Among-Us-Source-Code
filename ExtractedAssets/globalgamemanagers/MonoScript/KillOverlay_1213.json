@@ -1,0 +1,25 @@
+{
+  "m_Name": "KillOverlay",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 205,
+    "bytes[1]": 107,
+    "bytes[2]": 183,
+    "bytes[3]": 234,
+    "bytes[4]": 186,
+    "bytes[5]": 254,
+    "bytes[6]": 246,
+    "bytes[7]": 155,
+    "bytes[8]": 190,
+    "bytes[9]": 24,
+    "bytes[10]": 55,
+    "bytes[11]": 249,
+    "bytes[12]": 83,
+    "bytes[13]": 83,
+    "bytes[14]": 232,
+    "bytes[15]": 225
+  },
+  "m_ClassName": "KillOverlay",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

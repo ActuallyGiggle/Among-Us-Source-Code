@@ -1,0 +1,255 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -934515704532273169
+    },
+    "m_Name": "_Cube_Polus",
+    "StoreImageRef": {
+        "m_AssetGUID": "a4f084439dcf449f9a3a6098fa9f6f27",
+        "m_SubObjectName": "cosmicube_Polus",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "CosmicubePrefabRef": {
+        "m_AssetGUID": "e625970058851ec44a679105687caaa9",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "podIconRef": {
+        "m_AssetGUID": "37af0a29458fe4c14b253dc6fd99a0b5",
+        "m_SubObjectName": "UI_Currency_Polus",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "DateCreated": "",
+    "allUnlockables": [
+        {
+            "m_FileID": 0,
+            "m_PathID": -3536599640484346962
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -9049604490357666863
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5560586351013073929
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6544519782748832434
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 891281348328776226
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4434248963245767469
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5765173178658993356
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4248406787572187954
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1454215470111440959
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1926818684224306924
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 578718707241599615
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -225240017930741657
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5346543920785753986
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1479217308707197706
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -83526882471752518
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6762453454015255436
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5403695794269279125
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4650555919312376400
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -214732602390215886
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -781576548866304799
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2450411496091122384
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7668382506404109358
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8184156662840530474
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1373543180189004042
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4154283894531756159
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8588941458229085361
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1094185616505851199
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2102934751129638468
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2321193146467009147
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8346522840378229105
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4836141671935863573
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3303590112766570621
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7391519309722971237
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7098426645332832490
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7230276800541192242
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4590820441179521604
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1230076650637031389
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8215260966898592079
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7393867534639693389
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4629666756555873768
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5660376921594706587
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8748538621208970483
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8801770872135211734
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -483576020619995836
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2850590952479956950
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4985111751696672943
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3337722760420604820
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1751507165423383834
+        }
+    ],
+    "starCost": 0,
+    "beanCost": 3000,
+    "Order": 0,
+    "Free": 0,
+    "NotInStore": 0,
+    "XRange": {
+        "min": -1.0,
+        "max": 1.0
+    },
+    "YRange": {
+        "min": -0.800000011920929,
+        "max": 0.800000011920929
+    },
+    "podId": "polus",
+    "productId": "cube_polus",
+    "cosmicubeName": "Polus",
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "epicId": ""
+}

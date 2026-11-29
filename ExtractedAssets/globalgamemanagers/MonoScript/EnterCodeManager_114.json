@@ -1,0 +1,25 @@
+{
+  "m_Name": "EnterCodeManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 82,
+    "bytes[1]": 7,
+    "bytes[2]": 162,
+    "bytes[3]": 247,
+    "bytes[4]": 124,
+    "bytes[5]": 35,
+    "bytes[6]": 3,
+    "bytes[7]": 210,
+    "bytes[8]": 204,
+    "bytes[9]": 111,
+    "bytes[10]": 94,
+    "bytes[11]": 174,
+    "bytes[12]": 166,
+    "bytes[13]": 244,
+    "bytes[14]": 82,
+    "bytes[15]": 82
+  },
+  "m_ClassName": "EnterCodeManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

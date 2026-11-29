@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 784456856049889669
+  },
+  "m_Name": "GrassFootsteps",
+  "Clips": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7197746680930831312
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8210750092641058241
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1591938367474213957
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3828470488511017984
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -370321891940351554
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8605100994645383864
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8868437651961502439
+    }
+  ]
+}

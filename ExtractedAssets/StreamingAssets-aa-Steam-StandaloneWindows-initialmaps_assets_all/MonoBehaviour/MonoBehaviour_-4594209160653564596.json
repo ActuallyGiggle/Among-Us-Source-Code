@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5641195620071997074
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3277009179813262470
+  },
+  "m_Name": "",
+  "scrollOffset": 0.0,
+  "wantedValue": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cursorEnabled": 0,
+  "killScroll": 0,
+  "onePage": 0
+}

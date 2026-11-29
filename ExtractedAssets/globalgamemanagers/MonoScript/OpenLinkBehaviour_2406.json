@@ -1,0 +1,25 @@
+{
+  "m_Name": "OpenLinkBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 3,
+    "bytes[1]": 31,
+    "bytes[2]": 91,
+    "bytes[3]": 60,
+    "bytes[4]": 214,
+    "bytes[5]": 167,
+    "bytes[6]": 164,
+    "bytes[7]": 77,
+    "bytes[8]": 72,
+    "bytes[9]": 237,
+    "bytes[10]": 5,
+    "bytes[11]": 143,
+    "bytes[12]": 77,
+    "bytes[13]": 21,
+    "bytes[14]": 10,
+    "bytes[15]": 80
+  },
+  "m_ClassName": "OpenLinkBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp-firstpass"
+}

@@ -1,0 +1,65 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3215673190810422238
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1726566478123783400
+  },
+  "m_Name": "",
+  "data": {
+    "m_FileID": 1,
+    "m_PathID": -4051047545877341968
+  },
+  "animator": {
+    "m_FileID": 0,
+    "m_PathID": 4291173407911932995
+  },
+  "rigidbody": {
+    "m_FileID": 0,
+    "m_PathID": -6285370890013669355
+  },
+  "collider": {
+    "m_FileID": 0,
+    "m_PathID": 688341269942945786
+  },
+  "yOffset": -0.10000000149011612,
+  "pettingHandPosition": {
+    "m_FileID": 0,
+    "m_PathID": 6443620647631025733
+  },
+  "idleClip": {
+    "m_FileID": 0,
+    "m_PathID": -1131222285892203965
+  },
+  "sadClip": {
+    "m_FileID": 0,
+    "m_PathID": 3275277087027014732
+  },
+  "scaredClip": {
+    "m_FileID": 0,
+    "m_PathID": -7643062659867755020
+  },
+  "walkClip": {
+    "m_FileID": 0,
+    "m_PathID": -3881868482726800255
+  },
+  "petClip": {
+    "m_FileID": 0,
+    "m_PathID": -3805666004042430049
+  },
+  "renderers": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -212304893240802914
+    }
+  ],
+  "shadows": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1247111736479791548
+    }
+  ]
+}

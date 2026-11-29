@@ -1,0 +1,25 @@
+{
+  "m_Name": "GridArrange",
+  "m_ExecutionOrder": 300,
+  "m_PropertiesHash": {
+    "bytes[0]": 78,
+    "bytes[1]": 122,
+    "bytes[2]": 67,
+    "bytes[3]": 49,
+    "bytes[4]": 28,
+    "bytes[5]": 184,
+    "bytes[6]": 202,
+    "bytes[7]": 242,
+    "bytes[8]": 3,
+    "bytes[9]": 45,
+    "bytes[10]": 35,
+    "bytes[11]": 64,
+    "bytes[12]": 98,
+    "bytes[13]": 113,
+    "bytes[14]": 13,
+    "bytes[15]": 28
+  },
+  "m_ClassName": "GridArrange",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

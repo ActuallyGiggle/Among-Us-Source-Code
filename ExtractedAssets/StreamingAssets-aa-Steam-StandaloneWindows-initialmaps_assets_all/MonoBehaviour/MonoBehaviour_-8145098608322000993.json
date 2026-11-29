@@ -1,0 +1,31 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8767090901230841421
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6358394871920920655
+  },
+  "m_Name": "",
+  "LeftSide": {
+    "m_FileID": 0,
+    "m_PathID": -5915066320622477062
+  },
+  "RightSide": {
+    "m_FileID": 0,
+    "m_PathID": 7309313142250773812
+  },
+  "ActivationDistance": 1.0,
+  "Opening": 0,
+  "OpenDuration": 0.25,
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 5242363371813672637
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -9208095737234381903
+  }
+}

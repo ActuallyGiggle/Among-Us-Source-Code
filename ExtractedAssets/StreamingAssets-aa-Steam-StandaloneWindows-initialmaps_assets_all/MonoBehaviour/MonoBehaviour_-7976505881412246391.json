@@ -1,0 +1,44 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2904544718074618481
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4630467299462499647
+  },
+  "m_Name": "",
+  "SegmentPrefab": {
+    "m_FileID": 0,
+    "m_PathID": 990461196203974676
+  },
+  "greenImage": {
+    "m_FileID": 0,
+    "m_PathID": -732015124224891159
+  },
+  "yellowImage": {
+    "m_FileID": 0,
+    "m_PathID": 2500432281447038133
+  },
+  "redImage": {
+    "m_FileID": 0,
+    "m_PathID": 3368083473874232013
+  },
+  "greenEmptyImage": {
+    "m_FileID": 0,
+    "m_PathID": -191566368672011524
+  },
+  "yellowEmptyImage": {
+    "m_FileID": 0,
+    "m_PathID": 8360078388459073213
+  },
+  "redEmptyImage": {
+    "m_FileID": 0,
+    "m_PathID": -5638166218382338574
+  },
+  "numberGreen": 11,
+  "numberYellow": 6,
+  "numberRed": 3,
+  "Width": 2.940000057220459
+}

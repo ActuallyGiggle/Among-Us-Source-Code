@@ -1,0 +1,163 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_Cosmic",
+  "StoreImageRef": {
+    "m_AssetGUID": "b65c34c426adc400697d69c64b4743c1",
+    "m_SubObjectName": "cosmicube_cosmic_stars",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "fafbf5ca1dd4344c8b61487d4163eec7",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "5c6eb9d72bf60490e9206ac220803381",
+    "m_SubObjectName": "ui_currency_cosmic26_paid",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "3/30/2026",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4794773313733825047
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1602687351137007150
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4398108370507715339
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8513109670942987581
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4477276229666919670
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1835537634267961496
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 520860731966225888
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4028635373022425039
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5361498575176113514
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1602855585543179189
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6874450516733226310
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6576668737197424527
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8184705505953006696
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1833839061139331743
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -672208313363453727
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -173638611354701761
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9169896194098481921
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5208714310575788458
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2470575547223415724
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8777409727074193693
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8704088917609978805
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1208222709731672868
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1699184133083053686
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8207060468671902859
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1888450696730865622
+    }
+  ],
+  "starCost": 70,
+  "beanCost": 0,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -0.10000000149011612,
+    "max": 0.10000000149011612
+  },
+  "YRange": {
+    "min": -1.7999999523162842,
+    "max": -0.20000000298023224
+  },
+  "podId": "cosmic",
+  "productId": "cube_cosmic",
+  "cosmicubeName": "Cosmic",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2026,
+      "limitedMonth": 6,
+      "limitedDay": 5,
+      "limitedHour": 23,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

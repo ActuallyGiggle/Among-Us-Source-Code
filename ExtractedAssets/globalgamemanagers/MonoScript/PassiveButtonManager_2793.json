@@ -1,0 +1,25 @@
+{
+  "m_Name": "PassiveButtonManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 81,
+    "bytes[1]": 156,
+    "bytes[2]": 122,
+    "bytes[3]": 219,
+    "bytes[4]": 68,
+    "bytes[5]": 107,
+    "bytes[6]": 71,
+    "bytes[7]": 13,
+    "bytes[8]": 56,
+    "bytes[9]": 108,
+    "bytes[10]": 217,
+    "bytes[11]": 77,
+    "bytes[12]": 52,
+    "bytes[13]": 136,
+    "bytes[14]": 152,
+    "bytes[15]": 63
+  },
+  "m_ClassName": "PassiveButtonManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,44 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4126738920105425910
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4013407726111675282
+  },
+  "m_Name": "",
+  "backgroundLight": {
+    "m_FileID": 0,
+    "m_PathID": 7859085031925618402
+  },
+  "backgroundDark": {
+    "m_FileID": 0,
+    "m_PathID": -7303031551437647221
+  },
+  "lightOff": {
+    "m_FileID": 0,
+    "m_PathID": -339626857641965889
+  },
+  "lightOn": {
+    "m_FileID": 0,
+    "m_PathID": -4421524193967128913
+  },
+  "Background": {
+    "m_FileID": 0,
+    "m_PathID": 3173439158359238930
+  },
+  "Switch": {
+    "m_FileID": 0,
+    "m_PathID": -5794230972727027770
+  },
+  "Light": {
+    "m_FileID": 0,
+    "m_PathID": -7356190236265111602
+  },
+  "Label": {
+    "m_FileID": 0,
+    "m_PathID": 9157670297052160468
+  }
+}

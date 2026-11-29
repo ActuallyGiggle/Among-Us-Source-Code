@@ -1,0 +1,113 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2671300039571538119
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 480516617918333879
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "NumberIcons": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7370571745436547418
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8153491412275294076
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 205437757793115733
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6798418356289648933
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -574510302416178041
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1594376209545557464
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3188418913574126127
+    }
+  ],
+  "NumberImage": {
+    "m_FileID": 0,
+    "m_PathID": 9031090515558071249
+  },
+  "Lights": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4694540956191542282
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1384238700925938820
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8209173930870477670
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4617308071646570332
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1162200759864434382
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6741582625706133408
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3595363209859692614
+    }
+  ],
+  "LightOn": {
+    "m_FileID": 0,
+    "m_PathID": -4271832056849003843
+  },
+  "LightOff": {
+    "m_FileID": 0,
+    "m_PathID": 4787654354814028573
+  },
+  "Handle": {
+    "m_FileID": 0,
+    "m_PathID": -143645510187444831
+  },
+  "Bars": {
+    "m_FileID": 0,
+    "m_PathID": 970128638182654159
+  },
+  "correctSound": {
+    "m_FileID": 0,
+    "m_PathID": 4668292269003399872
+  },
+  "incorrectSound": {
+    "m_FileID": 0,
+    "m_PathID": -1159112825434727522
+  }
+}

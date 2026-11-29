@@ -1,0 +1,25 @@
+{
+  "m_Name": "AccountTab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 147,
+    "bytes[1]": 238,
+    "bytes[2]": 187,
+    "bytes[3]": 14,
+    "bytes[4]": 142,
+    "bytes[5]": 132,
+    "bytes[6]": 93,
+    "bytes[7]": 176,
+    "bytes[8]": 152,
+    "bytes[9]": 245,
+    "bytes[10]": 112,
+    "bytes[11]": 182,
+    "bytes[12]": 215,
+    "bytes[13]": 120,
+    "bytes[14]": 231,
+    "bytes[15]": 229
+  },
+  "m_ClassName": "AccountTab",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

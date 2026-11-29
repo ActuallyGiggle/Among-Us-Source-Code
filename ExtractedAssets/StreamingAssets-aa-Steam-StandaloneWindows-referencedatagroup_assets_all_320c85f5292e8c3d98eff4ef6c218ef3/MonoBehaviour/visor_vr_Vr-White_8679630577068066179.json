@@ -1,0 +1,56 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -48973991181466335
+  },
+  "m_Name": "visor_vr_Vr-White",
+  "unlockOnSelectPlatforms": [],
+  "freeRedeemableCosmetic": 1,
+  "redeemPopUpColor": -1,
+  "epicId": "",
+  "BundleId": "",
+  "ProductId": "visor_vr_Vr-White",
+  "ChipOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "beanCost": 0,
+  "starCost": 0,
+  "paidOnMobile": 0,
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2022,
+      "limitedMonth": 11,
+      "limitedDay": 1,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2022,
+      "limitedMonth": 12,
+      "limitedDay": 1,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    }
+  },
+  "displayOrder": 0,
+  "NotInStore": 1,
+  "Free": 0,
+  "PreviewData": {
+    "m_AssetGUID": "d481f4b71e40abb4fad969496ef7e28a",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "PreviewCrewmateColor": 0,
+  "behindHats": 1,
+  "ViewDataRef": {
+    "m_AssetGUID": "1e1f9875d7beae94d8fcb75514829c63",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  }
+}

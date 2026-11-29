@@ -1,0 +1,25 @@
+{
+  "m_Name": "EditorSettings",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 49,
+    "bytes[1]": 80,
+    "bytes[2]": 246,
+    "bytes[3]": 160,
+    "bytes[4]": 29,
+    "bytes[5]": 49,
+    "bytes[6]": 87,
+    "bytes[7]": 176,
+    "bytes[8]": 17,
+    "bytes[9]": 253,
+    "bytes[10]": 239,
+    "bytes[11]": 31,
+    "bytes[12]": 117,
+    "bytes[13]": 156,
+    "bytes[14]": 37,
+    "bytes[15]": 143
+  },
+  "m_ClassName": "EditorSettings",
+  "m_Namespace": "Rewired.Data",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

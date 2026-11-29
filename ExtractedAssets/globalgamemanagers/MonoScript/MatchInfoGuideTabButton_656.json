@@ -1,0 +1,25 @@
+{
+  "m_Name": "MatchInfoGuideTabButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 244,
+    "bytes[1]": 109,
+    "bytes[2]": 222,
+    "bytes[3]": 141,
+    "bytes[4]": 201,
+    "bytes[5]": 141,
+    "bytes[6]": 138,
+    "bytes[7]": 52,
+    "bytes[8]": 10,
+    "bytes[9]": 125,
+    "bytes[10]": 21,
+    "bytes[11]": 188,
+    "bytes[12]": 199,
+    "bytes[13]": 13,
+    "bytes[14]": 111,
+    "bytes[15]": 148
+  },
+  "m_ClassName": "MatchInfoGuideTabButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

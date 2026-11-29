@@ -1,0 +1,68 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5863169657339684002
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8970106837648557386
+  },
+  "m_Name": "",
+  "LabelBackground": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Title": 0,
+  "AssociatedRole": 0,
+  "titleText": {
+    "m_FileID": 0,
+    "m_PathID": 4534313912686585111
+  },
+  "countText": {
+    "m_FileID": 0,
+    "m_PathID": -7630296593634929973
+  },
+  "chanceText": {
+    "m_FileID": 0,
+    "m_PathID": 8055414438594902978
+  },
+  "labelSprite": {
+    "m_FileID": 0,
+    "m_PathID": -3942415193426692930
+  },
+  "controllerSelectable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5982813440453039099
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2543317105519650396
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2334851361584101087
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9015115039818440870
+    }
+  ],
+  "CountPlusBtn": {
+    "m_FileID": 0,
+    "m_PathID": 2543317105519650396
+  },
+  "CountMinusBtn": {
+    "m_FileID": 0,
+    "m_PathID": 5982813440453039099
+  },
+  "ChancePlusBtn": {
+    "m_FileID": 0,
+    "m_PathID": -9015115039818440870
+  },
+  "ChanceMinusBtn": {
+    "m_FileID": 0,
+    "m_PathID": -2334851361584101087
+  }
+}

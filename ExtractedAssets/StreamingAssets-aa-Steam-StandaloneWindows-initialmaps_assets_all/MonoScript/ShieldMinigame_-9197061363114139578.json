@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShieldMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 8,
+    "bytes[1]": 8,
+    "bytes[2]": 43,
+    "bytes[3]": 143,
+    "bytes[4]": 105,
+    "bytes[5]": 26,
+    "bytes[6]": 170,
+    "bytes[7]": 169,
+    "bytes[8]": 239,
+    "bytes[9]": 154,
+    "bytes[10]": 133,
+    "bytes[11]": 88,
+    "bytes[12]": 170,
+    "bytes[13]": 164,
+    "bytes[14]": 126,
+    "bytes[15]": 215
+  },
+  "m_ClassName": "ShieldMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

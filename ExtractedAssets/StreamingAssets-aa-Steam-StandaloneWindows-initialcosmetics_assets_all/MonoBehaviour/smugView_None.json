@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "smugView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 4662981694724125794
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 8358696108629428279
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": -7099431188676410534
+    },
+    "MatchPlayerColor": 0
+}

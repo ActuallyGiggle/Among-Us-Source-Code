@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6780694945866511152
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5315698292030283552
+  },
+  "m_Name": "",
+  "SoundToPlay": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1149708425903812685
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3166394169357819693
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1360918687396895519
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2400038086729811120
+    }
+  ],
+  "PitchRange": {
+    "min": 0.800000011920929,
+    "max": 1.2000000476837158
+  },
+  "MaxVolume": 0.5,
+  "MaxDist": 13.0,
+  "HitModifier": 0.4000000059604645
+}

@@ -1,0 +1,63 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4636570903856332553
+    },
+    "m_Name": "phoenixHat",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 1,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "hat_phoenix_wright",
+    "ChipOffset": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "beanCost": 0,
+    "starCost": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2026,
+            "limitedMonth": 2,
+            "limitedDay": 17,
+            "limitedHour": 18,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 2026,
+            "limitedMonth": 3,
+            "limitedDay": 17,
+            "limitedHour": 18,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 1,
+    "Free": 0,
+    "PreviewData": {
+        "m_AssetGUID": "a3c0952f73a38449f8215f63e4ca7b99",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 0,
+    "ViewDataRef": {
+        "m_AssetGUID": "3aaaa592221354041956203400fd706e",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "InFront": 0,
+    "NoBounce": 1,
+    "BlocksVisors": 0,
+    "StoreName": "",
+    "RelatedSkin": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    }
+}

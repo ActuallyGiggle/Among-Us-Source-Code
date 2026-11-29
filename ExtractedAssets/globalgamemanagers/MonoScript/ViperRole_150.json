@@ -1,0 +1,25 @@
+{
+  "m_Name": "ViperRole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 67,
+    "bytes[1]": 128,
+    "bytes[2]": 138,
+    "bytes[3]": 227,
+    "bytes[4]": 50,
+    "bytes[5]": 173,
+    "bytes[6]": 56,
+    "bytes[7]": 116,
+    "bytes[8]": 103,
+    "bytes[9]": 113,
+    "bytes[10]": 56,
+    "bytes[11]": 8,
+    "bytes[12]": 220,
+    "bytes[13]": 49,
+    "bytes[14]": 90,
+    "bytes[15]": 210
+  },
+  "m_ClassName": "ViperRole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "DiagnosticGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 204,
+    "bytes[1]": 233,
+    "bytes[2]": 116,
+    "bytes[3]": 219,
+    "bytes[4]": 199,
+    "bytes[5]": 77,
+    "bytes[6]": 237,
+    "bytes[7]": 183,
+    "bytes[8]": 146,
+    "bytes[9]": 13,
+    "bytes[10]": 89,
+    "bytes[11]": 7,
+    "bytes[12]": 147,
+    "bytes[13]": 88,
+    "bytes[14]": 168,
+    "bytes[15]": 50
+  },
+  "m_ClassName": "DiagnosticGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

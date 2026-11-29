@@ -1,0 +1,25 @@
+{
+  "m_Name": "SplashErrorPopup",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 98,
+    "bytes[1]": 229,
+    "bytes[2]": 119,
+    "bytes[3]": 171,
+    "bytes[4]": 254,
+    "bytes[5]": 172,
+    "bytes[6]": 234,
+    "bytes[7]": 179,
+    "bytes[8]": 240,
+    "bytes[9]": 106,
+    "bytes[10]": 13,
+    "bytes[11]": 33,
+    "bytes[12]": 202,
+    "bytes[13]": 121,
+    "bytes[14]": 135,
+    "bytes[15]": 250
+  },
+  "m_ClassName": "SplashErrorPopup",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

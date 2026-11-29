@@ -1,0 +1,25 @@
+{
+  "m_Name": "Checkbox",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 170,
+    "bytes[1]": 206,
+    "bytes[2]": 88,
+    "bytes[3]": 252,
+    "bytes[4]": 203,
+    "bytes[5]": 54,
+    "bytes[6]": 224,
+    "bytes[7]": 83,
+    "bytes[8]": 0,
+    "bytes[9]": 15,
+    "bytes[10]": 107,
+    "bytes[11]": 234,
+    "bytes[12]": 149,
+    "bytes[13]": 157,
+    "bytes[14]": 213,
+    "bytes[15]": 54
+  },
+  "m_ClassName": "Checkbox",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

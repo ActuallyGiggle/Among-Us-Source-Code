@@ -1,0 +1,14 @@
+{
+  "m_Name": "AmbienceHighPass",
+  "m_AudioMixer": {
+    "m_FileID": 0,
+    "m_PathID": 92
+  },
+  "m_GroupID": {
+    "data[0]": 3236489598,
+    "data[1]": 1178245192,
+    "data[2]": 1344370863,
+    "data[3]": 2382140103
+  },
+  "m_Children": []
+}

@@ -1,0 +1,21 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "12_6 Beans",
+    "ids": [
+        "hat_bandanaWBY",
+        "hat_fishCap",
+        "hat_rabbitEars",
+        "nameplate_flagAro",
+        "nameplate_flagMlm",
+        "visor_chimkin"
+    ],
+    "date": "2023-02-09"
+}

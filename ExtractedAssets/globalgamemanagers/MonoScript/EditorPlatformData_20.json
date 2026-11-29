@@ -1,0 +1,25 @@
+{
+  "m_Name": "EditorPlatformData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 31,
+    "bytes[1]": 49,
+    "bytes[2]": 58,
+    "bytes[3]": 16,
+    "bytes[4]": 168,
+    "bytes[5]": 253,
+    "bytes[6]": 26,
+    "bytes[7]": 252,
+    "bytes[8]": 132,
+    "bytes[9]": 123,
+    "bytes[10]": 56,
+    "bytes[11]": 98,
+    "bytes[12]": 161,
+    "bytes[13]": 153,
+    "bytes[14]": 6,
+    "bytes[15]": 254
+  },
+  "m_ClassName": "EditorPlatformData",
+  "m_Namespace": "Rewired.Data",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Indie Cube 2023 - Celeste",
+  "ids": [
+    "hat_badeline",
+    "hat_bird",
+    "hat_madeline",
+    "hat_theohair",
+    "nameplate_Celeste",
+    "nameplate_flyingStrawberry",
+    "pet_Strawb",
+    "skin_BadelineSkinskin",
+    "skin_MadelineSkinskin",
+    "skin_Theoskin",
+    "visor_theobeard"
+  ],
+  "date": "2023-11-28-4"
+}

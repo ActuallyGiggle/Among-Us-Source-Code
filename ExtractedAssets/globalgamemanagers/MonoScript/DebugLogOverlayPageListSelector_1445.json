@@ -1,0 +1,25 @@
+{
+  "m_Name": "DebugLogOverlayPageListSelector",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 55,
+    "bytes[1]": 252,
+    "bytes[2]": 165,
+    "bytes[3]": 29,
+    "bytes[4]": 53,
+    "bytes[5]": 209,
+    "bytes[6]": 213,
+    "bytes[7]": 203,
+    "bytes[8]": 117,
+    "bytes[9]": 92,
+    "bytes[10]": 216,
+    "bytes[11]": 211,
+    "bytes[12]": 69,
+    "bytes[13]": 28,
+    "bytes[14]": 224,
+    "bytes[15]": 140
+  },
+  "m_ClassName": "DebugLogOverlayPageListSelector",
+  "m_Namespace": "Innersloth.DebugTool",
+  "m_AssemblyName": "Assembly-CSharp"
+}

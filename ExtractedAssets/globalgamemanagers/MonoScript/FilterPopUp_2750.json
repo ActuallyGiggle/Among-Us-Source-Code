@@ -1,0 +1,25 @@
+{
+  "m_Name": "FilterPopUp",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 177,
+    "bytes[1]": 198,
+    "bytes[2]": 43,
+    "bytes[3]": 147,
+    "bytes[4]": 40,
+    "bytes[5]": 2,
+    "bytes[6]": 19,
+    "bytes[7]": 121,
+    "bytes[8]": 42,
+    "bytes[9]": 39,
+    "bytes[10]": 185,
+    "bytes[11]": 80,
+    "bytes[12]": 171,
+    "bytes[13]": 129,
+    "bytes[14]": 59,
+    "bytes[15]": 176
+  },
+  "m_ClassName": "FilterPopUp",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

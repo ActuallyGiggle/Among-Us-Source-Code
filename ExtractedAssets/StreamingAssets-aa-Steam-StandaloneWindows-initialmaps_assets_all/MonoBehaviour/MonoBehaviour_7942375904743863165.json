@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1512006965176770983
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3100563702757139753
+  },
+  "m_Name": "",
+  "Title": {
+    "m_FileID": 0,
+    "m_PathID": -8878579852657825737
+  },
+  "Background": {
+    "m_FileID": 0,
+    "m_PathID": -1984939116057276523
+  },
+  "Divider": {
+    "m_FileID": 0,
+    "m_PathID": -5837132952131987121
+  }
+}

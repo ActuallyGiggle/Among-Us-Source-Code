@@ -1,0 +1,25 @@
+{
+  "m_Name": "AccountButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 15,
+    "bytes[1]": 193,
+    "bytes[2]": 95,
+    "bytes[3]": 129,
+    "bytes[4]": 164,
+    "bytes[5]": 157,
+    "bytes[6]": 0,
+    "bytes[7]": 54,
+    "bytes[8]": 107,
+    "bytes[9]": 55,
+    "bytes[10]": 166,
+    "bytes[11]": 234,
+    "bytes[12]": 64,
+    "bytes[13]": 19,
+    "bytes[14]": 32,
+    "bytes[15]": 16
+  },
+  "m_ClassName": "AccountButton",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

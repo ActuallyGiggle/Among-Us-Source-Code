@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "IceBeardView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 6049390660731307990
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 8589348055271893810
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 8134475800573574035
+  },
+  "MatchPlayerColor": 0
+}

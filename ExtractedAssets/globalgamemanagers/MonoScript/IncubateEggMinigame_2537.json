@@ -1,0 +1,25 @@
+{
+  "m_Name": "IncubateEggMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 21,
+    "bytes[1]": 230,
+    "bytes[2]": 157,
+    "bytes[3]": 116,
+    "bytes[4]": 170,
+    "bytes[5]": 124,
+    "bytes[6]": 173,
+    "bytes[7]": 182,
+    "bytes[8]": 100,
+    "bytes[9]": 59,
+    "bytes[10]": 149,
+    "bytes[11]": 1,
+    "bytes[12]": 246,
+    "bytes[13]": 223,
+    "bytes[14]": 146,
+    "bytes[15]": 235
+  },
+  "m_ClassName": "IncubateEggMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

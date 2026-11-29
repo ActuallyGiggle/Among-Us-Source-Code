@@ -1,0 +1,25 @@
+{
+  "m_Name": "HeliCharlesTask",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 240,
+    "bytes[1]": 155,
+    "bytes[2]": 84,
+    "bytes[3]": 171,
+    "bytes[4]": 40,
+    "bytes[5]": 166,
+    "bytes[6]": 128,
+    "bytes[7]": 70,
+    "bytes[8]": 54,
+    "bytes[9]": 103,
+    "bytes[10]": 7,
+    "bytes[11]": 96,
+    "bytes[12]": 253,
+    "bytes[13]": 75,
+    "bytes[14]": 158,
+    "bytes[15]": 222
+  },
+  "m_ClassName": "HeliCharlesTask",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

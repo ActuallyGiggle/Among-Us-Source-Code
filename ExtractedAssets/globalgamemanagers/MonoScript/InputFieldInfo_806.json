@@ -1,0 +1,25 @@
+{
+  "m_Name": "InputFieldInfo",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 216,
+    "bytes[1]": 176,
+    "bytes[2]": 54,
+    "bytes[3]": 23,
+    "bytes[4]": 78,
+    "bytes[5]": 22,
+    "bytes[6]": 66,
+    "bytes[7]": 90,
+    "bytes[8]": 115,
+    "bytes[9]": 129,
+    "bytes[10]": 31,
+    "bytes[11]": 221,
+    "bytes[12]": 197,
+    "bytes[13]": 84,
+    "bytes[14]": 98,
+    "bytes[15]": 146
+  },
+  "m_ClassName": "InputFieldInfo",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

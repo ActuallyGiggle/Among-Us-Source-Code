@@ -1,0 +1,93 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4057729913421439464
+    },
+    "m_Name": "Bundle_hats_halloween2019",
+    "BundleSize": 1,
+    "productId": "hats_halloween2019",
+    "beanCost": 2000,
+    "starCost": 0,
+    "cosmetics": [
+        {
+            "m_FileID": 0,
+            "m_PathID": -7494943729537625851
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2552639016893137852
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3751953058858545364
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8285185601380237101
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1357594514909246892
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1904523606404197794
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1167300245964260467
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2275733705267763258
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6557161710452478865
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3497802652101241648
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2273010830747095523
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3052474578922321390
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7277332108476255801
+        }
+    ],
+    "StoreImage": {
+        "m_FileID": 0,
+        "m_PathID": -3322514959282250608
+    },
+    "NotInStore": 0,
+    "Free": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2026,
+            "limitedMonth": 10,
+            "limitedDay": 1,
+            "limitedHour": 7,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 2026,
+            "limitedMonth": 11,
+            "limitedDay": 1,
+            "limitedHour": 7,
+            "limitedMinute": 0
+        }
+    }
+}

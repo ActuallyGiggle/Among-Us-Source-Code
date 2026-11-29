@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 385714715470329104
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3255632368547751275
+  },
+  "m_Name": "",
+  "Title": {
+    "m_FileID": 0,
+    "m_PathID": 4271438747897957552
+  },
+  "Background": {
+    "m_FileID": 0,
+    "m_PathID": 5520180915807282675
+  },
+  "Divider": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "blankLabel": {
+    "m_FileID": 0,
+    "m_PathID": 3325352911038403796
+  },
+  "chanceLabel": {
+    "m_FileID": 0,
+    "m_PathID": -8113499275376694545
+  },
+  "countLabel": {
+    "m_FileID": 0,
+    "m_PathID": 2522097548660828837
+  }
+}

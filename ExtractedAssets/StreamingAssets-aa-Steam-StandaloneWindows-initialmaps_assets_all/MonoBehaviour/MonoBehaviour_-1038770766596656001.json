@@ -1,0 +1,88 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 6447720082111598785
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7453325173165672057
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "XSpan": {
+    "min": -1.7000000476837158,
+    "max": 1.7000000476837158
+  },
+  "YSpan": {
+    "min": -1.7000000476837158,
+    "max": 1.7000000476837158
+  },
+  "dirtPool": {
+    "m_FileID": 0,
+    "m_PathID": -7386726775548669985
+  },
+  "ventLidClosed": {
+    "m_FileID": 0,
+    "m_PathID": 732511033780991729
+  },
+  "ventLidOpened": {
+    "m_FileID": 0,
+    "m_PathID": -1446009873457783630
+  },
+  "backButton": {
+    "m_FileID": 0,
+    "m_PathID": 272660719834296350
+  },
+  "VentOpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 6470515199576977882
+  },
+  "ImpostorDiscoveredSound": {
+    "m_FileID": 0,
+    "m_PathID": -8853468491351371333
+  },
+  "CleanedSound": {
+    "m_FileID": 0,
+    "m_PathID": 8740861833338856141
+  },
+  "SpiderWebs": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5442497569036455283
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5045061802085442749
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3979888237330768766
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 579123416078751599
+    }
+  ],
+  "cleaningDistanceThreshold": 0.0,
+  "selectorObject": {
+    "m_FileID": 0,
+    "m_PathID": -7645555117742569194
+  },
+  "selectorHand": {
+    "m_FileID": 0,
+    "m_PathID": -1688528793620539548
+  }
+}

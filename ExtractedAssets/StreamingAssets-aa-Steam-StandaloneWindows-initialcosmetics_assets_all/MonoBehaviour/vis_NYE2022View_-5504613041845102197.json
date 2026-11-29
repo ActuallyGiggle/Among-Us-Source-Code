@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "vis_NYE2022View",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 1852185996625566871
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -8054167584624492770
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": 4043534714338167082
+  },
+  "MatchPlayerColor": 0
+}

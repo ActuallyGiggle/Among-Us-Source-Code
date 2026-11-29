@@ -1,0 +1,25 @@
+{
+  "m_Name": "TwitchManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 35,
+    "bytes[1]": 2,
+    "bytes[2]": 150,
+    "bytes[3]": 17,
+    "bytes[4]": 38,
+    "bytes[5]": 93,
+    "bytes[6]": 12,
+    "bytes[7]": 212,
+    "bytes[8]": 174,
+    "bytes[9]": 125,
+    "bytes[10]": 26,
+    "bytes[11]": 219,
+    "bytes[12]": 236,
+    "bytes[13]": 13,
+    "bytes[14]": 144,
+    "bytes[15]": 74
+  },
+  "m_ClassName": "TwitchManager",
+  "m_Namespace": "Twitch",
+  "m_AssemblyName": "Assembly-CSharp"
+}

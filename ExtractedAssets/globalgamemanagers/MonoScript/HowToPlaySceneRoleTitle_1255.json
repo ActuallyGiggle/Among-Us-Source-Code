@@ -1,0 +1,25 @@
+{
+  "m_Name": "HowToPlaySceneRoleTitle",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 151,
+    "bytes[1]": 176,
+    "bytes[2]": 156,
+    "bytes[3]": 171,
+    "bytes[4]": 217,
+    "bytes[5]": 38,
+    "bytes[6]": 143,
+    "bytes[7]": 51,
+    "bytes[8]": 22,
+    "bytes[9]": 40,
+    "bytes[10]": 61,
+    "bytes[11]": 42,
+    "bytes[12]": 161,
+    "bytes[13]": 157,
+    "bytes[14]": 160,
+    "bytes[15]": 52
+  },
+  "m_ClassName": "HowToPlaySceneRoleTitle",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

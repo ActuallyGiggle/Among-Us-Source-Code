@@ -1,0 +1,73 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4908516132454242420
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4235697728205646738
+  },
+  "m_Name": "",
+  "OwnerPool": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "PoolIndex": 0,
+  "AsteroidImages": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1140009931452666805
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7813470978250413682
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7002448570993232719
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4883261982964335087
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1602902275860872662
+    }
+  ],
+  "BrokenImages": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7301109309662881550
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 500319562851945732
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3567936333200419889
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4347911772224287953
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 209958878984329848
+    }
+  ],
+  "MoveSpeed": {
+    "min": 1.75,
+    "max": 4.0
+  },
+  "RotateSpeed": {
+    "min": -180.0,
+    "max": 180.0
+  },
+  "Explosion": {
+    "m_FileID": 0,
+    "m_PathID": -1905309813830970099
+  }
+}

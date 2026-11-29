@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "vis_masque-GreenView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 765575861721737645
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": -4271716030822428662
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": -5479949704194888434
+  },
+  "MatchPlayerColor": 0
+}

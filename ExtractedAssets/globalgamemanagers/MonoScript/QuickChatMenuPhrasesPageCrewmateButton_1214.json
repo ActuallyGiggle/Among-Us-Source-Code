@@ -1,0 +1,25 @@
+{
+  "m_Name": "QuickChatMenuPhrasesPageCrewmateButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 244,
+    "bytes[1]": 12,
+    "bytes[2]": 104,
+    "bytes[3]": 70,
+    "bytes[4]": 170,
+    "bytes[5]": 253,
+    "bytes[6]": 54,
+    "bytes[7]": 99,
+    "bytes[8]": 147,
+    "bytes[9]": 239,
+    "bytes[10]": 16,
+    "bytes[11]": 50,
+    "bytes[12]": 250,
+    "bytes[13]": 191,
+    "bytes[14]": 135,
+    "bytes[15]": 241
+  },
+  "m_ClassName": "QuickChatMenuPhrasesPageCrewmateButton",
+  "m_Namespace": "AmongUs.QuickChat",
+  "m_AssemblyName": "Assembly-CSharp"
+}

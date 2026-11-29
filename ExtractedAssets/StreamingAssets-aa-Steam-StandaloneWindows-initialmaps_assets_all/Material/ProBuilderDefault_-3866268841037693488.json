@@ -1,0 +1,198 @@
+{
+  "m_Name": "ProBuilderDefault",
+  "m_Shader": {
+    "m_FileID": 0,
+    "m_PathID": 5835505020738767556
+  },
+  "m_ValidKeywords": [],
+  "m_InvalidKeywords": [],
+  "m_LightmapFlags": 5,
+  "m_EnableInstancingVariants": false,
+  "m_DoubleSidedGI": false,
+  "m_CustomRenderQueue": -1,
+  "stringTagMap": [],
+  "disabledShaderPasses": [],
+  "m_SavedProperties": {
+    "m_TexEnvs": [
+      [
+        "_MainTex",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 3753269629539406617
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ]
+    ],
+    "m_Ints": [],
+    "m_Floats": [
+      [
+        "_AlphaTestRef",
+        0.5
+      ],
+      [
+        "_Amplitude",
+        0.3392857313156128
+      ],
+      [
+        "_Angle",
+        0.4642857313156128
+      ],
+      [
+        "_BumpScale",
+        1.0
+      ],
+      [
+        "_Cutoff",
+        0.27000001072883606
+      ],
+      [
+        "_DetailNormalMapScale",
+        1.0
+      ],
+      [
+        "_DstBlend",
+        0.0
+      ],
+      [
+        "_EmissionScaleUI",
+        0.0
+      ],
+      [
+        "_Gloss",
+        0.5
+      ],
+      [
+        "_Glossiness",
+        0.47999998927116394
+      ],
+      [
+        "_Lightmapping",
+        1.0
+      ],
+      [
+        "_Metallic",
+        0.0
+      ],
+      [
+        "_Mode",
+        0.0
+      ],
+      [
+        "_OcclusionStrength",
+        1.0
+      ],
+      [
+        "_Parallax",
+        0.019999999552965164
+      ],
+      [
+        "_Phase",
+        1.0
+      ],
+      [
+        "_Size",
+        25.0
+      ],
+      [
+        "_SrcBlend",
+        1.0
+      ],
+      [
+        "_UVSec",
+        1.0
+      ],
+      [
+        "_Wavelength",
+        0.178571417927742
+      ],
+      [
+        "_ZWrite",
+        1.0
+      ]
+    ],
+    "m_Colors": [
+      [
+        "_Color",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      ],
+      [
+        "_Color1",
+        {
+          "r": 0.6791044473648071,
+          "g": 0.6791044473648071,
+          "b": 0.6791044473648071,
+          "a": 1.0
+        }
+      ],
+      [
+        "_Color2",
+        {
+          "r": 0.14179104566574097,
+          "g": 0.14179104566574097,
+          "b": 0.14179104566574097,
+          "a": 1.0
+        }
+      ],
+      [
+        "_EmissionColor",
+        {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_EmissionColorUI",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      ],
+      [
+        "_EmissionColorWithMapUI",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      ],
+      [
+        "_Indicator",
+        {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      ],
+      [
+        "_SpecularColor",
+        {
+          "r": 0.20000000298023224,
+          "g": 0.20000000298023224,
+          "b": 0.20000000298023224,
+          "a": 1.0
+        }
+      ]
+    ]
+  },
+  "m_BuildTextureStacks": []
+}

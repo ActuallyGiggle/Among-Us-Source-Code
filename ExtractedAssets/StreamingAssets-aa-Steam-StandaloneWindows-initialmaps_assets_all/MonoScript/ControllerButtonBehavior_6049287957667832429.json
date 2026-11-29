@@ -1,0 +1,25 @@
+{
+  "m_Name": "ControllerButtonBehavior",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 35,
+    "bytes[1]": 223,
+    "bytes[2]": 91,
+    "bytes[3]": 148,
+    "bytes[4]": 252,
+    "bytes[5]": 248,
+    "bytes[6]": 219,
+    "bytes[7]": 106,
+    "bytes[8]": 44,
+    "bytes[9]": 49,
+    "bytes[10]": 10,
+    "bytes[11]": 225,
+    "bytes[12]": 219,
+    "bytes[13]": 46,
+    "bytes[14]": 242,
+    "bytes[15]": 44
+  },
+  "m_ClassName": "ControllerButtonBehavior",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

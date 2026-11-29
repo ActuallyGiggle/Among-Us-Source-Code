@@ -1,0 +1,63 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4636570903856332553
+    },
+    "m_Name": "starBalloonHat",
+    "unlockOnSelectPlatforms": [],
+    "freeRedeemableCosmetic": 1,
+    "redeemPopUpColor": -1,
+    "epicId": "",
+    "BundleId": "",
+    "ProductId": "hat_starBalloon",
+    "ChipOffset": {
+        "x": 0.0,
+        "y": 0.0
+    },
+    "beanCost": 0,
+    "starCost": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2023,
+            "limitedMonth": 6,
+            "limitedDay": 15,
+            "limitedHour": 7,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 2023,
+            "limitedMonth": 7,
+            "limitedDay": 16,
+            "limitedHour": 6,
+            "limitedMinute": 0
+        }
+    },
+    "displayOrder": 0,
+    "NotInStore": 1,
+    "Free": 0,
+    "PreviewData": {
+        "m_AssetGUID": "e29fd45f0fde81f449607f7bd3827c3e",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "PreviewCrewmateColor": 1,
+    "ViewDataRef": {
+        "m_AssetGUID": "e5258cb8befaaf944885262cc416fc34",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "InFront": 1,
+    "NoBounce": 1,
+    "BlocksVisors": 0,
+    "StoreName": "",
+    "RelatedSkin": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    }
+}

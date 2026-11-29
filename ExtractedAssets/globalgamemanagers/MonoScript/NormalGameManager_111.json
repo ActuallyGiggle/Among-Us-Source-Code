@@ -1,0 +1,25 @@
+{
+  "m_Name": "NormalGameManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 246,
+    "bytes[1]": 175,
+    "bytes[2]": 225,
+    "bytes[3]": 184,
+    "bytes[4]": 230,
+    "bytes[5]": 228,
+    "bytes[6]": 133,
+    "bytes[7]": 113,
+    "bytes[8]": 114,
+    "bytes[9]": 115,
+    "bytes[10]": 85,
+    "bytes[11]": 236,
+    "bytes[12]": 216,
+    "bytes[13]": 72,
+    "bytes[14]": 196,
+    "bytes[15]": 225
+  },
+  "m_ClassName": "NormalGameManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

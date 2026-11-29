@@ -1,0 +1,25 @@
+{
+  "m_Name": "TaskAdderGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 195,
+    "bytes[1]": 228,
+    "bytes[2]": 54,
+    "bytes[3]": 127,
+    "bytes[4]": 25,
+    "bytes[5]": 201,
+    "bytes[6]": 248,
+    "bytes[7]": 26,
+    "bytes[8]": 242,
+    "bytes[9]": 216,
+    "bytes[10]": 255,
+    "bytes[11]": 151,
+    "bytes[12]": 213,
+    "bytes[13]": 144,
+    "bytes[14]": 48,
+    "bytes[15]": 195
+  },
+  "m_ClassName": "TaskAdderGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

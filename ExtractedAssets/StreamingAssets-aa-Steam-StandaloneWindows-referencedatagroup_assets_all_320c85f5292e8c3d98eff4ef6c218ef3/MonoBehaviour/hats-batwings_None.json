@@ -1,0 +1,18 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7704424156806447227
+    },
+    "m_Name": "hats-batwings",
+    "ids": [
+        "hat_pkHW01_BatWings",
+        "hat_bat_crewcolor",
+        "hat_bat_green",
+        "hat_bat_ice"
+    ]
+}

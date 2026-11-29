@@ -1,0 +1,25 @@
+{
+  "m_Name": "AnimationTestScenePanelEditorVisibilityHelper",
+  "m_ExecutionOrder": -32000,
+  "m_PropertiesHash": {
+    "bytes[0]": 109,
+    "bytes[1]": 192,
+    "bytes[2]": 60,
+    "bytes[3]": 211,
+    "bytes[4]": 46,
+    "bytes[5]": 152,
+    "bytes[6]": 192,
+    "bytes[7]": 231,
+    "bytes[8]": 0,
+    "bytes[9]": 205,
+    "bytes[10]": 42,
+    "bytes[11]": 209,
+    "bytes[12]": 46,
+    "bytes[13]": 65,
+    "bytes[14]": 239,
+    "bytes[15]": 121
+  },
+  "m_ClassName": "AnimationTestScenePanelEditorVisibilityHelper",
+  "m_Namespace": "AmongUs.AnimationTestScene",
+  "m_AssemblyName": "Assembly-CSharp"
+}

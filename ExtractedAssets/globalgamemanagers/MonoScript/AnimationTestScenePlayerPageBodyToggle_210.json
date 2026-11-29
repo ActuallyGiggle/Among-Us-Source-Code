@@ -1,0 +1,25 @@
+{
+  "m_Name": "AnimationTestScenePlayerPageBodyToggle",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 51,
+    "bytes[1]": 35,
+    "bytes[2]": 90,
+    "bytes[3]": 213,
+    "bytes[4]": 232,
+    "bytes[5]": 4,
+    "bytes[6]": 255,
+    "bytes[7]": 62,
+    "bytes[8]": 219,
+    "bytes[9]": 87,
+    "bytes[10]": 12,
+    "bytes[11]": 132,
+    "bytes[12]": 248,
+    "bytes[13]": 218,
+    "bytes[14]": 54,
+    "bytes[15]": 126
+  },
+  "m_ClassName": "AnimationTestScenePlayerPageBodyToggle",
+  "m_Namespace": "AmongUs.AnimationTestScene",
+  "m_AssemblyName": "Assembly-CSharp"
+}

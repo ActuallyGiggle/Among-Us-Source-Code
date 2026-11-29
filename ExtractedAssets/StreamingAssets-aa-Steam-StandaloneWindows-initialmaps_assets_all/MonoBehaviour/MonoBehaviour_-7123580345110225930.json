@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3773397353044149978
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6177720501115070365
+  },
+  "m_Name": "",
+  "ElectricSound": {
+    "m_FileID": 0,
+    "m_PathID": -2246040624628992185
+  },
+  "SteamSound": {
+    "m_FileID": 0,
+    "m_PathID": -1914678530423110933
+  },
+  "SoundDistance": 5.0
+}

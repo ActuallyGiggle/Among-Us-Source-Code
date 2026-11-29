@@ -1,0 +1,171 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_HW21_Paid",
+  "StoreImageRef": {
+    "m_AssetGUID": "6af4651d5498049bfb4efdba3aa69732",
+    "m_SubObjectName": "cosmicube_paidhalloween",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "9a2d0b34d420746e3b48e475558d2b6b",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "cae0d325e836642d49830884baa4e287",
+    "m_SubObjectName": "UI_currency_Halloweenpaidpod",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3021975126374026243
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8928979500687892592
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4636746866893519899
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7815940223348565245
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8545595061722071706
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4493905132834551284
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1782513667817453564
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -178815371412188233
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 428129553980786087
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4341293238159229440
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8483457589880594955
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7928099266367941530
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3661302956648606853
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8354403400432026392
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 898319160041503579
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3879590198787852095
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -845753014942811932
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4669937289976280746
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5483704367085444856
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5562806480906891663
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4391394176353038179
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5435441800255256884
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4938053269336611120
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4349488550723649688
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7678842412771710134
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5173727467886495279
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5048428062579851049
+    }
+  ],
+  "starCost": 70,
+  "beanCost": 0,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -0.44999998807907104,
+    "max": 0.44999998807907104
+  },
+  "YRange": {
+    "min": -0.5,
+    "max": 0.30000001192092896
+  },
+  "podId": "hw21_paid",
+  "productId": "cube_hw21_paid",
+  "cosmicubeName": "Trick",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2026,
+      "limitedMonth": 10,
+      "limitedDay": 1,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2026,
+      "limitedMonth": 11,
+      "limitedDay": 1,
+      "limitedHour": 7,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

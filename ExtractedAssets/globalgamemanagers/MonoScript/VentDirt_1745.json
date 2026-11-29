@@ -1,0 +1,25 @@
+{
+  "m_Name": "VentDirt",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 173,
+    "bytes[1]": 208,
+    "bytes[2]": 57,
+    "bytes[3]": 10,
+    "bytes[4]": 168,
+    "bytes[5]": 210,
+    "bytes[6]": 230,
+    "bytes[7]": 68,
+    "bytes[8]": 141,
+    "bytes[9]": 114,
+    "bytes[10]": 200,
+    "bytes[11]": 135,
+    "bytes[12]": 18,
+    "bytes[13]": 190,
+    "bytes[14]": 157,
+    "bytes[15]": 40
+  },
+  "m_ClassName": "VentDirt",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

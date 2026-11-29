@@ -1,0 +1,131 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -934515704532273169
+    },
+    "m_Name": "_Cube_Winter_2022_Free",
+    "StoreImageRef": {
+        "m_AssetGUID": "1c819511805077347b5b1b7c1f5011d8",
+        "m_SubObjectName": "cosmicube_winter2022_free",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "CosmicubePrefabRef": {
+        "m_AssetGUID": "3ae5050c13189ce4bae99ef901a368a7",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "podIconRef": {
+        "m_AssetGUID": "a06454d0feb68d549aaacdb135b62856",
+        "m_SubObjectName": "UI_currency_winter22_free",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "DateCreated": "10/7/2022",
+    "allUnlockables": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 8970649016776870151
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6838381317703017014
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1113367260691720093
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4616379460055712931
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1522896249032774486
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4293723428461341548
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -9079929722367312685
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2520285158809506895
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4016515731784336480
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1387478241407956848
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2899959880460912689
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3861963823286088533
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6020341108992976611
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2189284120407276575
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5237429008467333458
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1491604698711569244
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2371160756344234027
+        }
+    ],
+    "starCost": 0,
+    "beanCost": 2000,
+    "Order": 0,
+    "Free": 0,
+    "NotInStore": 0,
+    "XRange": {
+        "min": -0.20000000298023224,
+        "max": 0.20000000298023224
+    },
+    "YRange": {
+        "min": -0.5,
+        "max": 0.10000000149011612
+    },
+    "podId": "winter2022_free",
+    "productId": "cube_winter2022_free",
+    "cosmicubeName": "Gift Cube",
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2025,
+            "limitedMonth": 12,
+            "limitedDay": 1,
+            "limitedHour": 17,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 2025,
+            "limitedMonth": 12,
+            "limitedDay": 31,
+            "limitedHour": 17,
+            "limitedMinute": 0
+        }
+    },
+    "epicId": ""
+}

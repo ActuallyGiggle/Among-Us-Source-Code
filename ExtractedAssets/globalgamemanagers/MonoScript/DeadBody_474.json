@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeadBody",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 137,
+    "bytes[1]": 17,
+    "bytes[2]": 18,
+    "bytes[3]": 232,
+    "bytes[4]": 98,
+    "bytes[5]": 142,
+    "bytes[6]": 202,
+    "bytes[7]": 214,
+    "bytes[8]": 137,
+    "bytes[9]": 131,
+    "bytes[10]": 97,
+    "bytes[11]": 247,
+    "bytes[12]": 114,
+    "bytes[13]": 14,
+    "bytes[14]": 140,
+    "bytes[15]": 34
+  },
+  "m_ClassName": "DeadBody",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "Asteroid",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 71,
+    "bytes[1]": 113,
+    "bytes[2]": 141,
+    "bytes[3]": 206,
+    "bytes[4]": 6,
+    "bytes[5]": 174,
+    "bytes[6]": 86,
+    "bytes[7]": 80,
+    "bytes[8]": 73,
+    "bytes[9]": 28,
+    "bytes[10]": 174,
+    "bytes[11]": 11,
+    "bytes[12]": 171,
+    "bytes[13]": 177,
+    "bytes[14]": 198,
+    "bytes[15]": 6
+  },
+  "m_ClassName": "Asteroid",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

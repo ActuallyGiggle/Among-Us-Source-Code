@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 784456856049889669
+  },
+  "m_Name": "TileFootsteps",
+  "Clips": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8243392093201398425
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6223379751412625874
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7510418634591226701
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4133601265781810184
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1539511312293047290
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 567650524237128921
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3315779750754540953
+    }
+  ]
+}

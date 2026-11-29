@@ -1,0 +1,179 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_IS",
+  "StoreImageRef": {
+    "m_AssetGUID": "1909d160da1cd48fbad65fc89bab5306",
+    "m_SubObjectName": "cosmicube_Innersloth",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "cd6cceb16a49fd44fbeaa48a1218b649",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "71a0af619b98e4224b42fd62ace968fc",
+    "m_SubObjectName": "UI_Currency_Physical",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7798334842770290538
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6426656040535849295
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8708732917220096129
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3383002869475296955
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 600665559158506342
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6910072732363298365
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7756394683648640379
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4621412060805611803
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3000153742837304808
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5144989254496223132
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2066765566569417954
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3152782789461560630
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4482878954912270827
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -782685957199203785
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -936741641732905606
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8396361816434258672
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4609583124231140104
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2280581916420284290
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7793316175198983775
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5427178581528907636
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6751816368492220611
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6843567856813998009
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2990012779198221172
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2754251873607890108
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2777880871362752104
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 482944009822240696
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1619040326792699235
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7844148846671655543
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5242340548805407995
+    }
+  ],
+  "starCost": 50,
+  "beanCost": 0,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 1,
+  "XRange": {
+    "min": -0.550000011920929,
+    "max": 0.5299999713897705
+  },
+  "YRange": {
+    "min": -0.5099999904632568,
+    "max": 0.800000011920929
+  },
+  "podId": "innersloth",
+  "productId": "cube_innersloth",
+  "cosmicubeName": "Innersloth",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

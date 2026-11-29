@@ -1,0 +1,25 @@
+{
+  "m_Name": "TouchRegion",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 223,
+    "bytes[1]": 21,
+    "bytes[2]": 26,
+    "bytes[3]": 38,
+    "bytes[4]": 100,
+    "bytes[5]": 97,
+    "bytes[6]": 30,
+    "bytes[7]": 223,
+    "bytes[8]": 37,
+    "bytes[9]": 58,
+    "bytes[10]": 141,
+    "bytes[11]": 115,
+    "bytes[12]": 116,
+    "bytes[13]": 22,
+    "bytes[14]": 247,
+    "bytes[15]": 107
+  },
+  "m_ClassName": "TouchRegion",
+  "m_Namespace": "Rewired.ComponentControls",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

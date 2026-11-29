@@ -1,0 +1,25 @@
+{
+  "m_Name": "SpiritGuideCamera",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 127,
+    "bytes[1]": 230,
+    "bytes[2]": 129,
+    "bytes[3]": 113,
+    "bytes[4]": 210,
+    "bytes[5]": 23,
+    "bytes[6]": 201,
+    "bytes[7]": 231,
+    "bytes[8]": 170,
+    "bytes[9]": 84,
+    "bytes[10]": 232,
+    "bytes[11]": 221,
+    "bytes[12]": 83,
+    "bytes[13]": 30,
+    "bytes[14]": 115,
+    "bytes[15]": 170
+  },
+  "m_ClassName": "SpiritGuideCamera",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

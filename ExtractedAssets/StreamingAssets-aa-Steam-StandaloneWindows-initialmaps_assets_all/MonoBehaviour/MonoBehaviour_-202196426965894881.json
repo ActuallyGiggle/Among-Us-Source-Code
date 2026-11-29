@@ -1,0 +1,34 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -499558360721773973
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3868031993504377021
+  },
+  "m_Name": "",
+  "group": {
+    "m_FileID": 0,
+    "m_PathID": 3399760679734841272
+  },
+  "receivedImages": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6210025265392181134
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 707553298661795967
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6366451699990568251
+    }
+  ],
+  "popupSFX": {
+    "m_FileID": 0,
+    "m_PathID": 3439175802074962012
+  }
+}

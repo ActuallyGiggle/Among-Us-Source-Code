@@ -1,0 +1,25 @@
+{
+  "m_Name": "FindAGameManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 146,
+    "bytes[1]": 40,
+    "bytes[2]": 204,
+    "bytes[3]": 241,
+    "bytes[4]": 196,
+    "bytes[5]": 167,
+    "bytes[6]": 157,
+    "bytes[7]": 158,
+    "bytes[8]": 114,
+    "bytes[9]": 201,
+    "bytes[10]": 60,
+    "bytes[11]": 108,
+    "bytes[12]": 158,
+    "bytes[13]": 202,
+    "bytes[14]": 188,
+    "bytes[15]": 206
+  },
+  "m_ClassName": "FindAGameManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

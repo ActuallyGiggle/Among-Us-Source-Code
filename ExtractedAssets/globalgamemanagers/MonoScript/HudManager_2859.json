@@ -1,0 +1,25 @@
+{
+  "m_Name": "HudManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 59,
+    "bytes[1]": 251,
+    "bytes[2]": 72,
+    "bytes[3]": 238,
+    "bytes[4]": 204,
+    "bytes[5]": 204,
+    "bytes[6]": 247,
+    "bytes[7]": 91,
+    "bytes[8]": 61,
+    "bytes[9]": 110,
+    "bytes[10]": 30,
+    "bytes[11]": 19,
+    "bytes[12]": 111,
+    "bytes[13]": 166,
+    "bytes[14]": 208,
+    "bytes[15]": 24
+  },
+  "m_ClassName": "HudManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

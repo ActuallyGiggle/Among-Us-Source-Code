@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "ookamiMioView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": 8764935133682886295
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 1942836694951078853
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": -5830662387638131259
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": 634347686277565341
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 3182298891528495623
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 8775800202533065230
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

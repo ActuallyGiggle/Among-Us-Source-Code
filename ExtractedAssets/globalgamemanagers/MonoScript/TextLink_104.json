@@ -1,0 +1,25 @@
+{
+  "m_Name": "TextLink",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 217,
+    "bytes[1]": 93,
+    "bytes[2]": 59,
+    "bytes[3]": 2,
+    "bytes[4]": 49,
+    "bytes[5]": 142,
+    "bytes[6]": 217,
+    "bytes[7]": 130,
+    "bytes[8]": 184,
+    "bytes[9]": 147,
+    "bytes[10]": 48,
+    "bytes[11]": 134,
+    "bytes[12]": 76,
+    "bytes[13]": 135,
+    "bytes[14]": 207,
+    "bytes[15]": 238
+  },
+  "m_ClassName": "TextLink",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

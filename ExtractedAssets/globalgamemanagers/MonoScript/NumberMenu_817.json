@@ -1,0 +1,25 @@
+{
+  "m_Name": "NumberMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 153,
+    "bytes[1]": 209,
+    "bytes[2]": 100,
+    "bytes[3]": 13,
+    "bytes[4]": 185,
+    "bytes[5]": 144,
+    "bytes[6]": 95,
+    "bytes[7]": 206,
+    "bytes[8]": 248,
+    "bytes[9]": 253,
+    "bytes[10]": 80,
+    "bytes[11]": 69,
+    "bytes[12]": 26,
+    "bytes[13]": 153,
+    "bytes[14]": 174,
+    "bytes[15]": 162
+  },
+  "m_ClassName": "NumberMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

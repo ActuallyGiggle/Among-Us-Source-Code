@@ -1,0 +1,25 @@
+{
+  "m_Name": "FungleSurveillanceMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 67,
+    "bytes[1]": 17,
+    "bytes[2]": 4,
+    "bytes[3]": 242,
+    "bytes[4]": 221,
+    "bytes[5]": 99,
+    "bytes[6]": 158,
+    "bytes[7]": 132,
+    "bytes[8]": 142,
+    "bytes[9]": 54,
+    "bytes[10]": 107,
+    "bytes[11]": 165,
+    "bytes[12]": 67,
+    "bytes[13]": 36,
+    "bytes[14]": 139,
+    "bytes[15]": 209
+  },
+  "m_ClassName": "FungleSurveillanceMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

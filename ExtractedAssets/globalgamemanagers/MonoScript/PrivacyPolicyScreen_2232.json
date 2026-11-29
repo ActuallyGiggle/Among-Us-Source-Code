@@ -1,0 +1,25 @@
+{
+  "m_Name": "PrivacyPolicyScreen",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 158,
+    "bytes[1]": 117,
+    "bytes[2]": 41,
+    "bytes[3]": 169,
+    "bytes[4]": 192,
+    "bytes[5]": 74,
+    "bytes[6]": 156,
+    "bytes[7]": 61,
+    "bytes[8]": 131,
+    "bytes[9]": 249,
+    "bytes[10]": 254,
+    "bytes[11]": 195,
+    "bytes[12]": 66,
+    "bytes[13]": 71,
+    "bytes[14]": 80,
+    "bytes[15]": 168
+  },
+  "m_ClassName": "PrivacyPolicyScreen",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

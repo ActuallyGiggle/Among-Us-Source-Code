@@ -1,0 +1,72 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2443469718531793391
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5145285356036008477
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "AcceptedTime": {
+    "min": 0.33000001311302185,
+    "max": 0.6000000238418579
+  },
+  "col": {
+    "m_FileID": 0,
+    "m_PathID": 8437105083868607793
+  },
+  "redLight": {
+    "m_FileID": 0,
+    "m_PathID": 7244422407138727304
+  },
+  "greenLight": {
+    "m_FileID": 0,
+    "m_PathID": -3887143997335947527
+  },
+  "StatusText": {
+    "m_FileID": 0,
+    "m_PathID": 6524948187354482191
+  },
+  "AcceptSound": {
+    "m_FileID": 0,
+    "m_PathID": 657642452528888347
+  },
+  "DenySound": {
+    "m_FileID": 0,
+    "m_PathID": 221269596172080895
+  },
+  "CardMove": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3923710018173779605
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5154261613430997986
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3830320914548198740
+    }
+  ],
+  "WalletOut": {
+    "m_FileID": 0,
+    "m_PathID": 9092932652191537175
+  },
+  "dragTime": 0.0
+}

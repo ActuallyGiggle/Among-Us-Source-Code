@@ -1,0 +1,25 @@
+{
+  "m_Name": "DetectiveImpostorType",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 52,
+    "bytes[1]": 22,
+    "bytes[2]": 145,
+    "bytes[3]": 43,
+    "bytes[4]": 207,
+    "bytes[5]": 116,
+    "bytes[6]": 124,
+    "bytes[7]": 19,
+    "bytes[8]": 146,
+    "bytes[9]": 176,
+    "bytes[10]": 114,
+    "bytes[11]": 134,
+    "bytes[12]": 4,
+    "bytes[13]": 127,
+    "bytes[14]": 179,
+    "bytes[15]": 211
+  },
+  "m_ClassName": "DetectiveImpostorType",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

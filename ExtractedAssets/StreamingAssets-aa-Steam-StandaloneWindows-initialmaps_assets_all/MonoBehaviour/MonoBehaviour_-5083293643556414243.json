@@ -1,0 +1,30 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2085711392655518622
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -9035699213016876983
+  },
+  "m_Name": "",
+  "DialRange": {
+    "min": -110.0,
+    "max": 110.0
+  },
+  "collider": {
+    "m_FileID": 0,
+    "m_PathID": -7778688624180323027
+  },
+  "Value": 0.0,
+  "Engaged": 0,
+  "DialTrans": {
+    "m_FileID": 0,
+    "m_PathID": 2877064649148007131
+  },
+  "DialShadTrans": {
+    "m_FileID": 0,
+    "m_PathID": -8486166987788397103
+  }
+}

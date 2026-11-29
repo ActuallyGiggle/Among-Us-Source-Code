@@ -1,0 +1,25 @@
+{
+  "m_Name": "OneWayShadows",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 114,
+    "bytes[1]": 63,
+    "bytes[2]": 170,
+    "bytes[3]": 218,
+    "bytes[4]": 240,
+    "bytes[5]": 71,
+    "bytes[6]": 20,
+    "bytes[7]": 4,
+    "bytes[8]": 130,
+    "bytes[9]": 52,
+    "bytes[10]": 240,
+    "bytes[11]": 72,
+    "bytes[12]": 194,
+    "bytes[13]": 238,
+    "bytes[14]": 241,
+    "bytes[15]": 136
+  },
+  "m_ClassName": "OneWayShadows",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "TabGroup",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 206,
+    "bytes[1]": 121,
+    "bytes[2]": 32,
+    "bytes[3]": 105,
+    "bytes[4]": 190,
+    "bytes[5]": 220,
+    "bytes[6]": 15,
+    "bytes[7]": 47,
+    "bytes[8]": 56,
+    "bytes[9]": 237,
+    "bytes[10]": 145,
+    "bytes[11]": 242,
+    "bytes[12]": 237,
+    "bytes[13]": 96,
+    "bytes[14]": 51,
+    "bytes[15]": 103
+  },
+  "m_ClassName": "TabGroup",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

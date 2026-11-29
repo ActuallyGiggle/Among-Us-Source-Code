@@ -1,0 +1,25 @@
+{
+  "m_Name": "SpawnInMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 154,
+    "bytes[1]": 17,
+    "bytes[2]": 204,
+    "bytes[3]": 139,
+    "bytes[4]": 77,
+    "bytes[5]": 56,
+    "bytes[6]": 44,
+    "bytes[7]": 221,
+    "bytes[8]": 83,
+    "bytes[9]": 51,
+    "bytes[10]": 148,
+    "bytes[11]": 60,
+    "bytes[12]": 71,
+    "bytes[13]": 6,
+    "bytes[14]": 46,
+    "bytes[15]": 191
+  },
+  "m_ClassName": "SpawnInMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

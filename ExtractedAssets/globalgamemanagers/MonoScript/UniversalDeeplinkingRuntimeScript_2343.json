@@ -1,0 +1,25 @@
+{
+  "m_Name": "UniversalDeeplinkingRuntimeScript",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 107,
+    "bytes[1]": 55,
+    "bytes[2]": 161,
+    "bytes[3]": 176,
+    "bytes[4]": 230,
+    "bytes[5]": 129,
+    "bytes[6]": 247,
+    "bytes[7]": 61,
+    "bytes[8]": 180,
+    "bytes[9]": 101,
+    "bytes[10]": 177,
+    "bytes[11]": 198,
+    "bytes[12]": 251,
+    "bytes[13]": 43,
+    "bytes[14]": 143,
+    "bytes[15]": 136
+  },
+  "m_ClassName": "UniversalDeeplinkingRuntimeScript",
+  "m_Namespace": "ImaginationOverflow.UniversalDeepLinking",
+  "m_AssemblyName": "Assembly-CSharp-firstpass"
+}

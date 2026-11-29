@@ -1,0 +1,25 @@
+{
+  "m_Name": "SimpleCombinedKeyboardMouseRemapping",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 7,
+    "bytes[1]": 246,
+    "bytes[2]": 112,
+    "bytes[3]": 99,
+    "bytes[4]": 91,
+    "bytes[5]": 54,
+    "bytes[6]": 84,
+    "bytes[7]": 46,
+    "bytes[8]": 73,
+    "bytes[9]": 249,
+    "bytes[10]": 135,
+    "bytes[11]": 72,
+    "bytes[12]": 110,
+    "bytes[13]": 225,
+    "bytes[14]": 98,
+    "bytes[15]": 235
+  },
+  "m_ClassName": "SimpleCombinedKeyboardMouseRemapping",
+  "m_Namespace": "Rewired.Demos",
+  "m_AssemblyName": "Assembly-CSharp"
+}

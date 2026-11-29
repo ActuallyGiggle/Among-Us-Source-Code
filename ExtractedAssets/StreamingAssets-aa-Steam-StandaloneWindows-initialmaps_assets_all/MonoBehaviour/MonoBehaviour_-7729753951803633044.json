@@ -1,0 +1,77 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 4429614753399613271
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1776019273721879679
+  },
+  "m_Name": "",
+  "mushroomCollider": {
+    "m_FileID": 0,
+    "m_PathID": 6415615314390613654
+  },
+  "mushroom": {
+    "m_FileID": 0,
+    "m_PathID": 7471164039067791631
+  },
+  "spores": {
+    "m_FileID": 0,
+    "m_PathID": 8219154873181006433
+  },
+  "sporeMask": {
+    "m_FileID": 0,
+    "m_PathID": -821746163685591445
+  },
+  "id": 2,
+  "mushroomAnimator": {
+    "m_FileID": 0,
+    "m_PathID": -7365158352202263183
+  },
+  "mushroomIdle": {
+    "m_FileID": 0,
+    "m_PathID": 4968048261674479887
+  },
+  "mushroomAppear": {
+    "m_FileID": 0,
+    "m_PathID": 6888846638760390941
+  },
+  "mushroomSteppedOn": {
+    "m_FileID": 0,
+    "m_PathID": -5820758445668567159
+  },
+  "sporeCloudAnimator": {
+    "m_FileID": 0,
+    "m_PathID": 2179857954896314963
+  },
+  "sporeCloudMaskAnimator": {
+    "m_FileID": 0,
+    "m_PathID": -7885692453784749065
+  },
+  "sporeCloudIdle": {
+    "m_FileID": 0,
+    "m_PathID": -5763079573199548473
+  },
+  "sporeCloudAppear": {
+    "m_FileID": 0,
+    "m_PathID": 551075319742939069
+  },
+  "sporeCloudDisappear": {
+    "m_FileID": 0,
+    "m_PathID": 1220617986705219061
+  },
+  "secondsBetweenSporeReleases": 17.0,
+  "secondsSporeIsActive": 5.0,
+  "secondsSporeReappearsFor": 2.0,
+  "secondsSporeFade": 1.0,
+  "spawnSound": {
+    "m_FileID": 0,
+    "m_PathID": 5538877061414106801
+  },
+  "activateSporeSound": {
+    "m_FileID": 0,
+    "m_PathID": -1658541013910411429
+  }
+}

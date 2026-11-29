@@ -1,0 +1,25 @@
+{
+  "m_Name": "DebugTapToOpenButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 194,
+    "bytes[1]": 12,
+    "bytes[2]": 143,
+    "bytes[3]": 21,
+    "bytes[4]": 210,
+    "bytes[5]": 96,
+    "bytes[6]": 228,
+    "bytes[7]": 103,
+    "bytes[8]": 165,
+    "bytes[9]": 146,
+    "bytes[10]": 123,
+    "bytes[11]": 141,
+    "bytes[12]": 193,
+    "bytes[13]": 81,
+    "bytes[14]": 107,
+    "bytes[15]": 35
+  },
+  "m_ClassName": "DebugTapToOpenButton",
+  "m_Namespace": "Innersloth.DebugTool",
+  "m_AssemblyName": "Assembly-CSharp"
+}

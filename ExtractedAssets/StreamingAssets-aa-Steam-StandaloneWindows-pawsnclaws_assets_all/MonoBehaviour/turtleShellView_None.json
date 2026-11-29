@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "turtleShellView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -5204747753907428560
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": 2033937000380197255
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": -5204747753907428560
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": 2033937000380197255
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": -3775433594749916939
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 4829180057031956972
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

@@ -1,0 +1,25 @@
+//////////////////////////////////////////
+//
+// NOTE: This is *not* a valid shader file
+//
+///////////////////////////////////////////
+Shader "Unlit/ReplaceColorShader" {
+Properties {
+
+_MainTex ("Texture", 2D) = "white" { }
+
+_AddColor ("Add Color", Color) = (0,0,0,0)
+
+_MultColor ("Mult Color", Color) = (1,1,1,1)
+
+}
+SubShader {
+ LOD 100
+ Tags { "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+ Pass {
+  LOD 100
+  Tags { "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+  GpuProgramID 60767
+}
+}
+}

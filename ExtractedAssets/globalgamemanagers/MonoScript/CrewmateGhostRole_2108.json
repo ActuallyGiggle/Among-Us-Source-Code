@@ -1,0 +1,25 @@
+{
+  "m_Name": "CrewmateGhostRole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 66,
+    "bytes[1]": 248,
+    "bytes[2]": 199,
+    "bytes[3]": 255,
+    "bytes[4]": 220,
+    "bytes[5]": 16,
+    "bytes[6]": 57,
+    "bytes[7]": 188,
+    "bytes[8]": 126,
+    "bytes[9]": 205,
+    "bytes[10]": 236,
+    "bytes[11]": 32,
+    "bytes[12]": 159,
+    "bytes[13]": 118,
+    "bytes[14]": 156,
+    "bytes[15]": 107
+  },
+  "m_ClassName": "CrewmateGhostRole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "TriggerBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 171,
+    "bytes[1]": 20,
+    "bytes[2]": 107,
+    "bytes[3]": 155,
+    "bytes[4]": 69,
+    "bytes[5]": 106,
+    "bytes[6]": 10,
+    "bytes[7]": 200,
+    "bytes[8]": 145,
+    "bytes[9]": 125,
+    "bytes[10]": 137,
+    "bytes[11]": 42,
+    "bytes[12]": 63,
+    "bytes[13]": 46,
+    "bytes[14]": 63,
+    "bytes[15]": 75
+  },
+  "m_ClassName": "TriggerBehaviour",
+  "m_Namespace": "UnityEngine.ProBuilder",
+  "m_AssemblyName": "Unity.ProBuilder"
+}

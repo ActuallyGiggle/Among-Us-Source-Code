@@ -1,0 +1,25 @@
+{
+  "m_Name": "EditAccountUsername",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 158,
+    "bytes[1]": 28,
+    "bytes[2]": 218,
+    "bytes[3]": 157,
+    "bytes[4]": 66,
+    "bytes[5]": 22,
+    "bytes[6]": 162,
+    "bytes[7]": 127,
+    "bytes[8]": 60,
+    "bytes[9]": 185,
+    "bytes[10]": 76,
+    "bytes[11]": 168,
+    "bytes[12]": 122,
+    "bytes[13]": 88,
+    "bytes[14]": 216,
+    "bytes[15]": 211
+  },
+  "m_ClassName": "EditAccountUsername",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

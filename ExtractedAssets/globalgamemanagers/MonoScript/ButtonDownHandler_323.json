@@ -1,0 +1,25 @@
+{
+  "m_Name": "ButtonDownHandler",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 251,
+    "bytes[1]": 39,
+    "bytes[2]": 132,
+    "bytes[3]": 141,
+    "bytes[4]": 72,
+    "bytes[5]": 122,
+    "bytes[6]": 183,
+    "bytes[7]": 210,
+    "bytes[8]": 56,
+    "bytes[9]": 164,
+    "bytes[10]": 120,
+    "bytes[11]": 17,
+    "bytes[12]": 218,
+    "bytes[13]": 113,
+    "bytes[14]": 8,
+    "bytes[15]": 184
+  },
+  "m_ClassName": "ButtonDownHandler",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

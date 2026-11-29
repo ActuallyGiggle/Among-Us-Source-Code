@@ -1,0 +1,25 @@
+{
+  "m_Name": "CollectVegetablesMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 108,
+    "bytes[1]": 211,
+    "bytes[2]": 94,
+    "bytes[3]": 111,
+    "bytes[4]": 15,
+    "bytes[5]": 79,
+    "bytes[6]": 150,
+    "bytes[7]": 78,
+    "bytes[8]": 12,
+    "bytes[9]": 184,
+    "bytes[10]": 69,
+    "bytes[11]": 101,
+    "bytes[12]": 43,
+    "bytes[13]": 222,
+    "bytes[14]": 94,
+    "bytes[15]": 27
+  },
+  "m_ClassName": "CollectVegetablesMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

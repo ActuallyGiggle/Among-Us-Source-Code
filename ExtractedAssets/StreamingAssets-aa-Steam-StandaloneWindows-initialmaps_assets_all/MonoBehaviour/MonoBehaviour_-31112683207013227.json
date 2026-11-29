@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2412212851078712262
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 9182602188986978832
+  },
+  "m_Name": "",
+  "background": {
+    "m_FileID": 0,
+    "m_PathID": -5397738049300375504
+  },
+  "icon": {
+    "m_FileID": 0,
+    "m_PathID": 1022682485261733609
+  },
+  "button": {
+    "m_FileID": 0,
+    "m_PathID": -637034835454448234
+  }
+}

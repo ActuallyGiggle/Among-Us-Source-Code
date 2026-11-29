@@ -1,0 +1,32 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8125101232881369927
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5662442957322648242
+  },
+  "m_Name": "",
+  "myConsole": {
+    "m_FileID": 0,
+    "m_PathID": -3211684792311944365
+  },
+  "Image": {
+    "m_FileID": 0,
+    "m_PathID": 7171008673711958376
+  },
+  "Normal": {
+    "m_FileID": 0,
+    "m_PathID": -1123837305972558024
+  },
+  "MeltdownNeed": {
+    "m_FileID": 0,
+    "m_PathID": -6720577817250368436
+  },
+  "MeltdownReady": {
+    "m_FileID": 0,
+    "m_PathID": -7276030700060474664
+  }
+}

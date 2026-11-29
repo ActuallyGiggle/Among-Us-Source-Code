@@ -1,0 +1,25 @@
+{
+  "m_Name": "RoleOptionSetting",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 172,
+    "bytes[1]": 76,
+    "bytes[2]": 186,
+    "bytes[3]": 28,
+    "bytes[4]": 65,
+    "bytes[5]": 216,
+    "bytes[6]": 0,
+    "bytes[7]": 119,
+    "bytes[8]": 109,
+    "bytes[9]": 125,
+    "bytes[10]": 97,
+    "bytes[11]": 17,
+    "bytes[12]": 80,
+    "bytes[13]": 219,
+    "bytes[14]": 11,
+    "bytes[15]": 126
+  },
+  "m_ClassName": "RoleOptionSetting",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "StringGameSetting",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 194,
+    "bytes[1]": 211,
+    "bytes[2]": 138,
+    "bytes[3]": 135,
+    "bytes[4]": 132,
+    "bytes[5]": 172,
+    "bytes[6]": 118,
+    "bytes[7]": 238,
+    "bytes[8]": 55,
+    "bytes[9]": 192,
+    "bytes[10]": 232,
+    "bytes[11]": 160,
+    "bytes[12]": 89,
+    "bytes[13]": 197,
+    "bytes[14]": 27,
+    "bytes[15]": 185
+  },
+  "m_ClassName": "StringGameSetting",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

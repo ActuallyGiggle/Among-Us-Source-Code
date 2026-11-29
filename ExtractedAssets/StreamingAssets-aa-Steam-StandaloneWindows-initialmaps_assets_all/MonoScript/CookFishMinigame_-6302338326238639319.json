@@ -1,0 +1,25 @@
+{
+  "m_Name": "CookFishMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 185,
+    "bytes[1]": 10,
+    "bytes[2]": 2,
+    "bytes[3]": 158,
+    "bytes[4]": 129,
+    "bytes[5]": 200,
+    "bytes[6]": 19,
+    "bytes[7]": 40,
+    "bytes[8]": 127,
+    "bytes[9]": 139,
+    "bytes[10]": 0,
+    "bytes[11]": 68,
+    "bytes[12]": 35,
+    "bytes[13]": 69,
+    "bytes[14]": 45,
+    "bytes[15]": 250
+  },
+  "m_ClassName": "CookFishMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

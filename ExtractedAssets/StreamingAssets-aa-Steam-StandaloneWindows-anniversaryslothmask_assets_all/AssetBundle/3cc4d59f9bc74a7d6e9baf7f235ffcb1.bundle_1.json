@@ -1,0 +1,84 @@
+{
+  "m_Name": "3cc4d59f9bc74a7d6e9baf7f235ffcb1.bundle",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2743989221936199420
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -531100199228488055
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3496303418222335474
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4067096680575078228
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6037858891090055130
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2063712927531374831
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3021539333822782229
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4537119913819049343
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6627838257348346149
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7653655920242485729
+    }
+  ],
+  "m_Container": [
+    [
+      "Assets/Cosmetics/Previews/PreviewData/visor_slothmaskPreviewData.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 4,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3496303418222335474
+        }
+      }
+    ],
+    [
+      "Assets/Cosmetics/Visors/15.8-Anniversary/slothmaskView.asset",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 6,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 2063712927531374831
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "3cc4d59f9bc74a7d6e9baf7f235ffcb1.bundle",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 1,
+  "m_PathFlags": 0,
+  "m_SceneHashes": []
+}

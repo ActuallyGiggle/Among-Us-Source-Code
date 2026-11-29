@@ -1,0 +1,161 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4660149181208590558
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1984071165094873658
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "LeftSide": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 8851941245300399329
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4491964529995277981
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5567015658332602592
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4061910192477910998
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4713581872344781711
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3192680710495834674
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8954331956297287129
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8224087502838307846
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5202005851899128836
+    }
+  ],
+  "Buttons": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4436263751846329973
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2695339797044324748
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 460276565978040930
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4564903171885409492
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6456348930821853738
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4006336442720407268
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6802285997785508088
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1735719089598942271
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8046814448518217449
+    }
+  ],
+  "LeftLights": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1866786612163520211
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7117502675209901611
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7069711156149242633
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3376690350397263194
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1195379755302671154
+    }
+  ],
+  "RightLights": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7751651932469470421
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7349360948739750442
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3488221296434365521
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8385992031392855794
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4474648398296519863
+    }
+  ],
+  "ButtonPressSound": {
+    "m_FileID": 0,
+    "m_PathID": 6803402662568542744
+  },
+  "FailSound": {
+    "m_FileID": 0,
+    "m_PathID": -6282027527629471024
+  },
+  "selectorHighlightObject": {
+    "m_FileID": 0,
+    "m_PathID": -5001745282133612812
+  },
+  "diagonalRoundingWidth": 0.6000000238418579,
+  "inputAngleIndex": -1.0,
+  "roundDownIndex": 0,
+  "roundUpIndex": 0
+}

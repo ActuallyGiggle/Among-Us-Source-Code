@@ -1,0 +1,25 @@
+{
+  "m_Name": "QuickChatMenuVoteTimer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 88,
+    "bytes[1]": 47,
+    "bytes[2]": 235,
+    "bytes[3]": 252,
+    "bytes[4]": 54,
+    "bytes[5]": 40,
+    "bytes[6]": 2,
+    "bytes[7]": 185,
+    "bytes[8]": 40,
+    "bytes[9]": 118,
+    "bytes[10]": 21,
+    "bytes[11]": 29,
+    "bytes[12]": 231,
+    "bytes[13]": 150,
+    "bytes[14]": 207,
+    "bytes[15]": 188
+  },
+  "m_ClassName": "QuickChatMenuVoteTimer",
+  "m_Namespace": "AmongUs.QuickChat",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "TwitchLinker",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 227,
+    "bytes[1]": 176,
+    "bytes[2]": 9,
+    "bytes[3]": 63,
+    "bytes[4]": 37,
+    "bytes[5]": 167,
+    "bytes[6]": 242,
+    "bytes[7]": 128,
+    "bytes[8]": 178,
+    "bytes[9]": 207,
+    "bytes[10]": 196,
+    "bytes[11]": 119,
+    "bytes[12]": 167,
+    "bytes[13]": 118,
+    "bytes[14]": 206,
+    "bytes[15]": 41
+  },
+  "m_ClassName": "TwitchLinker",
+  "m_Namespace": "Twitch",
+  "m_AssemblyName": "Assembly-CSharp"
+}

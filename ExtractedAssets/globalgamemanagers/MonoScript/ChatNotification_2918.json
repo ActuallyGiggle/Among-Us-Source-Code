@@ -1,0 +1,25 @@
+{
+  "m_Name": "ChatNotification",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 48,
+    "bytes[1]": 32,
+    "bytes[2]": 224,
+    "bytes[3]": 180,
+    "bytes[4]": 172,
+    "bytes[5]": 119,
+    "bytes[6]": 118,
+    "bytes[7]": 148,
+    "bytes[8]": 9,
+    "bytes[9]": 122,
+    "bytes[10]": 117,
+    "bytes[11]": 125,
+    "bytes[12]": 148,
+    "bytes[13]": 124,
+    "bytes[14]": 49,
+    "bytes[15]": 68
+  },
+  "m_ClassName": "ChatNotification",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

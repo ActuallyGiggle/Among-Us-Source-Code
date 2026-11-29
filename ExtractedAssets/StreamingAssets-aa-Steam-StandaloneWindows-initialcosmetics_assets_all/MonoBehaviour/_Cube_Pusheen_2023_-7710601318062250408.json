@@ -1,0 +1,171 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_Pusheen_2023",
+  "StoreImageRef": {
+    "m_AssetGUID": "61aa2b264033b2446bcd84164081ddec",
+    "m_SubObjectName": "cosmicube_pusheen",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "c0e4582888936a046a6b5ad03cd75151",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "3e244ee34a97bc5439b291eb45287cd0",
+    "m_SubObjectName": "UI_currency_2023_pusheen_paid",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "4/19/2023",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -651978859214846089
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5642010492173040739
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4317105945530383918
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5017982093373890129
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3755387516286144763
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7332281215964334238
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3004932353151360017
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7516780336248450863
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3901589812796136886
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5521672384531674804
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4158988576077252060
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2018248481159625730
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3196078945685107037
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4793376674389399976
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4671914949693217561
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6842998902375830832
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6920600403055739858
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5149086743076235213
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6665228805197432317
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 677097137108906937
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7869361374578676768
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5996908155615326903
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4485486962805955462
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5234938796407391840
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1537027577169068851
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6577307261933425842
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4842883186677726034
+    }
+  ],
+  "starCost": 110,
+  "beanCost": 0,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": 0.0,
+    "max": 0.6499999761581421
+  },
+  "YRange": {
+    "min": -0.3499999940395355,
+    "max": 0.6000000238418579
+  },
+  "podId": "pusheen_2023",
+  "productId": "cube_pusheen_2023",
+  "cosmicubeName": "Pusheen",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2025,
+      "limitedMonth": 7,
+      "limitedDay": 22,
+      "limitedHour": 17,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2025,
+      "limitedMonth": 10,
+      "limitedDay": 22,
+      "limitedHour": 17,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

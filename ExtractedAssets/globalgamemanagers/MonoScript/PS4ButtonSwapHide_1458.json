@@ -1,0 +1,25 @@
+{
+  "m_Name": "PS4ButtonSwapHide",
+  "m_ExecutionOrder": -500,
+  "m_PropertiesHash": {
+    "bytes[0]": 70,
+    "bytes[1]": 114,
+    "bytes[2]": 102,
+    "bytes[3]": 202,
+    "bytes[4]": 107,
+    "bytes[5]": 151,
+    "bytes[6]": 25,
+    "bytes[7]": 64,
+    "bytes[8]": 128,
+    "bytes[9]": 134,
+    "bytes[10]": 166,
+    "bytes[11]": 106,
+    "bytes[12]": 146,
+    "bytes[13]": 248,
+    "bytes[14]": 194,
+    "bytes[15]": 93
+  },
+  "m_ClassName": "PS4ButtonSwapHide",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

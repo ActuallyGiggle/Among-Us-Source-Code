@@ -1,0 +1,25 @@
+{
+  "m_Name": "AlphaPulse",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 98,
+    "bytes[1]": 83,
+    "bytes[2]": 61,
+    "bytes[3]": 38,
+    "bytes[4]": 223,
+    "bytes[5]": 123,
+    "bytes[6]": 206,
+    "bytes[7]": 162,
+    "bytes[8]": 140,
+    "bytes[9]": 250,
+    "bytes[10]": 186,
+    "bytes[11]": 112,
+    "bytes[12]": 93,
+    "bytes[13]": 75,
+    "bytes[14]": 32,
+    "bytes[15]": 67
+  },
+  "m_ClassName": "AlphaPulse",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

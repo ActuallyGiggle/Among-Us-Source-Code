@@ -1,0 +1,83 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -865256274999186144
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7533472073383583399
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "parts": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5416811883054576682
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1003024755957292865
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6431351736090328830
+    }
+  ],
+  "inventoryParts": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1243726128883615896
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3434898447071888659
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1302963342943432769
+    }
+  ],
+  "boxLid": {
+    "m_FileID": 0,
+    "m_PathID": 8569218448176130172
+  },
+  "boxOpen": {
+    "m_FileID": 0,
+    "m_PathID": -5905282008603199460
+  },
+  "hand": {
+    "m_FileID": 0,
+    "m_PathID": 4249107638130808923
+  },
+  "openToolboxSfx": {
+    "m_FileID": 0,
+    "m_PathID": 2282298408443159826
+  },
+  "pickUpSfx": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2536058189007606295
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4752578505409101943
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -715641887003692890
+    }
+  ]
+}

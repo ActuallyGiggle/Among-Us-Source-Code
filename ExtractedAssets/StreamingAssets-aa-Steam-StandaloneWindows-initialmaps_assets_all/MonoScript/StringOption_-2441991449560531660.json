@@ -1,0 +1,25 @@
+{
+  "m_Name": "StringOption",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 29,
+    "bytes[1]": 157,
+    "bytes[2]": 149,
+    "bytes[3]": 110,
+    "bytes[4]": 39,
+    "bytes[5]": 8,
+    "bytes[6]": 79,
+    "bytes[7]": 67,
+    "bytes[8]": 79,
+    "bytes[9]": 234,
+    "bytes[10]": 229,
+    "bytes[11]": 118,
+    "bytes[12]": 196,
+    "bytes[13]": 159,
+    "bytes[14]": 64,
+    "bytes[15]": 41
+  },
+  "m_ClassName": "StringOption",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

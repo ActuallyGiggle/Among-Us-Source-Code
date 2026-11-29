@@ -1,0 +1,57 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7661107378143495248
+  },
+  "m_Name": "ReferenceData",
+  "userFacingVersion": "",
+  "privacyPolicyVersion": 0,
+  "credits": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "cosmicubes": [],
+  "starBundles": [],
+  "pets": [],
+  "hats": [],
+  "skins": [],
+  "visors": [],
+  "nameplates": [],
+  "bundles": [],
+  "CosmeticBlacklist": [],
+  "LongModeBlacklist": [],
+  "languages": [],
+  "FeaturedItemGroups": [],
+  "Groups": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "AprilFoolLimitedTime": {
+    "timeStart": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 0,
+      "limitedMonth": 0,
+      "limitedDay": 0,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "StoreBundlesVersion": "05/06/2022",
+  "StoreHatsVersion": "05/06/2022",
+  "StoreOutfitsVersion": "05/06/2022",
+  "StorePetsVersion": "05/06/2022",
+  "StoreNameplatesVersion": "05/06/2022",
+  "StoreVisorsVersion": "05/06/2022",
+  "StoreCubesVersion": "05/06/2022"
+}

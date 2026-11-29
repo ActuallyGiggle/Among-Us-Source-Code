@@ -1,0 +1,44 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Destiny 2 Cube 2023",
+  "ids": [
+    "hat_caiatl",
+    "hat_chalice",
+    "hat_erisMorn",
+    "hat_hunter",
+    "hat_maraSov",
+    "hat_osiris",
+    "hat_pyramid",
+    "hat_saint14",
+    "hat_savathun",
+    "hat_shaxx",
+    "hat_starhorse",
+    "hat_titan",
+    "hat_warlock",
+    "nameplate_hunter",
+    "nameplate_lightfall",
+    "nameplate_titan",
+    "nameplate_warlock",
+    "pet_D2GhostPet",
+    "pet_D2PoukaPet",
+    "pet_D2WormPet",
+    "skin_D2Hunter",
+    "skin_D2Osiris",
+    "skin_D2Saint14",
+    "skin_D2Shaxx",
+    "skin_D2Titan",
+    "skin_D2Warlock",
+    "visor_eliksni",
+    "visor_erisBandage",
+    "visor_savathun"
+  ],
+  "date": "2023-1-11"
+}

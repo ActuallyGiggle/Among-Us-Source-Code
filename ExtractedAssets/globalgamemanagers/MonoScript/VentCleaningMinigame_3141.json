@@ -1,0 +1,25 @@
+{
+  "m_Name": "VentCleaningMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 50,
+    "bytes[1]": 247,
+    "bytes[2]": 86,
+    "bytes[3]": 42,
+    "bytes[4]": 171,
+    "bytes[5]": 205,
+    "bytes[6]": 159,
+    "bytes[7]": 59,
+    "bytes[8]": 226,
+    "bytes[9]": 119,
+    "bytes[10]": 196,
+    "bytes[11]": 154,
+    "bytes[12]": 253,
+    "bytes[13]": 188,
+    "bytes[14]": 42,
+    "bytes[15]": 248
+  },
+  "m_ClassName": "VentCleaningMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

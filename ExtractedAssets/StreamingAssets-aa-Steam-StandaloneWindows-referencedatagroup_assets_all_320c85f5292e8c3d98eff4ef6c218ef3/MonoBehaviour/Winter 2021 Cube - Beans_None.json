@@ -1,0 +1,37 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Winter 2021 Cube - Beans",
+    "ids": [
+        "hat_w21_candycane_blue",
+        "hat_w21_candycane_bubble",
+        "hat_w21_candycane_chocolate",
+        "hat_w21_candycane_mint",
+        "hat_w21_lights_white",
+        "hat_w21_lights_yellow",
+        "hat_w21_present_evil",
+        "hat_w21_present_greenyellow",
+        "hat_w21_present_redwhite",
+        "hat_w21_present_whiteblue",
+        "hat_w21_santa_evil",
+        "hat_w21_santa_green",
+        "hat_w21_santa_mint",
+        "hat_w21_santa_pink",
+        "hat_w21_santa_white",
+        "hat_w21_santa_yellow",
+        "hat_w21_snowman_evil",
+        "hat_w21_snowman_greenred",
+        "hat_w21_snowman_redgreen",
+        "hat_w21_snowman_swe",
+        "skin_w21_tree",
+        "visor_w21_nye"
+    ],
+    "date": "2021-12-24"
+}

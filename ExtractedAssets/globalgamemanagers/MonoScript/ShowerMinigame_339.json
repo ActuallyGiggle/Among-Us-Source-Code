@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShowerMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 232,
+    "bytes[1]": 242,
+    "bytes[2]": 39,
+    "bytes[3]": 235,
+    "bytes[4]": 247,
+    "bytes[5]": 30,
+    "bytes[6]": 77,
+    "bytes[7]": 187,
+    "bytes[8]": 18,
+    "bytes[9]": 208,
+    "bytes[10]": 35,
+    "bytes[11]": 94,
+    "bytes[12]": 79,
+    "bytes[13]": 82,
+    "bytes[14]": 221,
+    "bytes[15]": 167
+  },
+  "m_ClassName": "ShowerMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

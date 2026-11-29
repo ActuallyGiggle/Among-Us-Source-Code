@@ -1,0 +1,89 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7768941954876742567
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4927762629639449153
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "mushroomInvisibleSeconds": {
+    "min": 0.0,
+    "max": 5.0
+  },
+  "mushroomVisibleSeconds": {
+    "min": 1.0,
+    "max": 3.0
+  },
+  "counterText": {
+    "m_FileID": 0,
+    "m_PathID": 3623545600242572748
+  },
+  "spawnPoints": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -939840236593354860
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4971755667747364433
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8283269093598395912
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4125900376292769845
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1595762788239975629
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -576604858689098023
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7809611310460222081
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5480154653482167296
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4945458747041970996
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 497572040786184968
+    }
+  ],
+  "mushroomVariants": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4448488853896999050
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5643012240672801173
+    }
+  ]
+}

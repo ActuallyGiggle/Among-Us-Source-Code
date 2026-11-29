@@ -1,0 +1,25 @@
+{
+  "m_Name": "TumbleBoxBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 41,
+    "bytes[1]": 120,
+    "bytes[2]": 47,
+    "bytes[3]": 210,
+    "bytes[4]": 62,
+    "bytes[5]": 67,
+    "bytes[6]": 113,
+    "bytes[7]": 151,
+    "bytes[8]": 95,
+    "bytes[9]": 58,
+    "bytes[10]": 60,
+    "bytes[11]": 169,
+    "bytes[12]": 223,
+    "bytes[13]": 69,
+    "bytes[14]": 9,
+    "bytes[15]": 155
+  },
+  "m_ClassName": "TumbleBoxBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlatformIdentifier",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 213,
+    "bytes[1]": 199,
+    "bytes[2]": 224,
+    "bytes[3]": 1,
+    "bytes[4]": 189,
+    "bytes[5]": 65,
+    "bytes[6]": 121,
+    "bytes[7]": 15,
+    "bytes[8]": 70,
+    "bytes[9]": 198,
+    "bytes[10]": 78,
+    "bytes[11]": 12,
+    "bytes[12]": 14,
+    "bytes[13]": 46,
+    "bytes[14]": 249,
+    "bytes[15]": 153
+  },
+  "m_ClassName": "PlatformIdentifier",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Food Cube - Beans",
+    "ids": [
+        "hat_BananaGreen",
+        "hat_BananaPurple",
+        "hat_cheeseBleu",
+        "hat_cheeseMoldy",
+        "hat_cheeseSwiss",
+        "hat_ChefWhiteBlue",
+        "hat_cherryOrange",
+        "hat_cherryPink",
+        "hat_chocolateCandy",
+        "hat_chocolateMatcha",
+        "hat_chocolateVanillaStrawb",
+        "hat_croissant",
+        "hat_eggGreen",
+        "hat_eggYellow",
+        "hat_IceCreamMatcha",
+        "hat_IceCreamMint",
+        "hat_IceCreamNeo",
+        "hat_IceCreamStrawberry",
+        "hat_IceCreamUbe",
+        "hat_IceCreamVanilla",
+        "hat_sausage",
+        "nameplate_Croissant",
+        "nameplate_Lemon",
+        "nameplate_Orange",
+        "skin_ApronGreen",
+        "skin_ChefBlue",
+        "skin_ChefRed",
+        "visor_lollipopCrew",
+        "visor_lollipopLemon",
+        "visor_lollipopLime"
+    ],
+    "date": "2022-07-19"
+}

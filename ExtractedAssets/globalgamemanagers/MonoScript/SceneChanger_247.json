@@ -1,0 +1,25 @@
+{
+  "m_Name": "SceneChanger",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 25,
+    "bytes[1]": 79,
+    "bytes[2]": 91,
+    "bytes[3]": 241,
+    "bytes[4]": 40,
+    "bytes[5]": 226,
+    "bytes[6]": 220,
+    "bytes[7]": 142,
+    "bytes[8]": 205,
+    "bytes[9]": 231,
+    "bytes[10]": 53,
+    "bytes[11]": 203,
+    "bytes[12]": 250,
+    "bytes[13]": 40,
+    "bytes[14]": 36,
+    "bytes[15]": 14
+  },
+  "m_ClassName": "SceneChanger",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

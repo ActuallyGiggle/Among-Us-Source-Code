@@ -1,0 +1,25 @@
+{
+  "m_Name": "HideAndSeekManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 109,
+    "bytes[1]": 161,
+    "bytes[2]": 24,
+    "bytes[3]": 207,
+    "bytes[4]": 93,
+    "bytes[5]": 90,
+    "bytes[6]": 136,
+    "bytes[7]": 80,
+    "bytes[8]": 119,
+    "bytes[9]": 95,
+    "bytes[10]": 35,
+    "bytes[11]": 149,
+    "bytes[12]": 136,
+    "bytes[13]": 179,
+    "bytes[14]": 174,
+    "bytes[15]": 45
+  },
+  "m_ClassName": "HideAndSeekManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

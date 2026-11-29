@@ -1,0 +1,25 @@
+{
+  "m_Name": "AutoMultistageMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 150,
+    "bytes[1]": 197,
+    "bytes[2]": 38,
+    "bytes[3]": 174,
+    "bytes[4]": 153,
+    "bytes[5]": 6,
+    "bytes[6]": 31,
+    "bytes[7]": 167,
+    "bytes[8]": 19,
+    "bytes[9]": 77,
+    "bytes[10]": 17,
+    "bytes[11]": 247,
+    "bytes[12]": 7,
+    "bytes[13]": 120,
+    "bytes[14]": 210,
+    "bytes[15]": 79
+  },
+  "m_ClassName": "AutoMultistageMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

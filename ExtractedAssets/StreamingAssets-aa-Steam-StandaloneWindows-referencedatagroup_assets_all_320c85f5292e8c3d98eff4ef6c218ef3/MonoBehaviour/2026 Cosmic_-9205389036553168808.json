@@ -1,0 +1,41 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "2026 Cosmic",
+  "ids": [
+    "hat_bday_guard",
+    "pet_cosmic_cat",
+    "skin_cosmic_rocket",
+    "visor_cosmic_alien",
+    "visor_cosmic_infinity",
+    "visor_cosmic_nebula",
+    "visor_cosmic_stars",
+    "visor_cosmic_sunglasses",
+    "visor_cosmic_threeEyes",
+    "nameplate_cosmic_launch",
+    "nameplate_cosmic_nebula",
+    "nameplate_cosmic_rings",
+    "hat_cosmic_alienAntenna",
+    "hat_cosmic_hood",
+    "hat_cosmic_lure",
+    "hat_cosmic_cosmonaut",
+    "hat_cosmic_meteor",
+    "hat_cosmic_moon",
+    "hat_cosmic_rings",
+    "hat_cosmic_crash",
+    "hat_cosmic_rocket",
+    "hat_cosmic_satellite",
+    "hat_cosmic_starAntenna",
+    "hat_cosmic_star",
+    "hat_cosmic_sun",
+    "hat_cosmic_telescope"
+  ],
+  "date": "2026-6-6"
+}

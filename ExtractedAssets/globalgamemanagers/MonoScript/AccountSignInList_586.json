@@ -1,0 +1,25 @@
+{
+  "m_Name": "AccountSignInList",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 217,
+    "bytes[1]": 103,
+    "bytes[2]": 102,
+    "bytes[3]": 158,
+    "bytes[4]": 61,
+    "bytes[5]": 123,
+    "bytes[6]": 100,
+    "bytes[7]": 9,
+    "bytes[8]": 221,
+    "bytes[9]": 67,
+    "bytes[10]": 192,
+    "bytes[11]": 151,
+    "bytes[12]": 252,
+    "bytes[13]": 195,
+    "bytes[14]": 79,
+    "bytes[15]": 168
+  },
+  "m_ClassName": "AccountSignInList",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

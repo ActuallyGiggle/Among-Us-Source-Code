@@ -1,0 +1,25 @@
+{
+  "m_Name": "BurgerMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 65,
+    "bytes[1]": 192,
+    "bytes[2]": 51,
+    "bytes[3]": 6,
+    "bytes[4]": 139,
+    "bytes[5]": 159,
+    "bytes[6]": 138,
+    "bytes[7]": 172,
+    "bytes[8]": 129,
+    "bytes[9]": 98,
+    "bytes[10]": 182,
+    "bytes[11]": 223,
+    "bytes[12]": 154,
+    "bytes[13]": 155,
+    "bytes[14]": 50,
+    "bytes[15]": 148
+  },
+  "m_ClassName": "BurgerMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

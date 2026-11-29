@@ -1,0 +1,159 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -934515704532273169
+    },
+    "m_Name": "_Cube_W21_Free",
+    "StoreImageRef": {
+        "m_AssetGUID": "551e56e4f3d03452e8d0f0b68742fd77",
+        "m_SubObjectName": "cosmicube_Holiday2021_Free",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "CosmicubePrefabRef": {
+        "m_AssetGUID": "21a1ef83bbfba0547ba7830f9e3245da",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "podIconRef": {
+        "m_AssetGUID": "0c3539499124b4c7a949d716b50fb0ca",
+        "m_SubObjectName": "UI_Currency_holiday21_free",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "DateCreated": "",
+    "allUnlockables": [
+        {
+            "m_FileID": 0,
+            "m_PathID": -8279034698176479486
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1960125728603110141
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6609212428773017352
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 546947085573399685
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6653895064362489167
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2347112371499977779
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2093504129993046490
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 191726814169153737
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4161333076416077181
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3633657998642401290
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2795071744563740325
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2857471833465896946
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4078975442073417041
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5176429651894837280
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4847720490702449027
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5959369046501353481
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4224026013167663171
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7933080792945753432
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8926402139663170228
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -748435317901600885
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2724052103637337517
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4078108831421365167
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8342637312260320408
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5304436681929000512
+        }
+    ],
+    "starCost": 0,
+    "beanCost": 2100,
+    "Order": 0,
+    "Free": 0,
+    "NotInStore": 0,
+    "XRange": {
+        "min": -0.30000001192092896,
+        "max": 0.8999999761581421
+    },
+    "YRange": {
+        "min": -0.30000001192092896,
+        "max": 0.5699999928474426
+    },
+    "podId": "w21_free",
+    "productId": "cube_w21_free",
+    "cosmicubeName": "Snowbean",
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2025,
+            "limitedMonth": 12,
+            "limitedDay": 1,
+            "limitedHour": 17,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 2025,
+            "limitedMonth": 12,
+            "limitedDay": 31,
+            "limitedHour": 17,
+            "limitedMinute": 0
+        }
+    },
+    "epicId": ""
+}

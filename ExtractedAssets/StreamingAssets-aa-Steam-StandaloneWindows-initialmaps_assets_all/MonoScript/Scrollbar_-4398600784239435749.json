@@ -1,0 +1,25 @@
+{
+  "m_Name": "Scrollbar",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 128,
+    "bytes[1]": 105,
+    "bytes[2]": 74,
+    "bytes[3]": 165,
+    "bytes[4]": 175,
+    "bytes[5]": 43,
+    "bytes[6]": 1,
+    "bytes[7]": 14,
+    "bytes[8]": 63,
+    "bytes[9]": 53,
+    "bytes[10]": 241,
+    "bytes[11]": 204,
+    "bytes[12]": 55,
+    "bytes[13]": 205,
+    "bytes[14]": 4,
+    "bytes[15]": 153
+  },
+  "m_ClassName": "Scrollbar",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

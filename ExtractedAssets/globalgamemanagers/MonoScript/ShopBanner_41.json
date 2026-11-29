@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShopBanner",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 198,
+    "bytes[1]": 109,
+    "bytes[2]": 142,
+    "bytes[3]": 11,
+    "bytes[4]": 122,
+    "bytes[5]": 127,
+    "bytes[6]": 103,
+    "bytes[7]": 1,
+    "bytes[8]": 167,
+    "bytes[9]": 158,
+    "bytes[10]": 23,
+    "bytes[11]": 75,
+    "bytes[12]": 145,
+    "bytes[13]": 194,
+    "bytes[14]": 155,
+    "bytes[15]": 97
+  },
+  "m_ClassName": "ShopBanner",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

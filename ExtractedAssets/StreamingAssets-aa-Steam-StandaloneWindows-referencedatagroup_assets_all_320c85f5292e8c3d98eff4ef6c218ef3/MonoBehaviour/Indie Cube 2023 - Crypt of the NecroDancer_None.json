@@ -1,0 +1,26 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Indie Cube 2023 - Crypt of the NecroDancer",
+    "ids": [
+        "hat_cadence",
+        "hat_nocturna",
+        "hat_shopkeeper",
+        "hat_skull",
+        "nameplate_dungeonFloor",
+        "nameplate_torch",
+        "pet_DancingSkeletonPet",
+        "skin_CadenceSkinskin",
+        "skin_FrederickSkinskin",
+        "skin_Nocturnaskin",
+        "visor_shopkeeper"
+    ],
+    "date": "2023-11-28-3"
+}

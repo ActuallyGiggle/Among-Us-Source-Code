@@ -1,0 +1,35 @@
+{
+  "scenes": [
+    "Assets/PlayEveryWare/EarlyInitialization.unity",
+    "Assets/PlayEveryWare/SplashIntro.unity",
+    "Assets/MainMenu.unity",
+    "Assets/MatchMaking.unity",
+    "Assets/OnlineGame.unity",
+    "Assets/Tutorial.unity",
+    "Assets/EndGame/EndGame.unity",
+    "Assets/HowToPlay.unity",
+    "Assets/FindAGame.unity",
+    "Assets/AnimationTestScene/AnimationTestScene.unity"
+  ],
+  "preloadedPlugins": [],
+  "enabledVRDevices": [],
+  "buildTags": [],
+  "hasPROVersion": true,
+  "isNoWatermarkBuild": true,
+  "isPrototypingBuild": false,
+  "isEducationalBuild": false,
+  "isEmbedded": false,
+  "isTrial": false,
+  "hasPublishingRights": false,
+  "hasShadows": true,
+  "hasSoftShadows": true,
+  "hasLocalLightShadows": true,
+  "hasAdvancedVersion": true,
+  "enableDynamicBatching": true,
+  "usesOnMouseEvents": true,
+  "hasClusterRendering": true,
+  "m_Version": "2022.3.44f1",
+  "m_GraphicsAPIs": [
+    2
+  ]
+}

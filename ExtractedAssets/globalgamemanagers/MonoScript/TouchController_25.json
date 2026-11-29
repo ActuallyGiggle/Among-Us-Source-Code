@@ -1,0 +1,25 @@
+{
+  "m_Name": "TouchController",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 207,
+    "bytes[1]": 218,
+    "bytes[2]": 16,
+    "bytes[3]": 214,
+    "bytes[4]": 43,
+    "bytes[5]": 38,
+    "bytes[6]": 18,
+    "bytes[7]": 5,
+    "bytes[8]": 103,
+    "bytes[9]": 175,
+    "bytes[10]": 181,
+    "bytes[11]": 13,
+    "bytes[12]": 49,
+    "bytes[13]": 170,
+    "bytes[14]": 34,
+    "bytes[15]": 246
+  },
+  "m_ClassName": "TouchController",
+  "m_Namespace": "Rewired.ComponentControls",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

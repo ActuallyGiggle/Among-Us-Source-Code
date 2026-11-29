@@ -1,0 +1,34 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7167810350276430822
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 63035574962816880
+  },
+  "m_Name": "",
+  "collider": {
+    "m_FileID": 0,
+    "m_PathID": 836495402897921678
+  },
+  "targetPoint": {
+    "m_FileID": 0,
+    "m_PathID": 7979973238575457542
+  },
+  "brokenPart": {
+    "m_FileID": 0,
+    "m_PathID": -1664909182286093887
+  },
+  "sprite": {
+    "m_FileID": 0,
+    "m_PathID": -6749560648987075833
+  },
+  "finalColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  }
+}

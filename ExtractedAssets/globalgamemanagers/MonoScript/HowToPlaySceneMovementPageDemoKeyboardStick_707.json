@@ -1,0 +1,25 @@
+{
+  "m_Name": "HowToPlaySceneMovementPageDemoKeyboardStick",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 17,
+    "bytes[1]": 43,
+    "bytes[2]": 51,
+    "bytes[3]": 152,
+    "bytes[4]": 250,
+    "bytes[5]": 197,
+    "bytes[6]": 213,
+    "bytes[7]": 91,
+    "bytes[8]": 252,
+    "bytes[9]": 187,
+    "bytes[10]": 126,
+    "bytes[11]": 13,
+    "bytes[12]": 251,
+    "bytes[13]": 9,
+    "bytes[14]": 107,
+    "bytes[15]": 133
+  },
+  "m_ClassName": "HowToPlaySceneMovementPageDemoKeyboardStick",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

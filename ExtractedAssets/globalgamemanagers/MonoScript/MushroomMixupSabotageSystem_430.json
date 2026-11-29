@@ -1,0 +1,25 @@
+{
+  "m_Name": "MushroomMixupSabotageSystem",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 96,
+    "bytes[1]": 136,
+    "bytes[2]": 171,
+    "bytes[3]": 99,
+    "bytes[4]": 17,
+    "bytes[5]": 150,
+    "bytes[6]": 28,
+    "bytes[7]": 129,
+    "bytes[8]": 64,
+    "bytes[9]": 13,
+    "bytes[10]": 207,
+    "bytes[11]": 212,
+    "bytes[12]": 132,
+    "bytes[13]": 66,
+    "bytes[14]": 221,
+    "bytes[15]": 121
+  },
+  "m_ClassName": "MushroomMixupSabotageSystem",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

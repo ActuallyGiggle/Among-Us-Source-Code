@@ -1,0 +1,25 @@
+{
+  "m_Name": "HatsTab",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 161,
+    "bytes[1]": 23,
+    "bytes[2]": 35,
+    "bytes[3]": 100,
+    "bytes[4]": 206,
+    "bytes[5]": 245,
+    "bytes[6]": 49,
+    "bytes[7]": 151,
+    "bytes[8]": 172,
+    "bytes[9]": 228,
+    "bytes[10]": 107,
+    "bytes[11]": 69,
+    "bytes[12]": 33,
+    "bytes[13]": 104,
+    "bytes[14]": 48,
+    "bytes[15]": 38
+  },
+  "m_ClassName": "HatsTab",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

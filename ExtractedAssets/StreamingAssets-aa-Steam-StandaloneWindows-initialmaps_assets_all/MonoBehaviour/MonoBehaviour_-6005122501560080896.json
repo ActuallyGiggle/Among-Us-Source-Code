@@ -1,0 +1,26 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2123578580868793332
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4309696594561179502
+  },
+  "m_Name": "",
+  "NumPoints": 256,
+  "Width": {
+    "min": -1.0,
+    "max": 1.0
+  },
+  "Height": {
+    "min": -0.25,
+    "max": 0.25
+  },
+  "TickRate": 0.05000000074505806,
+  "Skip": 32,
+  "Frequency": 5.0,
+  "Random": 0,
+  "NoiseLevel": 0.0
+}

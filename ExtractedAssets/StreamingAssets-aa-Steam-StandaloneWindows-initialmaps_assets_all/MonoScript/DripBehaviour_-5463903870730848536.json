@@ -1,0 +1,25 @@
+{
+  "m_Name": "DripBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 11,
+    "bytes[1]": 209,
+    "bytes[2]": 92,
+    "bytes[3]": 216,
+    "bytes[4]": 110,
+    "bytes[5]": 81,
+    "bytes[6]": 32,
+    "bytes[7]": 254,
+    "bytes[8]": 112,
+    "bytes[9]": 34,
+    "bytes[10]": 5,
+    "bytes[11]": 128,
+    "bytes[12]": 159,
+    "bytes[13]": 13,
+    "bytes[14]": 148,
+    "bytes[15]": 255
+  },
+  "m_ClassName": "DripBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

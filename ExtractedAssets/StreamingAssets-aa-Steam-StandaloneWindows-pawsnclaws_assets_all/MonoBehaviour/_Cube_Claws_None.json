@@ -1,0 +1,163 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -934515704532273169
+    },
+    "m_Name": "_Cube_Claws",
+    "StoreImageRef": {
+        "m_AssetGUID": "6951e8b26a1304e8a8796f5db41bd315",
+        "m_SubObjectName": "cosmicube_claws_paid",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "CosmicubePrefabRef": {
+        "m_AssetGUID": "77b6ef96d89564fe5ae8d4d82adce838",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "podIconRef": {
+        "m_AssetGUID": "01186d92035ec467d9355e88aaa889df",
+        "m_SubObjectName": "UI_currency_2024_claws_Paid",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "DateCreated": "9/24/2024",
+    "allUnlockables": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 500772108584998611
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8442385566563224029
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7306808537170385954
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6421314887964136608
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -683705654995690905
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8999967105363973037
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -563416075791668859
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4637997717873201126
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7651012059214112105
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1375676003113290468
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4155148285168345815
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7035556973819186944
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8511916699278793857
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1577605363559589246
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6595031565781932970
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6274682053038773779
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7637477756632496661
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -651296510950279593
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5013723400307566625
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -751573418956218267
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5553799974994654374
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8021596127160036334
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8764439104481708056
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8921874415164462922
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5709056238986097184
+        }
+    ],
+    "starCost": 80,
+    "beanCost": 0,
+    "Order": 0,
+    "Free": 0,
+    "NotInStore": 0,
+    "XRange": {
+        "min": -0.25,
+        "max": 0.675000011920929
+    },
+    "YRange": {
+        "min": -0.5,
+        "max": 0.800000011920929
+    },
+    "podId": "claws",
+    "productId": "cube_claws",
+    "cosmicubeName": "Claws",
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 2024,
+            "limitedMonth": 11,
+            "limitedDay": 19,
+            "limitedHour": 18,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "epicId": ""
+}

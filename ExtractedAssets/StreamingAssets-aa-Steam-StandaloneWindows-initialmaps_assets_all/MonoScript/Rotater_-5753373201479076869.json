@@ -1,0 +1,25 @@
+{
+  "m_Name": "Rotater",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 241,
+    "bytes[1]": 74,
+    "bytes[2]": 252,
+    "bytes[3]": 149,
+    "bytes[4]": 231,
+    "bytes[5]": 195,
+    "bytes[6]": 93,
+    "bytes[7]": 20,
+    "bytes[8]": 65,
+    "bytes[9]": 101,
+    "bytes[10]": 94,
+    "bytes[11]": 219,
+    "bytes[12]": 20,
+    "bytes[13]": 59,
+    "bytes[14]": 44,
+    "bytes[15]": 165
+  },
+  "m_ClassName": "Rotater",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

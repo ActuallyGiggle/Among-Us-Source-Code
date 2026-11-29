@@ -1,0 +1,25 @@
+{
+  "m_Name": "FungleShipStatus",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 64,
+    "bytes[1]": 75,
+    "bytes[2]": 179,
+    "bytes[3]": 2,
+    "bytes[4]": 176,
+    "bytes[5]": 25,
+    "bytes[6]": 238,
+    "bytes[7]": 39,
+    "bytes[8]": 203,
+    "bytes[9]": 43,
+    "bytes[10]": 209,
+    "bytes[11]": 101,
+    "bytes[12]": 128,
+    "bytes[13]": 78,
+    "bytes[14]": 43,
+    "bytes[15]": 32
+  },
+  "m_ClassName": "FungleShipStatus",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

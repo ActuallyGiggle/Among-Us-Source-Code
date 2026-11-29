@@ -1,0 +1,25 @@
+{
+  "m_Name": "ShapeshifterMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 69,
+    "bytes[1]": 241,
+    "bytes[2]": 165,
+    "bytes[3]": 3,
+    "bytes[4]": 4,
+    "bytes[5]": 161,
+    "bytes[6]": 148,
+    "bytes[7]": 28,
+    "bytes[8]": 118,
+    "bytes[9]": 214,
+    "bytes[10]": 79,
+    "bytes[11]": 251,
+    "bytes[12]": 157,
+    "bytes[13]": 129,
+    "bytes[14]": 165,
+    "bytes[15]": 26
+  },
+  "m_ClassName": "ShapeshifterMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

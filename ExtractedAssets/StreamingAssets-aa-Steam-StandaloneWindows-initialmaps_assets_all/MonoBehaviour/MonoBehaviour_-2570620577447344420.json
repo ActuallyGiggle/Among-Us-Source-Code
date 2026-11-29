@@ -1,0 +1,85 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7061639562756295484
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5830551156362186956
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "YRange": {
+    "min": -2.130000114440918,
+    "max": 2.130000114440918
+  },
+  "curve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 2.009999990463257,
+        "inSlope": -0.9200000762939453,
+        "outSlope": -2.2321364879608154,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.3333333432674408
+      },
+      {
+        "time": 0.5,
+        "value": 1.5499999523162842,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.3333333432674408
+      },
+      {
+        "time": 1.0,
+        "value": 2.009999990463257,
+        "inSlope": 2.1327991485595703,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.3333333432674408
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 0
+  },
+  "centerline": {
+    "m_FileID": 0,
+    "m_PathID": 1599954825275016898
+  },
+  "guidelines": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5737664814866311937
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7084623705834661435
+    }
+  ],
+  "engine": {
+    "m_FileID": 0,
+    "m_PathID": 2188030637162873847
+  },
+  "col": {
+    "m_FileID": 0,
+    "m_PathID": -2677597631024257089
+  }
+}

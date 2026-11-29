@@ -1,0 +1,79 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8258437784587368741
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7846843016986424177
+  },
+  "m_Name": "",
+  "secondsToHoldBeforeCollecting": 1.2000000476837158,
+  "carrot": {
+    "m_FileID": 0,
+    "m_PathID": -3583749522463679582
+  },
+  "cauliflower": {
+    "m_FileID": 0,
+    "m_PathID": 1798574162404267155
+  },
+  "chard": {
+    "m_FileID": 0,
+    "m_PathID": -3900988539871155487
+  },
+  "curls": {
+    "m_FileID": 0,
+    "m_PathID": 4289908971551145926
+  },
+  "neighborUp": {
+    "m_FileID": 0,
+    "m_PathID": -5782370592229652939
+  },
+  "neighborDown": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "neighborLeft": {
+    "m_FileID": 0,
+    "m_PathID": -2272316306629286206
+  },
+  "neighborRight": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "vegetableContainer": {
+    "m_FileID": 0,
+    "m_PathID": -3583749522463679582
+  },
+  "collider": {
+    "m_FileID": 0,
+    "m_PathID": -6009626804610186131
+  },
+  "selectionGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -5201151709945859201
+  },
+  "selectionCursor": {
+    "m_FileID": 0,
+    "m_PathID": -6895790635188474000
+  },
+  "pullSfx": {
+    "m_FileID": 0,
+    "m_PathID": 7368515689029471693
+  },
+  "pickSfx": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 3765725200926090227
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9116294915489810099
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8385634033364336825
+    }
+  ]
+}

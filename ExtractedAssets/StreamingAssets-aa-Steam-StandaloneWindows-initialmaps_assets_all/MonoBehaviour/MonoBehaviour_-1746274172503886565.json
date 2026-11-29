@@ -1,0 +1,66 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8957863331149460005
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -568348883524438644
+  },
+  "m_Name": "",
+  "spriteRenderer": {
+    "m_FileID": 0,
+    "m_PathID": 3715422523150225333
+  },
+  "rocks": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 490664744404313231
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 720854831712262903
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8499647955261930360
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2465579848294287901
+    }
+  ],
+  "oreSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6437834725574598907
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -291653407480701238
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1519703500638274117
+    }
+  ],
+  "rockSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5833641236197112690
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9175117263486025331
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3222717148365441054
+    }
+  ],
+  "gemCollect": {
+    "m_FileID": 0,
+    "m_PathID": 116803634911969954
+  }
+}

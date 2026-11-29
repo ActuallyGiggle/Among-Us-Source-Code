@@ -1,0 +1,25 @@
+{
+  "m_Name": "ProBuilderShape",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 219,
+    "bytes[1]": 121,
+    "bytes[2]": 115,
+    "bytes[3]": 103,
+    "bytes[4]": 65,
+    "bytes[5]": 234,
+    "bytes[6]": 180,
+    "bytes[7]": 181,
+    "bytes[8]": 127,
+    "bytes[9]": 81,
+    "bytes[10]": 122,
+    "bytes[11]": 81,
+    "bytes[12]": 24,
+    "bytes[13]": 91,
+    "bytes[14]": 149,
+    "bytes[15]": 99
+  },
+  "m_ClassName": "ProBuilderShape",
+  "m_Namespace": "UnityEngine.ProBuilder.Shapes",
+  "m_AssemblyName": "Unity.ProBuilder"
+}

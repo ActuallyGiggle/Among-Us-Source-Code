@@ -1,0 +1,25 @@
+{
+  "m_Name": "AdsMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 207,
+    "bytes[1]": 197,
+    "bytes[2]": 253,
+    "bytes[3]": 59,
+    "bytes[4]": 245,
+    "bytes[5]": 107,
+    "bytes[6]": 10,
+    "bytes[7]": 100,
+    "bytes[8]": 195,
+    "bytes[9]": 237,
+    "bytes[10]": 209,
+    "bytes[11]": 41,
+    "bytes[12]": 119,
+    "bytes[13]": 105,
+    "bytes[14]": 21,
+    "bytes[15]": 204
+  },
+  "m_ClassName": "AdsMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

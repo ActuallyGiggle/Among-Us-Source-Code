@@ -1,0 +1,25 @@
+{
+  "m_Name": "DateHide",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 21,
+    "bytes[1]": 63,
+    "bytes[2]": 177,
+    "bytes[3]": 35,
+    "bytes[4]": 55,
+    "bytes[5]": 16,
+    "bytes[6]": 202,
+    "bytes[7]": 149,
+    "bytes[8]": 102,
+    "bytes[9]": 12,
+    "bytes[10]": 213,
+    "bytes[11]": 110,
+    "bytes[12]": 50,
+    "bytes[13]": 163,
+    "bytes[14]": 115,
+    "bytes[15]": 75
+  },
+  "m_ClassName": "DateHide",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "InGamePlayerList",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 50,
+    "bytes[1]": 146,
+    "bytes[2]": 59,
+    "bytes[3]": 210,
+    "bytes[4]": 96,
+    "bytes[5]": 118,
+    "bytes[6]": 96,
+    "bytes[7]": 153,
+    "bytes[8]": 245,
+    "bytes[9]": 63,
+    "bytes[10]": 108,
+    "bytes[11]": 94,
+    "bytes[12]": 197,
+    "bytes[13]": 110,
+    "bytes[14]": 230,
+    "bytes[15]": 46
+  },
+  "m_ClassName": "InGamePlayerList",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

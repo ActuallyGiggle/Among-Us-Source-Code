@@ -1,0 +1,97 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4550303274657761714
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3870355658087102761
+  },
+  "m_Name": "",
+  "ImpostorText": {
+    "m_FileID": 0,
+    "m_PathID": 2494256305362574646
+  },
+  "Text": {
+    "m_FileID": 0,
+    "m_PathID": -5880770289580144676
+  },
+  "Player": {
+    "m_FileID": 0,
+    "m_PathID": 5654660954804633020
+  },
+  "LerpCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 0.2712704539299011,
+        "value": 1.0047179460525513,
+        "inSlope": 1.7832516431808472,
+        "outSlope": 1.7832516431808472,
+        "weightedMode": 0,
+        "inWeight": 0.12936003506183624,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "Duration": 4.0,
+  "TextSound": {
+    "m_FileID": 0,
+    "m_PathID": -4420766886085441077
+  },
+  "EjectSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "useIdleAnim": 0,
+  "exileHatPosition": {
+    "x": -0.2160000056028366,
+    "y": 0.527999997138977,
+    "z": 0.0
+  },
+  "exileVisorPosition": {
+    "x": -0.14800000190734863,
+    "y": 0.6470000147819519,
+    "z": -0.0020000000949949026
+  },
+  "judgeText": {
+    "m_FileID": 0,
+    "m_PathID": -598642247119840657
+  },
+  "HandSlot": {
+    "m_FileID": 0,
+    "m_PathID": -6200969851720822405
+  },
+  "BadHand": {
+    "m_FileID": 0,
+    "m_PathID": -3301905635265196146
+  },
+  "GoodHand": {
+    "m_FileID": 0,
+    "m_PathID": -1326715546130150408
+  },
+  "SplashSound": {
+    "m_FileID": 0,
+    "m_PathID": 2154212018358549460
+  },
+  "Sploosher": {
+    "m_FileID": 0,
+    "m_PathID": -5762694491189087711
+  },
+  "Sploosh": {
+    "m_FileID": 0,
+    "m_PathID": 5862065501744476245
+  }
+}

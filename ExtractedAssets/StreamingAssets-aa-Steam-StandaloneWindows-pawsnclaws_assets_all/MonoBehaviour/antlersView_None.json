@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "antlersView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": -2703838476889635897
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": -37040187553404473
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": -2703838476889635897
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": -37040187553404473
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": -167006033602168391
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 7485817934958451108
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

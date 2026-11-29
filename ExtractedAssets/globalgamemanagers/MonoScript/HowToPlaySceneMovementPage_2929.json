@@ -1,0 +1,25 @@
+{
+  "m_Name": "HowToPlaySceneMovementPage",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 159,
+    "bytes[1]": 39,
+    "bytes[2]": 97,
+    "bytes[3]": 101,
+    "bytes[4]": 253,
+    "bytes[5]": 135,
+    "bytes[6]": 4,
+    "bytes[7]": 189,
+    "bytes[8]": 204,
+    "bytes[9]": 24,
+    "bytes[10]": 69,
+    "bytes[11]": 82,
+    "bytes[12]": 179,
+    "bytes[13]": 89,
+    "bytes[14]": 203,
+    "bytes[15]": 41
+  },
+  "m_ClassName": "HowToPlaySceneMovementPage",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

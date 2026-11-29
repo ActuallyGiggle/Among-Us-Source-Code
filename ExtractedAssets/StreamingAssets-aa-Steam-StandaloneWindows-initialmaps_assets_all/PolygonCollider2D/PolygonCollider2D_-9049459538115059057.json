@@ -1,0 +1,101 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6876010586687861330
+  },
+  "m_Enabled": 1,
+  "m_Density": 1.0,
+  "m_Material": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_IncludeLayers": {
+    "m_Bits": 0
+  },
+  "m_ExcludeLayers": {
+    "m_Bits": 0
+  },
+  "m_LayerOverridePriority": 0,
+  "m_ForceSendLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ForceReceiveLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ContactCaptureLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_CallbackLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_IsTrigger": false,
+  "m_UsedByEffector": false,
+  "m_UsedByComposite": false,
+  "m_Offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "m_SpriteTilingProperty": {
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "oldSize": {
+      "x": 2.440000057220459,
+      "y": 2.1500000953674316
+    },
+    "newSize": {
+      "x": 2.440000057220459,
+      "y": 2.1500000953674316
+    },
+    "adaptiveTilingThreshold": 0.5,
+    "drawMode": 0,
+    "adaptiveTiling": false
+  },
+  "m_AutoTiling": false,
+  "m_Points": {
+    "m_Paths": [
+      [
+        {
+          "x": 1.1709651947021484,
+          "y": -0.23818349838256836
+        },
+        {
+          "x": 1.1835243701934814,
+          "y": 0.04923972487449646
+        },
+        {
+          "x": -0.9794372320175171,
+          "y": 0.8895789384841919
+        },
+        {
+          "x": -1.0590333938598633,
+          "y": -0.17561912536621094
+        },
+        {
+          "x": -1.0398162603378296,
+          "y": -0.7675690650939941
+        },
+        {
+          "x": -0.2945097088813782,
+          "y": -1.0589914321899414
+        },
+        {
+          "x": -0.08279437571763992,
+          "y": -1.0451314449310303
+        },
+        {
+          "x": 0.8106495141983032,
+          "y": -0.5728434920310974
+        }
+      ]
+    ]
+  },
+  "m_UseDelaunayMesh": false
+}

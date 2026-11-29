@@ -1,0 +1,25 @@
+{
+  "m_Name": "DivertPowerMinigame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 26,
+    "bytes[1]": 183,
+    "bytes[2]": 189,
+    "bytes[3]": 151,
+    "bytes[4]": 96,
+    "bytes[5]": 99,
+    "bytes[6]": 100,
+    "bytes[7]": 44,
+    "bytes[8]": 249,
+    "bytes[9]": 136,
+    "bytes[10]": 75,
+    "bytes[11]": 190,
+    "bytes[12]": 81,
+    "bytes[13]": 172,
+    "bytes[14]": 183,
+    "bytes[15]": 42
+  },
+  "m_ClassName": "DivertPowerMinigame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

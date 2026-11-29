@@ -1,0 +1,25 @@
+{
+  "m_Name": "ChainBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 199,
+    "bytes[1]": 168,
+    "bytes[2]": 118,
+    "bytes[3]": 201,
+    "bytes[4]": 161,
+    "bytes[5]": 112,
+    "bytes[6]": 14,
+    "bytes[7]": 226,
+    "bytes[8]": 242,
+    "bytes[9]": 4,
+    "bytes[10]": 207,
+    "bytes[11]": 199,
+    "bytes[12]": 82,
+    "bytes[13]": 173,
+    "bytes[14]": 122,
+    "bytes[15]": 90
+  },
+  "m_ClassName": "ChainBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

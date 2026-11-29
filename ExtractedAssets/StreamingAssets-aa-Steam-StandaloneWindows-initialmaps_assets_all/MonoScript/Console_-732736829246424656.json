@@ -1,0 +1,25 @@
+{
+  "m_Name": "Console",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 191,
+    "bytes[1]": 220,
+    "bytes[2]": 194,
+    "bytes[3]": 84,
+    "bytes[4]": 113,
+    "bytes[5]": 57,
+    "bytes[6]": 223,
+    "bytes[7]": 203,
+    "bytes[8]": 179,
+    "bytes[9]": 9,
+    "bytes[10]": 29,
+    "bytes[11]": 24,
+    "bytes[12]": 11,
+    "bytes[13]": 250,
+    "bytes[14]": 242,
+    "bytes[15]": 13
+  },
+  "m_ClassName": "Console",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

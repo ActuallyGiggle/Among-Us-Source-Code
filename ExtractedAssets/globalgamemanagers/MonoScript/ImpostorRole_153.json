@@ -1,0 +1,25 @@
+{
+  "m_Name": "ImpostorRole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 168,
+    "bytes[1]": 148,
+    "bytes[2]": 97,
+    "bytes[3]": 57,
+    "bytes[4]": 226,
+    "bytes[5]": 154,
+    "bytes[6]": 183,
+    "bytes[7]": 178,
+    "bytes[8]": 90,
+    "bytes[9]": 240,
+    "bytes[10]": 212,
+    "bytes[11]": 38,
+    "bytes[12]": 136,
+    "bytes[13]": 212,
+    "bytes[14]": 7,
+    "bytes[15]": 228
+  },
+  "m_ClassName": "ImpostorRole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

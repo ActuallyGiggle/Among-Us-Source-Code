@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "onoMichioView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -8441308346115429828
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 7723476697194771290
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 6366318663442882742
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": -4861490057519244499
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -9079253277249197162
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 3761653701083286314
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

@@ -1,0 +1,102 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3249751681401361808
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1840538381296828092
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "incubatorButton": {
+    "m_FileID": 0,
+    "m_PathID": 6027503708189502821
+  },
+  "egg": {
+    "m_FileID": 0,
+    "m_PathID": -1797505019582033133
+  },
+  "secondsToHatchEgg": 30.0,
+  "incubatorLight": {
+    "m_FileID": 0,
+    "m_PathID": 685988737578269857
+  },
+  "critter": {
+    "m_FileID": 0,
+    "m_PathID": 5411586579001063337
+  },
+  "happyEmote": {
+    "m_FileID": 0,
+    "m_PathID": 169707674864037857
+  },
+  "thirstyEmote": {
+    "m_FileID": 0,
+    "m_PathID": -5105932877152733468
+  },
+  "hungryEmote": {
+    "m_FileID": 0,
+    "m_PathID": 4330553643715525721
+  },
+  "foodBowl": {
+    "m_FileID": 0,
+    "m_PathID": 1389108323039989472
+  },
+  "food": {
+    "m_FileID": 0,
+    "m_PathID": 3106626680402648785
+  },
+  "waterBottle": {
+    "m_FileID": 0,
+    "m_PathID": -6371835729699579026
+  },
+  "waterFull": {
+    "m_FileID": 0,
+    "m_PathID": -6019466213807584964
+  },
+  "timer": {
+    "m_FileID": 0,
+    "m_PathID": 7738193882027161886
+  },
+  "emptyGlyphs": {
+    "m_FileID": 0,
+    "m_PathID": 3936717064598354797
+  },
+  "hatchedGlyphs": {
+    "m_FileID": 0,
+    "m_PathID": 1152209882964122719
+  },
+  "foodPlacedSfx": {
+    "m_FileID": 0,
+    "m_PathID": -6222292753372958193
+  },
+  "waterPlacedSfx": {
+    "m_FileID": 0,
+    "m_PathID": -5230320084906454169
+  },
+  "eggPlacedSfx": {
+    "m_FileID": 0,
+    "m_PathID": 8539098061886096908
+  },
+  "eggHatchSfx": {
+    "m_FileID": 0,
+    "m_PathID": -1167304133776680199
+  },
+  "timerEndSfx": {
+    "m_FileID": 0,
+    "m_PathID": -7275589219844149417
+  }
+}

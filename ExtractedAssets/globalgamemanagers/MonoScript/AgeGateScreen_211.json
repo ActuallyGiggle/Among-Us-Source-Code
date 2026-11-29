@@ -1,0 +1,25 @@
+{
+  "m_Name": "AgeGateScreen",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 127,
+    "bytes[1]": 39,
+    "bytes[2]": 48,
+    "bytes[3]": 234,
+    "bytes[4]": 128,
+    "bytes[5]": 3,
+    "bytes[6]": 184,
+    "bytes[7]": 72,
+    "bytes[8]": 82,
+    "bytes[9]": 200,
+    "bytes[10]": 133,
+    "bytes[11]": 68,
+    "bytes[12]": 209,
+    "bytes[13]": 8,
+    "bytes[14]": 234,
+    "bytes[15]": 34
+  },
+  "m_ClassName": "AgeGateScreen",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "doubleeyepatchView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 4699209467453598003
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 8239529553837012346
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": -2414528117227887636
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": -2901915259641708441
+    },
+    "MatchPlayerColor": 0
+}

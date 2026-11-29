@@ -1,0 +1,25 @@
+{
+  "m_Name": "SentryMonoBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 149,
+    "bytes[1]": 106,
+    "bytes[2]": 243,
+    "bytes[3]": 212,
+    "bytes[4]": 38,
+    "bytes[5]": 185,
+    "bytes[6]": 223,
+    "bytes[7]": 44,
+    "bytes[8]": 55,
+    "bytes[9]": 212,
+    "bytes[10]": 233,
+    "bytes[11]": 254,
+    "bytes[12]": 216,
+    "bytes[13]": 157,
+    "bytes[14]": 39,
+    "bytes[15]": 88
+  },
+  "m_ClassName": "SentryMonoBehaviour",
+  "m_Namespace": "Sentry.Unity",
+  "m_AssemblyName": "Sentry.Unity.dll"
+}

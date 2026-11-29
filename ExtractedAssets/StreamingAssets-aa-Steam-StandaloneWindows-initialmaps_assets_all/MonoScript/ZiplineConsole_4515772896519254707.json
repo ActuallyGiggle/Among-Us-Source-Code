@@ -1,0 +1,25 @@
+{
+  "m_Name": "ZiplineConsole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 125,
+    "bytes[1]": 106,
+    "bytes[2]": 150,
+    "bytes[3]": 197,
+    "bytes[4]": 156,
+    "bytes[5]": 206,
+    "bytes[6]": 152,
+    "bytes[7]": 57,
+    "bytes[8]": 212,
+    "bytes[9]": 96,
+    "bytes[10]": 241,
+    "bytes[11]": 77,
+    "bytes[12]": 10,
+    "bytes[13]": 160,
+    "bytes[14]": 52,
+    "bytes[15]": 100
+  },
+  "m_ClassName": "ZiplineConsole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

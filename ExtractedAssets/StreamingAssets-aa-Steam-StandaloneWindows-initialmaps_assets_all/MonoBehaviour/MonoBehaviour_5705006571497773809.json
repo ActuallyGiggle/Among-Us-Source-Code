@@ -1,0 +1,135 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -662032782852348643
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8508542870408931493
+  },
+  "m_Name": "",
+  "TransType": 2,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "FoldersContent": {
+    "m_FileID": 0,
+    "m_PathID": -7801518618355266253
+  },
+  "Folders": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6294912157649404651
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3933387815411380936
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3996458341569134123
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3888764292315064383
+    }
+  ],
+  "DrawerContent": {
+    "m_FileID": 0,
+    "m_PathID": 8360806822350638439
+  },
+  "Drawer": {
+    "m_FileID": 0,
+    "m_PathID": -7996559666857235526
+  },
+  "DrawerFolder": {
+    "m_FileID": 0,
+    "m_PathID": 9055393832712426506
+  },
+  "ShelfContent": {
+    "m_FileID": 0,
+    "m_PathID": -8058793604879670082
+  },
+  "Books": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6564690886430961435
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -998082881031957761
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2461293658345419265
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5438493886095466195
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1966549614492867666
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6784429565822891868
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -224775334117773934
+    }
+  ],
+  "BookCovers": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8712668077678187548
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7980158755691824655
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2297653397402726978
+    }
+  ],
+  "recordFilePlace": {
+    "m_FileID": 0,
+    "m_PathID": 1028174383865659158
+  },
+  "recordBookPlace": {
+    "m_FileID": 0,
+    "m_PathID": 6347684954679797281
+  },
+  "grabDocument": {
+    "m_FileID": 0,
+    "m_PathID": 6660377824217354001
+  },
+  "drawerOpen": {
+    "m_FileID": 0,
+    "m_PathID": 1103328940897590458
+  },
+  "drawerClose": {
+    "m_FileID": 0,
+    "m_PathID": -379240979463850980
+  },
+  "bookInputPrompt": {
+    "m_FileID": 0,
+    "m_PathID": 8230217480836532065
+  },
+  "slideFolderHotkey": {
+    "m_FileID": 0,
+    "m_PathID": -8624657935960002367
+  }
+}

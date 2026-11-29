@@ -1,0 +1,25 @@
+{
+  "m_Name": "TouchPad",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 145,
+    "bytes[1]": 130,
+    "bytes[2]": 241,
+    "bytes[3]": 78,
+    "bytes[4]": 188,
+    "bytes[5]": 66,
+    "bytes[6]": 164,
+    "bytes[7]": 169,
+    "bytes[8]": 19,
+    "bytes[9]": 43,
+    "bytes[10]": 227,
+    "bytes[11]": 140,
+    "bytes[12]": 126,
+    "bytes[13]": 140,
+    "bytes[14]": 54,
+    "bytes[15]": 160
+  },
+  "m_ClassName": "TouchPad",
+  "m_Namespace": "Rewired.ComponentControls",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "Initializer",
+  "m_ExecutionOrder": -31999,
+  "m_PropertiesHash": {
+    "bytes[0]": 144,
+    "bytes[1]": 59,
+    "bytes[2]": 15,
+    "bytes[3]": 255,
+    "bytes[4]": 121,
+    "bytes[5]": 11,
+    "bytes[6]": 86,
+    "bytes[7]": 50,
+    "bytes[8]": 239,
+    "bytes[9]": 14,
+    "bytes[10]": 197,
+    "bytes[11]": 187,
+    "bytes[12]": 245,
+    "bytes[13]": 231,
+    "bytes[14]": 16,
+    "bytes[15]": 66
+  },
+  "m_ClassName": "Initializer",
+  "m_Namespace": "Rewired",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

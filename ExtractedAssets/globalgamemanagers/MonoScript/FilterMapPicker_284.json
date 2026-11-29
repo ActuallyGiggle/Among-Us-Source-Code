@@ -1,0 +1,25 @@
+{
+  "m_Name": "FilterMapPicker",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 132,
+    "bytes[1]": 144,
+    "bytes[2]": 60,
+    "bytes[3]": 58,
+    "bytes[4]": 219,
+    "bytes[5]": 134,
+    "bytes[6]": 211,
+    "bytes[7]": 35,
+    "bytes[8]": 29,
+    "bytes[9]": 17,
+    "bytes[10]": 87,
+    "bytes[11]": 64,
+    "bytes[12]": 169,
+    "bytes[13]": 213,
+    "bytes[14]": 140,
+    "bytes[15]": 252
+  },
+  "m_ClassName": "FilterMapPicker",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

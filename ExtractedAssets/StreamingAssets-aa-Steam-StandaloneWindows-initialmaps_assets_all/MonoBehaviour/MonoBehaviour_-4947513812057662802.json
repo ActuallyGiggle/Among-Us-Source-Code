@@ -1,0 +1,84 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5072684795967077616
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3097538422229575704
+  },
+  "m_Name": "",
+  "emergencyText": {
+    "m_FileID": 0,
+    "m_PathID": 8552029069849585032
+  },
+  "playerParts": {
+    "m_FileID": 0,
+    "m_PathID": -1501123200777787058
+  },
+  "Stinger": {
+    "m_FileID": 0,
+    "m_PathID": 7822939705413988182
+  },
+  "StingerVolume": 1.0,
+  "CrewmateSlide": {
+    "m_Curve": [
+      {
+        "time": -0.00096893310546875,
+        "value": 0.002410888671875,
+        "inSlope": 4.01476526260376,
+        "outSlope": 4.01476526260376,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.11813101917505264
+      },
+      {
+        "time": 0.2534240186214447,
+        "value": 0.45410406589508057,
+        "inSlope": 0.48087918758392334,
+        "outSlope": 0.17169159650802612,
+        "weightedMode": 0,
+        "inWeight": 0.32935357093811035,
+        "outWeight": 0.3333333432674408
+      },
+      {
+        "time": 0.808677613735199,
+        "value": 0.5494364500045776,
+        "inSlope": 0.17169159650802612,
+        "outSlope": 7.244541168212891,
+        "weightedMode": 0,
+        "inWeight": 0.2591758072376251,
+        "outWeight": 0.05427851527929306
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": -0.48132017254829407,
+        "outSlope": -0.48132017254829407,
+        "weightedMode": 0,
+        "inWeight": 0.26480671763420105,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "emergencyParent": {
+    "m_FileID": 0,
+    "m_PathID": 6229704495670018576
+  },
+  "emergencyClassicParent": {
+    "m_FileID": 0,
+    "m_PathID": -1850851266981034696
+  },
+  "classicPlayerParts": {
+    "m_FileID": 0,
+    "m_PathID": 8369162233129596404
+  },
+  "classicFlame": {
+    "m_FileID": 0,
+    "m_PathID": -2898786810350534368
+  }
+}

@@ -1,0 +1,26 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 7049934692477613338
+    },
+    "m_Name": "Star Bundle 50",
+    "epicId": "a4ab3968544542dd8988646c34b455ad",
+    "productId": "star_bundle_50",
+    "SteamAppId": "3",
+    "SteamPrice": "",
+    "price": 4.989999771118164,
+    "starAmount": 50,
+    "StoreImage": {
+        "m_FileID": 0,
+        "m_PathID": -6507128818550915791
+    },
+    "StoreBackImage": {
+        "m_FileID": 0,
+        "m_PathID": -189325105017317740
+    }
+}

@@ -1,0 +1,45 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1358422269364335539
+  },
+  "m_Name": "mollyView",
+  "MainImage": {
+    "m_FileID": 0,
+    "m_PathID": -3069649640496737930
+  },
+  "BackImage": {
+    "m_FileID": 0,
+    "m_PathID": 7811620584865266870
+  },
+  "LeftMainImage": {
+    "m_FileID": 0,
+    "m_PathID": 5161965613839128334
+  },
+  "LeftBackImage": {
+    "m_FileID": 0,
+    "m_PathID": -1167467301232722397
+  },
+  "ClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": -1621217392075703862
+  },
+  "FloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 2914782750365563644
+  },
+  "LeftClimbImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "LeftFloorImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "MatchPlayerColor": 0
+}

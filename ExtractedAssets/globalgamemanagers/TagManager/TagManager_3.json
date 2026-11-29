@@ -1,0 +1,48 @@
+{
+  "tags": [
+    "HudCam",
+    "DeadBody",
+    "NoSnow",
+    "CosmicubeMouse"
+  ],
+  "layers": [
+    "Default",
+    "TransparentFX",
+    "Ignore Raycast",
+    "",
+    "Water",
+    "UI",
+    "",
+    "",
+    "Players",
+    "Ship",
+    "Shadow",
+    "Objects",
+    "ShortObjects",
+    "IlluminatedBlocking",
+    "Ghost",
+    "UICollide",
+    "DrawShadows",
+    "KeyMapper",
+    "MusicTriggers",
+    "Notifications",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "m_SortingLayers": [
+    {
+      "name": "Default",
+      "uniqueID": 0
+    }
+  ]
+}

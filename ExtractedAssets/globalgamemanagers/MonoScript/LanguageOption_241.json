@@ -1,0 +1,25 @@
+{
+  "m_Name": "LanguageOption",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 127,
+    "bytes[1]": 86,
+    "bytes[2]": 20,
+    "bytes[3]": 194,
+    "bytes[4]": 108,
+    "bytes[5]": 62,
+    "bytes[6]": 90,
+    "bytes[7]": 203,
+    "bytes[8]": 174,
+    "bytes[9]": 203,
+    "bytes[10]": 154,
+    "bytes[11]": 165,
+    "bytes[12]": 27,
+    "bytes[13]": 146,
+    "bytes[14]": 52,
+    "bytes[15]": 243
+  },
+  "m_ClassName": "LanguageOption",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

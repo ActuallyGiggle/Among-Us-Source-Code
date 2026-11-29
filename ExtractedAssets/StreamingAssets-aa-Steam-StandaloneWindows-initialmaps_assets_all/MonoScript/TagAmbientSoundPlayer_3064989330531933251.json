@@ -1,0 +1,25 @@
+{
+  "m_Name": "TagAmbientSoundPlayer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 27,
+    "bytes[1]": 180,
+    "bytes[2]": 150,
+    "bytes[3]": 160,
+    "bytes[4]": 145,
+    "bytes[5]": 9,
+    "bytes[6]": 207,
+    "bytes[7]": 32,
+    "bytes[8]": 221,
+    "bytes[9]": 143,
+    "bytes[10]": 83,
+    "bytes[11]": 41,
+    "bytes[12]": 242,
+    "bytes[13]": 38,
+    "bytes[14]": 215,
+    "bytes[15]": 67
+  },
+  "m_ClassName": "TagAmbientSoundPlayer",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

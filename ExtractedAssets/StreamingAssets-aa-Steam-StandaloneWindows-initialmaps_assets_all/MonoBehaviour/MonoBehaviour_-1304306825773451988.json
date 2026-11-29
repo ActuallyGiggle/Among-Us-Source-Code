@@ -1,0 +1,82 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5781865169156212216
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1587757810932548925
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "Duration": 10.0,
+  "scenery": {
+    "m_FileID": 0,
+    "m_PathID": 5060704504903588268
+  },
+  "StartButton": {
+    "m_FileID": 0,
+    "m_PathID": -4848202369870726383
+  },
+  "EstimatedText": {
+    "m_FileID": 0,
+    "m_PathID": -928558174298531231
+  },
+  "PercentText": {
+    "m_FileID": 0,
+    "m_PathID": -7398215069906023020
+  },
+  "LeftFolder": {
+    "m_FileID": 0,
+    "m_PathID": -3123232367984038688
+  },
+  "RightFolder": {
+    "m_FileID": 0,
+    "m_PathID": 5984198880917668297
+  },
+  "OpenFolderClip": {
+    "m_FileID": 0,
+    "m_PathID": -6524255462053131060
+  },
+  "CloseFolderClip": {
+    "m_FileID": 0,
+    "m_PathID": -4389040656710787286
+  },
+  "Status": {
+    "m_FileID": 0,
+    "m_PathID": 6784854414715303829
+  },
+  "Runner": {
+    "m_FileID": 0,
+    "m_PathID": -4969139501463199810
+  },
+  "Gauge": {
+    "m_FileID": 0,
+    "m_PathID": -4719758959629129211
+  },
+  "SceneRange": {
+    "min": 0.0,
+    "max": -19.0
+  },
+  "BackButton": {
+    "m_FileID": 0,
+    "m_PathID": 8452990058418726012
+  },
+  "DefaultButtonSelected": {
+    "m_FileID": 0,
+    "m_PathID": -4848202369870726383
+  }
+}

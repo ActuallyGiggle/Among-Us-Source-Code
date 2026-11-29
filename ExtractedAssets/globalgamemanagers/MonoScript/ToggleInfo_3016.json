@@ -1,0 +1,25 @@
+{
+  "m_Name": "ToggleInfo",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 22,
+    "bytes[1]": 194,
+    "bytes[2]": 181,
+    "bytes[3]": 114,
+    "bytes[4]": 158,
+    "bytes[5]": 249,
+    "bytes[6]": 193,
+    "bytes[7]": 65,
+    "bytes[8]": 45,
+    "bytes[9]": 255,
+    "bytes[10]": 227,
+    "bytes[11]": 70,
+    "bytes[12]": 88,
+    "bytes[13]": 203,
+    "bytes[14]": 241,
+    "bytes[15]": 251
+  },
+  "m_ClassName": "ToggleInfo",
+  "m_Namespace": "Rewired.UI.ControlMapper",
+  "m_AssemblyName": "Assembly-CSharp"
+}

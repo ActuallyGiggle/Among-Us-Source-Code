@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayerSelectionGameSetting",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 151,
+    "bytes[1]": 212,
+    "bytes[2]": 13,
+    "bytes[3]": 190,
+    "bytes[4]": 124,
+    "bytes[5]": 93,
+    "bytes[6]": 90,
+    "bytes[7]": 64,
+    "bytes[8]": 165,
+    "bytes[9]": 151,
+    "bytes[10]": 57,
+    "bytes[11]": 30,
+    "bytes[12]": 81,
+    "bytes[13]": 47,
+    "bytes[14]": 155,
+    "bytes[15]": 118
+  },
+  "m_ClassName": "PlayerSelectionGameSetting",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

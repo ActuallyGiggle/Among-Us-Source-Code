@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 784456856049889669
+  },
+  "m_Name": "WoodFootsteps",
+  "Clips": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6566618102817127963
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6943545490267336124
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3354458758473047616
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6709131888346591361
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1244936122179402038
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6746585005972573260
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3928468054649812296
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "Scroller",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 104,
+    "bytes[1]": 126,
+    "bytes[2]": 213,
+    "bytes[3]": 196,
+    "bytes[4]": 51,
+    "bytes[5]": 235,
+    "bytes[6]": 83,
+    "bytes[7]": 58,
+    "bytes[8]": 202,
+    "bytes[9]": 4,
+    "bytes[10]": 27,
+    "bytes[11]": 114,
+    "bytes[12]": 24,
+    "bytes[13]": 155,
+    "bytes[14]": 150,
+    "bytes[15]": 25
+  },
+  "m_ClassName": "Scroller",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

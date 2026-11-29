@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7704424156806447227
+  },
+  "m_Name": "hats-icecream",
+  "ids": [
+    "hat_IceCreamVanilla",
+    "hat_IceCreamUbe",
+    "hat_IceCreamMatcha",
+    "hat_IceCreamMint",
+    "hat_IceCreamNeo",
+    "hat_IceCreamStrawberry"
+  ]
+}

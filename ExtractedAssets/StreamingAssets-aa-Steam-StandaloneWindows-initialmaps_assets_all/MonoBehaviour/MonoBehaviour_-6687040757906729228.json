@@ -1,0 +1,83 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5403344634619480995
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -9197061363114139578
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "OnColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "OffColor": {
+    "r": 1.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "Shields": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7161217301233847284
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9061309747417652919
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6575243017662454559
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8570023404535059419
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2595004315044293812
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3750923274629601447
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4834672722954565511
+    }
+  ],
+  "Gauge": {
+    "m_FileID": 0,
+    "m_PathID": 9014701083431614554
+  },
+  "ShieldOnSound": {
+    "m_FileID": 0,
+    "m_PathID": 1014791946030010308
+  },
+  "ShieldOffSound": {
+    "m_FileID": 0,
+    "m_PathID": 5173592866869434516
+  },
+  "selectedButtonHighlight": {
+    "m_FileID": 0,
+    "m_PathID": 7612284463970810728
+  }
+}

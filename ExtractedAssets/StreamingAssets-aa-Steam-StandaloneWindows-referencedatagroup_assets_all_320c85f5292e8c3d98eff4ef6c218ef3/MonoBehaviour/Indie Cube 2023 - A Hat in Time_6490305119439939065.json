@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "Indie Cube 2023 - A Hat in Time",
+  "ids": [
+    "hat_bowkid",
+    "hat_conductor",
+    "hat_hatkid",
+    "hat_mustachegirl",
+    "nameplate_hourglass",
+    "nameplate_shadows",
+    "pet_Crow",
+    "skin_BowKidskin",
+    "skin_Conductorskin",
+    "skin_HatKidSkinskin",
+    "skin_MoustacheKidSkinskin",
+    "visor_mustachegirl"
+  ],
+  "date": "2023-11-28-6"
+}

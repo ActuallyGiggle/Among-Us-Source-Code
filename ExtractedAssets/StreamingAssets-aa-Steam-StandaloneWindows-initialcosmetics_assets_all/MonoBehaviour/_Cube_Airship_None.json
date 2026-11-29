@@ -1,0 +1,211 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -934515704532273169
+    },
+    "m_Name": "_Cube_Airship",
+    "StoreImageRef": {
+        "m_AssetGUID": "ae6a3b48e2dcc487b845bd1d9f9b4071",
+        "m_SubObjectName": "cosmicube_airship",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "CosmicubePrefabRef": {
+        "m_AssetGUID": "9c9cf1591afc2154e90c100ed1682c13",
+        "m_SubObjectName": "",
+        "m_SubObjectType": ""
+    },
+    "podIconRef": {
+        "m_AssetGUID": "d89cb5352f563448b8c6ccd82843d3d5",
+        "m_SubObjectName": "UI_Currency_Airship",
+        "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    },
+    "DateCreated": "",
+    "allUnlockables": [
+        {
+            "m_FileID": 0,
+            "m_PathID": -5750105310122047913
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1412175573752679365
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3443261523986231354
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4648245943180187205
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4328148528444297630
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 9104413675313840207
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 7551169295744665835
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2110584088744831478
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3272511124708573211
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1409930425855166853
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3547162783331355992
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1185976492005039527
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8090351409392233565
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 9163642124670224792
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8765531353436049553
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1446726408821762360
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 4764423467243918959
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1059301764710724553
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 2856871862596608294
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 9118575327814762620
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1924823576827821102
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8863420836963871263
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2726207463184662479
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1559107858369843849
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5981289103393116069
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5746595244690920710
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8568467162345178775
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -8269122119929307372
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2849261079105508675
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -7957179418365513103
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4161562216823218307
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6522107012860768023
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5695685108406039213
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 6963823745600556160
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2184080453977329848
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -2821627876752847932
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1215087325313009480
+        }
+    ],
+    "starCost": 90,
+    "beanCost": 0,
+    "Order": 0,
+    "Free": 0,
+    "NotInStore": 0,
+    "XRange": {
+        "min": -0.5,
+        "max": 1.0
+    },
+    "YRange": {
+        "min": -0.75,
+        "max": 1.0
+    },
+    "podId": "airship",
+    "productId": "cube_airship",
+    "cosmicubeName": "Airship",
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    },
+    "epicId": ""
+}

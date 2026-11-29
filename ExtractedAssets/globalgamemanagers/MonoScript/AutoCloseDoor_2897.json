@@ -1,0 +1,25 @@
+{
+  "m_Name": "AutoCloseDoor",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 179,
+    "bytes[1]": 156,
+    "bytes[2]": 107,
+    "bytes[3]": 117,
+    "bytes[4]": 175,
+    "bytes[5]": 135,
+    "bytes[6]": 181,
+    "bytes[7]": 156,
+    "bytes[8]": 221,
+    "bytes[9]": 242,
+    "bytes[10]": 152,
+    "bytes[11]": 99,
+    "bytes[12]": 181,
+    "bytes[13]": 45,
+    "bytes[14]": 150,
+    "bytes[15]": 124
+  },
+  "m_ClassName": "AutoCloseDoor",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

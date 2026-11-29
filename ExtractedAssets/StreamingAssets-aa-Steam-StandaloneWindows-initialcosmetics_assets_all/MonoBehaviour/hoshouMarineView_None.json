@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "hoshouMarineView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": 100796951378345513
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": 7970860767419975500
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": 74138879490751142
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": 9167914188952051119
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 4716293797436556302
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": -2576082779894764631
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

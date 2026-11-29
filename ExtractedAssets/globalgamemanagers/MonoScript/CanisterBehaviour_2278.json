@@ -1,0 +1,25 @@
+{
+  "m_Name": "CanisterBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 103,
+    "bytes[1]": 207,
+    "bytes[2]": 134,
+    "bytes[3]": 252,
+    "bytes[4]": 179,
+    "bytes[5]": 167,
+    "bytes[6]": 188,
+    "bytes[7]": 253,
+    "bytes[8]": 133,
+    "bytes[9]": 140,
+    "bytes[10]": 227,
+    "bytes[11]": 237,
+    "bytes[12]": 116,
+    "bytes[13]": 87,
+    "bytes[14]": 30,
+    "bytes[15]": 106
+  },
+  "m_ClassName": "CanisterBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

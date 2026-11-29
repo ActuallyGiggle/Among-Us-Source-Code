@@ -1,0 +1,109 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -4057729913421439464
+    },
+    "m_Name": "Bundle_map_airship",
+    "BundleSize": 1,
+    "productId": "map_airship",
+    "beanCost": 0,
+    "starCost": 20,
+    "cosmetics": [
+        {
+            "m_FileID": 0,
+            "m_PathID": 8863608153816188141
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -1153683165020186451
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3719373221612359572
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1328118137741159721
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 8345972864849346991
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -4327326925028121204
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3751248260598966993
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 1059933331884101405
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -5279159349303659665
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3954360036165557336
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3765567024998412094
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 5269535271659168981
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 791923670008507736
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -3489039436047059095
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3355489637572986742
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": 3243455310957145493
+        },
+        {
+            "m_FileID": 0,
+            "m_PathID": -6561481362411258249
+        }
+    ],
+    "StoreImage": {
+        "m_FileID": 0,
+        "m_PathID": -8918527387103599268
+    },
+    "NotInStore": 0,
+    "Free": 0,
+    "paidOnMobile": 0,
+    "limitedTime": {
+        "timeStart": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        },
+        "timeEnd": {
+            "limitedYear": 0,
+            "limitedMonth": 0,
+            "limitedDay": 0,
+            "limitedHour": 0,
+            "limitedMinute": 0
+        }
+    }
+}

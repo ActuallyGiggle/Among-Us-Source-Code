@@ -1,0 +1,25 @@
+{
+  "m_Name": "SpriteGlyphSet",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 139,
+    "bytes[1]": 70,
+    "bytes[2]": 184,
+    "bytes[3]": 79,
+    "bytes[4]": 144,
+    "bytes[5]": 108,
+    "bytes[6]": 138,
+    "bytes[7]": 231,
+    "bytes[8]": 154,
+    "bytes[9]": 226,
+    "bytes[10]": 240,
+    "bytes[11]": 182,
+    "bytes[12]": 114,
+    "bytes[13]": 64,
+    "bytes[14]": 27,
+    "bytes[15]": 181
+  },
+  "m_ClassName": "SpriteGlyphSet",
+  "m_Namespace": "Rewired.Glyphs",
+  "m_AssemblyName": "Assembly-CSharp"
+}

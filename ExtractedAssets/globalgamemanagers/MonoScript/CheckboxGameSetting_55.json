@@ -1,0 +1,25 @@
+{
+  "m_Name": "CheckboxGameSetting",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 67,
+    "bytes[1]": 252,
+    "bytes[2]": 76,
+    "bytes[3]": 88,
+    "bytes[4]": 32,
+    "bytes[5]": 99,
+    "bytes[6]": 246,
+    "bytes[7]": 119,
+    "bytes[8]": 128,
+    "bytes[9]": 207,
+    "bytes[10]": 134,
+    "bytes[11]": 235,
+    "bytes[12]": 235,
+    "bytes[13]": 223,
+    "bytes[14]": 7,
+    "bytes[15]": 139
+  },
+  "m_ClassName": "CheckboxGameSetting",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

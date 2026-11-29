@@ -1,0 +1,35 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "2025_BeanBuffer2",
+    "ids": [
+        "hat_bsb2_watermelon",
+        "hat_bsb2_beretBlack",
+        "hat_bsb2_beretBlue",
+        "hat_bsb2_beretPink",
+        "hat_bsb2_bowPink",
+        "hat_bsb2_bowRed",
+        "nameplate_bsb2_error",
+        "nameplate_bsb2_frame",
+        "nameplate_bsb2_breach",
+        "nameplate_bsb2_notes",
+        "skin_bsb2_pompous",
+        "skin_bsb2_powdered",
+        "skin_bsb2_scarfYellowGreen",
+        "skin_bsb2_scarfSepia",
+        "visor_bsb2_bandage",
+        "visor_bsb2_noteSad",
+        "visor_bsb2_noteSmile",
+        "visor_bsb2_heartGlassesRed",
+        "visor_bsb2_starGlassesPurple",
+        "hat_bday_cake"
+    ],
+    "date": "2025-04-23"
+}

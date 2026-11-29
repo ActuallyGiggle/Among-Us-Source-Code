@@ -1,0 +1,25 @@
+{
+  "m_Name": "SkinLayer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 254,
+    "bytes[1]": 187,
+    "bytes[2]": 135,
+    "bytes[3]": 193,
+    "bytes[4]": 139,
+    "bytes[5]": 153,
+    "bytes[6]": 53,
+    "bytes[7]": 174,
+    "bytes[8]": 81,
+    "bytes[9]": 14,
+    "bytes[10]": 97,
+    "bytes[11]": 255,
+    "bytes[12]": 22,
+    "bytes[13]": 222,
+    "bytes[14]": 134,
+    "bytes[15]": 163
+  },
+  "m_ClassName": "SkinLayer",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

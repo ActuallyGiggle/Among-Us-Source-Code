@@ -1,0 +1,25 @@
+{
+  "m_Name": "DebugCommandArgumentRowFieldContainer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 159,
+    "bytes[1]": 192,
+    "bytes[2]": 204,
+    "bytes[3]": 137,
+    "bytes[4]": 40,
+    "bytes[5]": 29,
+    "bytes[6]": 145,
+    "bytes[7]": 37,
+    "bytes[8]": 69,
+    "bytes[9]": 210,
+    "bytes[10]": 157,
+    "bytes[11]": 91,
+    "bytes[12]": 158,
+    "bytes[13]": 51,
+    "bytes[14]": 40,
+    "bytes[15]": 132
+  },
+  "m_ClassName": "DebugCommandArgumentRowFieldContainer",
+  "m_Namespace": "Innersloth.DebugTool",
+  "m_AssemblyName": "Assembly-CSharp"
+}

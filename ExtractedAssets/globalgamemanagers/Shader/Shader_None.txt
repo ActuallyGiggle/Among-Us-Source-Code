@@ -1,0 +1,43 @@
+//////////////////////////////////////////
+//
+// NOTE: This is *not* a valid shader file
+//
+///////////////////////////////////////////
+Shader "Hidden/LightCutaway" {
+Properties {
+
+_MainTex ("Texture", 2D) = "white" { }
+
+_LightRadius ("Light Radius", Float) = 0.20000000298023224
+
+[Toggle(EDGE_BLUR)] _EdgeBlur ("Multi-sample shadow blurring", Float) = 0.0
+
+}
+SubShader {
+ Tags { "IGNOREPROJECTOR" = "true" "QUEUE" = "Transparent+11" "RenderType" = "TransparentCutout" }
+ Pass {
+  Tags { "IGNOREPROJECTOR" = "true" "QUEUE" = "Transparent+11" "RenderType" = "TransparentCutout" }
+ ZWrite Off
+ Cull Off
+  GpuProgramID 17282
+}
+}
+SubShader {
+ Tags { "IGNOREPROJECTOR" = "true" "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+ Pass {
+  Tags { "IGNOREPROJECTOR" = "true" "QUEUE" = "Transparent" "RenderType" = "Transparent" }
+ ZWrite Off
+ Cull Off
+  GpuProgramID 100804
+}
+}
+SubShader {
+ Tags { "QUEUE" = "Transparent+10" "RenderType" = "AlphaTest" }
+ Pass {
+  Tags { "QUEUE" = "Transparent+10" "RenderType" = "AlphaTest" }
+ ZWrite Off
+ Cull Off
+  GpuProgramID 190459
+}
+}
+}

@@ -1,0 +1,45 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 1358422269364335539
+    },
+    "m_Name": "bowkidView",
+    "MainImage": {
+        "m_FileID": 0,
+        "m_PathID": 735461416231265268
+    },
+    "BackImage": {
+        "m_FileID": 0,
+        "m_PathID": -386790160257292708
+    },
+    "LeftMainImage": {
+        "m_FileID": 0,
+        "m_PathID": 881893697111565096
+    },
+    "LeftBackImage": {
+        "m_FileID": 0,
+        "m_PathID": -7979515036541383810
+    },
+    "ClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": -586684442674278151
+    },
+    "FloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 5375303160198660799
+    },
+    "LeftClimbImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "LeftFloorImage": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "MatchPlayerColor": 0
+}

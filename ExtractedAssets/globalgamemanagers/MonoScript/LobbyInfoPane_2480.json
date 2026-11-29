@@ -1,0 +1,25 @@
+{
+  "m_Name": "LobbyInfoPane",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 226,
+    "bytes[1]": 195,
+    "bytes[2]": 115,
+    "bytes[3]": 58,
+    "bytes[4]": 24,
+    "bytes[5]": 185,
+    "bytes[6]": 105,
+    "bytes[7]": 86,
+    "bytes[8]": 148,
+    "bytes[9]": 183,
+    "bytes[10]": 97,
+    "bytes[11]": 147,
+    "bytes[12]": 147,
+    "bytes[13]": 177,
+    "bytes[14]": 201,
+    "bytes[15]": 142
+  },
+  "m_ClassName": "LobbyInfoPane",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

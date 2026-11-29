@@ -1,0 +1,29 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 6037858891090055130
+    },
+    "m_Name": "mrQiView",
+    "IdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 4870713521952491846
+    },
+    "LeftIdleFrame": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "ClimbFrame": {
+        "m_FileID": 0,
+        "m_PathID": -4720680572693669587
+    },
+    "FloorFrame": {
+        "m_FileID": 0,
+        "m_PathID": -7926472992341301082
+    },
+    "MatchPlayerColor": 0
+}

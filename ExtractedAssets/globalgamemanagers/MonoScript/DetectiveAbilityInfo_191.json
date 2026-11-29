@@ -1,0 +1,25 @@
+{
+  "m_Name": "DetectiveAbilityInfo",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 145,
+    "bytes[1]": 97,
+    "bytes[2]": 25,
+    "bytes[3]": 254,
+    "bytes[4]": 240,
+    "bytes[5]": 67,
+    "bytes[6]": 65,
+    "bytes[7]": 202,
+    "bytes[8]": 207,
+    "bytes[9]": 177,
+    "bytes[10]": 11,
+    "bytes[11]": 133,
+    "bytes[12]": 58,
+    "bytes[13]": 247,
+    "bytes[14]": 67,
+    "bytes[15]": 170
+  },
+  "m_ClassName": "DetectiveAbilityInfo",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "TouchJoystickRadialIndicator",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 223,
+    "bytes[1]": 226,
+    "bytes[2]": 240,
+    "bytes[3]": 63,
+    "bytes[4]": 67,
+    "bytes[5]": 240,
+    "bytes[6]": 98,
+    "bytes[7]": 78,
+    "bytes[8]": 30,
+    "bytes[9]": 138,
+    "bytes[10]": 2,
+    "bytes[11]": 37,
+    "bytes[12]": 155,
+    "bytes[13]": 3,
+    "bytes[14]": 217,
+    "bytes[15]": 127
+  },
+  "m_ClassName": "TouchJoystickRadialIndicator",
+  "m_Namespace": "Rewired.ComponentControls.Effects",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

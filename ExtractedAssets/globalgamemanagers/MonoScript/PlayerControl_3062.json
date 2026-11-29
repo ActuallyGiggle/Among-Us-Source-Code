@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayerControl",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 111,
+    "bytes[1]": 52,
+    "bytes[2]": 78,
+    "bytes[3]": 34,
+    "bytes[4]": 229,
+    "bytes[5]": 52,
+    "bytes[6]": 91,
+    "bytes[7]": 86,
+    "bytes[8]": 43,
+    "bytes[9]": 113,
+    "bytes[10]": 98,
+    "bytes[11]": 243,
+    "bytes[12]": 186,
+    "bytes[13]": 80,
+    "bytes[14]": 140,
+    "bytes[15]": 177
+  },
+  "m_ClassName": "PlayerControl",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

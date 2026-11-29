@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlatformConsole",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 207,
+    "bytes[1]": 157,
+    "bytes[2]": 32,
+    "bytes[3]": 100,
+    "bytes[4]": 101,
+    "bytes[5]": 115,
+    "bytes[6]": 161,
+    "bytes[7]": 225,
+    "bytes[8]": 21,
+    "bytes[9]": 185,
+    "bytes[10]": 158,
+    "bytes[11]": 137,
+    "bytes[12]": 226,
+    "bytes[13]": 38,
+    "bytes[14]": 186,
+    "bytes[15]": 158
+  },
+  "m_ClassName": "PlatformConsole",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

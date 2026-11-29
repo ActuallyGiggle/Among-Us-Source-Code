@@ -1,0 +1,25 @@
+{
+  "m_Name": "PolishRubyGame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 25,
+    "bytes[1]": 34,
+    "bytes[2]": 118,
+    "bytes[3]": 204,
+    "bytes[4]": 203,
+    "bytes[5]": 177,
+    "bytes[6]": 162,
+    "bytes[7]": 132,
+    "bytes[8]": 128,
+    "bytes[9]": 105,
+    "bytes[10]": 10,
+    "bytes[11]": 255,
+    "bytes[12]": 211,
+    "bytes[13]": 54,
+    "bytes[14]": 161,
+    "bytes[15]": 145
+  },
+  "m_ClassName": "PolishRubyGame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

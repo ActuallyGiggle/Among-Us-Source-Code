@@ -1,0 +1,66 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8662609405444504444
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3645652039127351120
+  },
+  "m_Name": "",
+  "uncutPieces": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -990941767921024989
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4329638882709250171
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6661842754484557800
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1071819901732860555
+    }
+  ],
+  "partiallyCutPieces": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4465935237219392446
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7988899802124832486
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  ],
+  "cutSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -252847842296850072
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4247302469576235026
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3235901673799506030
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8388814120591396155
+    }
+  ]
+}

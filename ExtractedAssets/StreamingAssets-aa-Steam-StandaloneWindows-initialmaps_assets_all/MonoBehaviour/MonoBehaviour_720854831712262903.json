@@ -1,0 +1,67 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7326076978560468816
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6585670950514276829
+  },
+  "m_Name": "",
+  "spriteRenderer": {
+    "m_FileID": 0,
+    "m_PathID": -321771603204637995
+  },
+  "rockSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5833641236197112690
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9175117263486025331
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3222717148365441054
+    }
+  ],
+  "passiveButton": {
+    "m_FileID": 0,
+    "m_PathID": -4857202191515730823
+  },
+  "animCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 1.6954363584518433,
+        "outSlope": 1.6954363584518433,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.04430378973484039
+      },
+      {
+        "time": 1.0,
+        "value": -1.0,
+        "inSlope": -2.3485169410705566,
+        "outSlope": -2.3485169410705566,
+        "weightedMode": 0,
+        "inWeight": 0.015822768211364746,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "myOre": {
+    "m_FileID": 0,
+    "m_PathID": -1746274172503886565
+  },
+  "col": {
+    "m_FileID": 0,
+    "m_PathID": -1507033901902224338
+  }
+}

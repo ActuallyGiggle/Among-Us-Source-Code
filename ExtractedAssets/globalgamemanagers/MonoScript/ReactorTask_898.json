@@ -1,0 +1,25 @@
+{
+  "m_Name": "ReactorTask",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 60,
+    "bytes[1]": 125,
+    "bytes[2]": 212,
+    "bytes[3]": 219,
+    "bytes[4]": 251,
+    "bytes[5]": 68,
+    "bytes[6]": 33,
+    "bytes[7]": 232,
+    "bytes[8]": 221,
+    "bytes[9]": 0,
+    "bytes[10]": 107,
+    "bytes[11]": 124,
+    "bytes[12]": 56,
+    "bytes[13]": 232,
+    "bytes[14]": 101,
+    "bytes[15]": 74
+  },
+  "m_ClassName": "ReactorTask",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

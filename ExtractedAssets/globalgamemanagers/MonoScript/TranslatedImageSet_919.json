@@ -1,0 +1,25 @@
+{
+  "m_Name": "TranslatedImageSet",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 246,
+    "bytes[1]": 37,
+    "bytes[2]": 124,
+    "bytes[3]": 52,
+    "bytes[4]": 138,
+    "bytes[5]": 110,
+    "bytes[6]": 42,
+    "bytes[7]": 89,
+    "bytes[8]": 3,
+    "bytes[9]": 238,
+    "bytes[10]": 129,
+    "bytes[11]": 138,
+    "bytes[12]": 70,
+    "bytes[13]": 143,
+    "bytes[14]": 19,
+    "bytes[15]": 170
+  },
+  "m_ClassName": "TranslatedImageSet",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

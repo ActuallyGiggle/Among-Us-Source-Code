@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6098484174491100475
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2677268517590229017
+  },
+  "m_Name": "",
+  "StartAt": 52,
+  "TaskType": 25,
+  "MinigamePrefab": {
+    "m_FileID": 0,
+    "m_PathID": -9131329884023457652
+  },
+  "HasLocation": 0,
+  "LocationDirty": 0,
+  "Length": 1,
+  "taskStep": 0,
+  "MaxStep": 1,
+  "ShowTaskStep": 0,
+  "ShowTaskTimer": 0,
+  "TimerStarted": 0,
+  "TaskTimer": 0.0,
+  "Data": [],
+  "Arrow": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "useMultipleText": 0,
+  "maxNumStepsStage1": 0,
+  "textStage1": 0,
+  "textStage2": 0
+}

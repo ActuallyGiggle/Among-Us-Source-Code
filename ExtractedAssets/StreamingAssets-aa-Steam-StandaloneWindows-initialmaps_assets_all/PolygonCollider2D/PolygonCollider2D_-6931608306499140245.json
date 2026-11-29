@@ -1,0 +1,105 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8176079291743353480
+  },
+  "m_Enabled": 1,
+  "m_Density": 1.0,
+  "m_Material": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_IncludeLayers": {
+    "m_Bits": 0
+  },
+  "m_ExcludeLayers": {
+    "m_Bits": 0
+  },
+  "m_LayerOverridePriority": 0,
+  "m_ForceSendLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ForceReceiveLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_ContactCaptureLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_CallbackLayers": {
+    "m_Bits": 4294967295
+  },
+  "m_IsTrigger": false,
+  "m_UsedByEffector": false,
+  "m_UsedByComposite": false,
+  "m_Offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "m_SpriteTilingProperty": {
+    "border": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 0.0
+    },
+    "pivot": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "oldSize": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "newSize": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "adaptiveTilingThreshold": 0.0,
+    "drawMode": 0,
+    "adaptiveTiling": false
+  },
+  "m_AutoTiling": false,
+  "m_Points": {
+    "m_Paths": [
+      [
+        {
+          "x": 0.0876007080078125,
+          "y": 1.097334384918213
+        },
+        {
+          "x": -3.6167821884155273,
+          "y": 0.31951263546943665
+        },
+        {
+          "x": -1.2795639038085938,
+          "y": -0.30774545669555664
+        },
+        {
+          "x": 0.5645618438720703,
+          "y": -0.9113397598266602
+        },
+        {
+          "x": 0.5850353240966797,
+          "y": -1.5105342864990234
+        },
+        {
+          "x": -0.18607711791992188,
+          "y": -1.5689506530761719
+        },
+        {
+          "x": -0.1842932105064392,
+          "y": -1.9890673160552979
+        },
+        {
+          "x": 0.33471643924713135,
+          "y": -2.152231216430664
+        },
+        {
+          "x": 2.5376081466674805,
+          "y": -1.3846006393432617
+        }
+      ]
+    ]
+  },
+  "m_UseDelaunayMesh": false
+}

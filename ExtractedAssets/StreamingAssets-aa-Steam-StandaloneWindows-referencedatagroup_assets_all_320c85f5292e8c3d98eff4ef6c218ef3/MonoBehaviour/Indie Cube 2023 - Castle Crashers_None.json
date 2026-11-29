@@ -1,0 +1,28 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 549421738558900209
+    },
+    "m_Name": "Indie Cube 2023 - Castle Crashers",
+    "ids": [
+        "hat_alienHominid",
+        "hat_castleCrasher",
+        "hat_hattyHattington",
+        "hat_king",
+        "nameplate_battlefield",
+        "nameplate_hominid",
+        "pet_Rammy",
+        "skin_CrusaderSkinskin",
+        "skin_HattySkinskin",
+        "skin_KingSkinskin",
+        "visor_alienHominid",
+        "visor_hattyHattington",
+        "visor_king"
+    ],
+    "date": "2023-11-28-5"
+}

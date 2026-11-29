@@ -1,0 +1,25 @@
+{
+  "m_Name": "IntGameSetting",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 137,
+    "bytes[1]": 142,
+    "bytes[2]": 232,
+    "bytes[3]": 127,
+    "bytes[4]": 198,
+    "bytes[5]": 228,
+    "bytes[6]": 234,
+    "bytes[7]": 14,
+    "bytes[8]": 150,
+    "bytes[9]": 238,
+    "bytes[10]": 30,
+    "bytes[11]": 32,
+    "bytes[12]": 54,
+    "bytes[13]": 153,
+    "bytes[14]": 231,
+    "bytes[15]": 9
+  },
+  "m_ClassName": "IntGameSetting",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "DebugToolMemoryStatsView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 55,
+    "bytes[1]": 22,
+    "bytes[2]": 211,
+    "bytes[3]": 129,
+    "bytes[4]": 212,
+    "bytes[5]": 150,
+    "bytes[6]": 171,
+    "bytes[7]": 221,
+    "bytes[8]": 183,
+    "bytes[9]": 231,
+    "bytes[10]": 110,
+    "bytes[11]": 193,
+    "bytes[12]": 70,
+    "bytes[13]": 152,
+    "bytes[14]": 150,
+    "bytes[15]": 196
+  },
+  "m_ClassName": "DebugToolMemoryStatsView",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

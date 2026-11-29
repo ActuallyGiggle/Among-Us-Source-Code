@@ -1,0 +1,25 @@
+{
+  "m_Name": "DisableScriptsForJoystick",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 7,
+    "bytes[1]": 90,
+    "bytes[2]": 187,
+    "bytes[3]": 253,
+    "bytes[4]": 187,
+    "bytes[5]": 202,
+    "bytes[6]": 227,
+    "bytes[7]": 48,
+    "bytes[8]": 57,
+    "bytes[9]": 54,
+    "bytes[10]": 4,
+    "bytes[11]": 205,
+    "bytes[12]": 49,
+    "bytes[13]": 255,
+    "bytes[14]": 1,
+    "bytes[15]": 83
+  },
+  "m_ClassName": "DisableScriptsForJoystick",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

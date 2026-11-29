@@ -1,0 +1,25 @@
+{
+  "m_Name": "ReferenceData",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 105,
+    "bytes[1]": 66,
+    "bytes[2]": 21,
+    "bytes[3]": 34,
+    "bytes[4]": 111,
+    "bytes[5]": 183,
+    "bytes[6]": 255,
+    "bytes[7]": 41,
+    "bytes[8]": 164,
+    "bytes[9]": 106,
+    "bytes[10]": 203,
+    "bytes[11]": 121,
+    "bytes[12]": 71,
+    "bytes[13]": 0,
+    "bytes[14]": 191,
+    "bytes[15]": 196
+  },
+  "m_ClassName": "ReferenceData",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

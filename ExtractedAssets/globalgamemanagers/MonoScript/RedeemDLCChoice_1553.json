@@ -1,0 +1,25 @@
+{
+  "m_Name": "RedeemDLCChoice",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 208,
+    "bytes[1]": 184,
+    "bytes[2]": 31,
+    "bytes[3]": 241,
+    "bytes[4]": 23,
+    "bytes[5]": 218,
+    "bytes[6]": 155,
+    "bytes[7]": 182,
+    "bytes[8]": 73,
+    "bytes[9]": 42,
+    "bytes[10]": 3,
+    "bytes[11]": 233,
+    "bytes[12]": 205,
+    "bytes[13]": 10,
+    "bytes[14]": 116,
+    "bytes[15]": 62
+  },
+  "m_ClassName": "RedeemDLCChoice",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

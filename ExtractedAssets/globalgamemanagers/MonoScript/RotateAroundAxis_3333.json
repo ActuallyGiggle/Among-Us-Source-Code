@@ -1,0 +1,25 @@
+{
+  "m_Name": "RotateAroundAxis",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 100,
+    "bytes[1]": 218,
+    "bytes[2]": 158,
+    "bytes[3]": 140,
+    "bytes[4]": 2,
+    "bytes[5]": 68,
+    "bytes[6]": 182,
+    "bytes[7]": 74,
+    "bytes[8]": 44,
+    "bytes[9]": 116,
+    "bytes[10]": 9,
+    "bytes[11]": 140,
+    "bytes[12]": 91,
+    "bytes[13]": 130,
+    "bytes[14]": 134,
+    "bytes[15]": 48
+  },
+  "m_ClassName": "RotateAroundAxis",
+  "m_Namespace": "Rewired.ComponentControls.Effects",
+  "m_AssemblyName": "Rewired_Core.dll"
+}

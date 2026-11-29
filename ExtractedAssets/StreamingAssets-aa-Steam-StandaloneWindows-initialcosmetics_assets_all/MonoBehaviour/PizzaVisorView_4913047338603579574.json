@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6037858891090055130
+  },
+  "m_Name": "PizzaVisorView",
+  "IdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": -724640364399444018
+  },
+  "LeftIdleFrame": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ClimbFrame": {
+    "m_FileID": 0,
+    "m_PathID": 5851117395011559152
+  },
+  "FloorFrame": {
+    "m_FileID": 0,
+    "m_PathID": -5740155886608426983
+  },
+  "MatchPlayerColor": 0
+}

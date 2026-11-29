@@ -1,0 +1,35 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4753070879379480696
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -157847133526596365
+  },
+  "m_Name": "",
+  "OwnerPool": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "PoolIndex": 0,
+  "DirtImages": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5698262357631961654
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2065836075064716717
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1872673162038048023
+    }
+  ],
+  "CleanedEffect": {
+    "m_FileID": 0,
+    "m_PathID": 5406694455123078653
+  }
+}

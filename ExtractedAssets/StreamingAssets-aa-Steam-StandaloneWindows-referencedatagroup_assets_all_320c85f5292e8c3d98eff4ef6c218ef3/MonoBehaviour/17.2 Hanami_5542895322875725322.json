@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 549421738558900209
+  },
+  "m_Name": "17.2 Hanami",
+  "ids": [
+    "hat_hanami_blossom",
+    "hat_hanami_pigtails",
+    "hat_hanami_dango",
+    "hat_hanami_crown",
+    "hat_hanami_hachimaki",
+    "hat_hanami_matcha",
+    "hat_hanami_mochi",
+    "nameplate_hanami_viewing",
+    "nameplate_hanami_furoshiki",
+    "skin_hanami_cardigan",
+    "skin_hanami_kimono",
+    "skin_hanami_matsuri",
+    "visor_hanami_petal"
+  ],
+  "date": "2026-3-23"
+}

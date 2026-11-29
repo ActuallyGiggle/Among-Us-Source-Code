@@ -1,0 +1,87 @@
+{
+  "m_Name": "FungleJungleShadow",
+  "m_Shader": {
+    "m_FileID": 0,
+    "m_PathID": 955520519803452832
+  },
+  "m_ValidKeywords": [],
+  "m_InvalidKeywords": [],
+  "m_LightmapFlags": 0,
+  "m_EnableInstancingVariants": false,
+  "m_DoubleSidedGI": false,
+  "m_CustomRenderQueue": -1,
+  "stringTagMap": [],
+  "disabledShaderPasses": [],
+  "m_SavedProperties": {
+    "m_TexEnvs": [
+      [
+        "_MainTex",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": -4561806144636542472
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ]
+    ],
+    "m_Ints": [],
+    "m_Floats": [
+      [
+        "PixelSnap",
+        0.0
+      ],
+      [
+        "_NoiseDisplacement",
+        0.00800000037997961
+      ],
+      [
+        "_NoiseScale",
+        0.30000001192092896
+      ],
+      [
+        "_NoiseSize",
+        0.8999999761581421
+      ],
+      [
+        "_NoiseSpeed",
+        0.6000000238418579
+      ],
+      [
+        "_Opacity",
+        0.6000000238418579
+      ],
+      [
+        "_ParallaxSpeed",
+        0.004999999888241291
+      ],
+      [
+        "_Size",
+        0.09000000357627869
+      ],
+      [
+        "__dirty",
+        0.0
+      ]
+    ],
+    "m_Colors": [
+      [
+        "_Color",
+        {
+          "r": 0.0,
+          "g": 0.0117647061124444,
+          "b": 0.0941176488995552,
+          "a": 0.6000000238418579
+        }
+      ]
+    ]
+  },
+  "m_BuildTextureStacks": []
+}

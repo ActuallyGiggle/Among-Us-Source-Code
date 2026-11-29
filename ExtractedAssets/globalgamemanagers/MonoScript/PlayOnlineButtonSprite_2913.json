@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayOnlineButtonSprite",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 185,
+    "bytes[1]": 241,
+    "bytes[2]": 209,
+    "bytes[3]": 249,
+    "bytes[4]": 9,
+    "bytes[5]": 235,
+    "bytes[6]": 9,
+    "bytes[7]": 16,
+    "bytes[8]": 7,
+    "bytes[9]": 210,
+    "bytes[10]": 37,
+    "bytes[11]": 50,
+    "bytes[12]": 42,
+    "bytes[13]": 225,
+    "bytes[14]": 115,
+    "bytes[15]": 97
+  },
+  "m_ClassName": "PlayOnlineButtonSprite",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

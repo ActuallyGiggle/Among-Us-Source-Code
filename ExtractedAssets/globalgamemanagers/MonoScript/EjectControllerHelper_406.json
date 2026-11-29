@@ -1,0 +1,25 @@
+{
+  "m_Name": "EjectControllerHelper",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 8,
+    "bytes[1]": 187,
+    "bytes[2]": 99,
+    "bytes[3]": 201,
+    "bytes[4]": 245,
+    "bytes[5]": 221,
+    "bytes[6]": 235,
+    "bytes[7]": 140,
+    "bytes[8]": 219,
+    "bytes[9]": 64,
+    "bytes[10]": 145,
+    "bytes[11]": 213,
+    "bytes[12]": 70,
+    "bytes[13]": 208,
+    "bytes[14]": 33,
+    "bytes[15]": 56
+  },
+  "m_ClassName": "EjectControllerHelper",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

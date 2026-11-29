@@ -1,0 +1,25 @@
+{
+  "m_Name": "AccountsMenu",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 84,
+    "bytes[1]": 107,
+    "bytes[2]": 170,
+    "bytes[3]": 224,
+    "bytes[4]": 109,
+    "bytes[5]": 46,
+    "bytes[6]": 72,
+    "bytes[7]": 170,
+    "bytes[8]": 190,
+    "bytes[9]": 170,
+    "bytes[10]": 194,
+    "bytes[11]": 29,
+    "bytes[12]": 177,
+    "bytes[13]": 171,
+    "bytes[14]": 145,
+    "bytes[15]": 70
+  },
+  "m_ClassName": "AccountsMenu",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

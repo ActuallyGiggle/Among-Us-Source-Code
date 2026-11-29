@@ -1,0 +1,25 @@
+{
+  "m_Name": "MiraShipStatus",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 88,
+    "bytes[1]": 212,
+    "bytes[2]": 84,
+    "bytes[3]": 142,
+    "bytes[4]": 224,
+    "bytes[5]": 32,
+    "bytes[6]": 155,
+    "bytes[7]": 222,
+    "bytes[8]": 248,
+    "bytes[9]": 183,
+    "bytes[10]": 208,
+    "bytes[11]": 48,
+    "bytes[12]": 205,
+    "bytes[13]": 194,
+    "bytes[14]": 16,
+    "bytes[15]": 190
+  },
+  "m_ClassName": "MiraShipStatus",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

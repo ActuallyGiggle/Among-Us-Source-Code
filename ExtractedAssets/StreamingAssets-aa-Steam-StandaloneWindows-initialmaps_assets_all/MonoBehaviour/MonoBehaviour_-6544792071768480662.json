@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1355876819930472092
+  },
+  "m_Enabled": 0,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8948315145034513357
+  },
+  "m_Name": "",
+  "Offset": 0.0,
+  "Duration": 1.0,
+  "AlphaRange": {
+    "min": 0.6000000238418579,
+    "max": 1.0
+  },
+  "baseColor": {
+    "r": 1.0,
+    "g": 0.9298851490020752,
+    "b": 0.0,
+    "a": 1.0
+  }
+}

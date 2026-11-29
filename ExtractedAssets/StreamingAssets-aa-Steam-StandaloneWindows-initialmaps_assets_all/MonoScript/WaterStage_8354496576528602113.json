@@ -1,0 +1,25 @@
+{
+  "m_Name": "WaterStage",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 154,
+    "bytes[1]": 129,
+    "bytes[2]": 26,
+    "bytes[3]": 244,
+    "bytes[4]": 80,
+    "bytes[5]": 130,
+    "bytes[6]": 167,
+    "bytes[7]": 64,
+    "bytes[8]": 38,
+    "bytes[9]": 104,
+    "bytes[10]": 157,
+    "bytes[11]": 105,
+    "bytes[12]": 12,
+    "bytes[13]": 234,
+    "bytes[14]": 199,
+    "bytes[15]": 201
+  },
+  "m_ClassName": "WaterStage",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

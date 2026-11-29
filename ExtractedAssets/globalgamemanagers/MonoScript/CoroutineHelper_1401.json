@@ -1,0 +1,25 @@
+{
+  "m_Name": "CoroutineHelper",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 122,
+    "bytes[1]": 169,
+    "bytes[2]": 248,
+    "bytes[3]": 215,
+    "bytes[4]": 159,
+    "bytes[5]": 55,
+    "bytes[6]": 158,
+    "bytes[7]": 70,
+    "bytes[8]": 236,
+    "bytes[9]": 93,
+    "bytes[10]": 54,
+    "bytes[11]": 177,
+    "bytes[12]": 202,
+    "bytes[13]": 175,
+    "bytes[14]": 172,
+    "bytes[15]": 196
+  },
+  "m_ClassName": "CoroutineHelper",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

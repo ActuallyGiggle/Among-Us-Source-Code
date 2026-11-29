@@ -1,0 +1,89 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -412218063511021644
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3354725934938951772
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "GarbagePrefabs": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2445172865374870295
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5825614878539234117
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 918329471995794100
+    }
+  ],
+  "RelaxeHandle": {
+    "m_FileID": 0,
+    "m_PathID": -4883246851009235705
+  },
+  "PulledHandle": {
+    "m_FileID": 0,
+    "m_PathID": -5985671991667755869
+  },
+  "grabSound": {
+    "m_FileID": 0,
+    "m_PathID": 8740861833338856141
+  },
+  "handCursorObject": {
+    "m_FileID": 0,
+    "m_PathID": 21603298576810711
+  },
+  "waitingHands": {
+    "m_FileID": 0,
+    "m_PathID": 3534658976188193521
+  },
+  "grabbedHands": {
+    "m_FileID": 0,
+    "m_PathID": 7495425405253784564
+  },
+  "handSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 731116147357024702
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3824988991973152113
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8332971066241768629
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8790389660559735050
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -900133492793102687
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1735190266436593038
+    }
+  ]
+}

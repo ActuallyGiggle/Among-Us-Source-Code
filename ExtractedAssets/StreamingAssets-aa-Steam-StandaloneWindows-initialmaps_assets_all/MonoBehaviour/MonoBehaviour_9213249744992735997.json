@@ -1,0 +1,42 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7186044791675004570
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -694802561411332924
+  },
+  "m_Name": "",
+  "FolderName": "Nav",
+  "Text": {
+    "m_FileID": 0,
+    "m_PathID": 7962884688198553079
+  },
+  "Parent": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "SubFolders": [],
+  "TaskChildren": [],
+  "RoleChildren": [],
+  "Button": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "buttonRolloverHandler": {
+    "m_FileID": 0,
+    "m_PathID": 7398101761456970115
+  },
+  "folderSpriteRenderer": {
+    "m_FileID": 0,
+    "m_PathID": -7036988283952608825
+  },
+  "currentFolderColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+  }
+}

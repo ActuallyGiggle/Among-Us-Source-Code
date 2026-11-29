@@ -1,0 +1,25 @@
+{
+  "m_Name": "HoverAnimBehaviour",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 178,
+    "bytes[1]": 182,
+    "bytes[2]": 179,
+    "bytes[3]": 59,
+    "bytes[4]": 167,
+    "bytes[5]": 250,
+    "bytes[6]": 146,
+    "bytes[7]": 234,
+    "bytes[8]": 227,
+    "bytes[9]": 212,
+    "bytes[10]": 146,
+    "bytes[11]": 154,
+    "bytes[12]": 215,
+    "bytes[13]": 180,
+    "bytes[14]": 163,
+    "bytes[15]": 219
+  },
+  "m_ClassName": "HoverAnimBehaviour",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,183 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -934515704532273169
+  },
+  "m_Name": "_Cube_Hololive",
+  "StoreImageRef": {
+    "m_AssetGUID": "8cec1552ec9d53d479511739edceea41",
+    "m_SubObjectName": "cosmicube_hololive2022",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "CosmicubePrefabRef": {
+    "m_AssetGUID": "259c7c1732220634c8c83ba7d76e3ee6",
+    "m_SubObjectName": "",
+    "m_SubObjectType": ""
+  },
+  "podIconRef": {
+    "m_AssetGUID": "70be0267a7b33264f8ee98cf671ef7f0",
+    "m_SubObjectName": "ui_currency_hololive",
+    "m_SubObjectType": "UnityEngine.Sprite, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+  },
+  "DateCreated": "8/16/2022",
+  "allUnlockables": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2710494351960332414
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2486489944509032629
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6240095547270175153
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2576254078887281541
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2563623294435222482
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4374583566353899787
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -824714739480606270
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4136827001399486595
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9222997933741641692
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2768626096279267085
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2115683467806479917
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2815929440558369027
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -122691983441414346
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1420773228161615956
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7585720339400576862
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3203258813011281848
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9069828296654182771
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1084006650376250431
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8706334585110036463
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6731744690874851351
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 629031365975897649
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4247083168254184953
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4673141841364241848
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6492723583203860008
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2863123559018146244
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1628938291564173459
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5838845468907211992
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4343531090797684097
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8649516362233190237
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8762740201898348161
+    }
+  ],
+  "starCost": 110,
+  "beanCost": 0,
+  "Order": 0,
+  "Free": 0,
+  "NotInStore": 0,
+  "XRange": {
+    "min": -0.25,
+    "max": 0.5
+  },
+  "YRange": {
+    "min": -1.100000023841858,
+    "max": -0.30000001192092896
+  },
+  "podId": "hololive_1",
+  "productId": "cube_hololive_1",
+  "cosmicubeName": "Hololive",
+  "limitedTime": {
+    "timeStart": {
+      "limitedYear": 2022,
+      "limitedMonth": 9,
+      "limitedDay": 20,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    },
+    "timeEnd": {
+      "limitedYear": 2022,
+      "limitedMonth": 12,
+      "limitedDay": 21,
+      "limitedHour": 0,
+      "limitedMinute": 0
+    }
+  },
+  "epicId": ""
+}

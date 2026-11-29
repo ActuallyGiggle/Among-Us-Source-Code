@@ -1,0 +1,78 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -4440704391273094975
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7055582658438981907
+  },
+  "m_Name": "",
+  "BackgroundColor": {
+    "m_FileID": 0,
+    "m_PathID": -6441345362654773915
+  },
+  "SabotageText": {
+    "m_FileID": 0,
+    "m_PathID": -1955194307307612216
+  },
+  "CountAreas": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2496674442772848168
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7379227296947194263
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -78367434804450640
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8377213406812070159
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5876144513305734493
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7462741452945082428
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8479674558041947808
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1691313581976144819
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8540020363384902601
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5663533027580233230
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6134206509533890710
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3643082948103193119
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6515793832293824386
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7981481901272484934
+    }
+  ]
+}

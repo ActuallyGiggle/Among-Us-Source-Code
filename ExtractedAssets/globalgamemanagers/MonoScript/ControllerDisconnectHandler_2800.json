@@ -1,0 +1,25 @@
+{
+  "m_Name": "ControllerDisconnectHandler",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 108,
+    "bytes[1]": 87,
+    "bytes[2]": 17,
+    "bytes[3]": 166,
+    "bytes[4]": 175,
+    "bytes[5]": 197,
+    "bytes[6]": 124,
+    "bytes[7]": 89,
+    "bytes[8]": 236,
+    "bytes[9]": 220,
+    "bytes[10]": 225,
+    "bytes[11]": 140,
+    "bytes[12]": 161,
+    "bytes[13]": 47,
+    "bytes[14]": 191,
+    "bytes[15]": 98
+  },
+  "m_ClassName": "ControllerDisconnectHandler",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,155 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 7273946781623849719
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8869377670699462622
+  },
+  "m_Name": "",
+  "TransType": 0,
+  "TargetPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "OpenSound": {
+    "m_FileID": 0,
+    "m_PathID": -8066516840010891201
+  },
+  "CloseSound": {
+    "m_FileID": 0,
+    "m_PathID": -255203348521096965
+  },
+  "UpperText": {
+    "m_FileID": 0,
+    "m_PathID": -3522849944686675614
+  },
+  "LowerText": {
+    "m_FileID": 0,
+    "m_PathID": 6843594005905236339
+  },
+  "TimePerStep": 60.0,
+  "platformY": {
+    "min": -3.5,
+    "max": -0.6600000262260437
+  },
+  "dropperX": {
+    "min": -1.25,
+    "max": 1.25
+  },
+  "CenterPanel": {
+    "m_FileID": 0,
+    "m_PathID": 609570851479445918
+  },
+  "Dropper": {
+    "m_FileID": 0,
+    "m_PathID": -7564160553679574939
+  },
+  "Tubes": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 5997447335127006468
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8811908492360731725
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6764502905844311558
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1337100915383330121
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1985604046981111828
+    }
+  ],
+  "Buttons": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -6049887885683232854
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2321859753172563270
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7228566306942510760
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1713324981302275588
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4783116114403249281
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1946800904888299271
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5350296425650491310
+    }
+  ],
+  "LowerButtons": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3371164560691887176
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3718558175751762446
+    }
+  ],
+  "ButtonSound": {
+    "m_FileID": 0,
+    "m_PathID": -9017932312766896452
+  },
+  "PanelMoveSound": {
+    "m_FileID": 0,
+    "m_PathID": -6741397717879583794
+  },
+  "FailSound": {
+    "m_FileID": 0,
+    "m_PathID": -1713594483503425995
+  },
+  "DropSounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 48860087636915816
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2203725670986132937
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5847000730063505423
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5820479761224485746
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3023188062150193419
+    }
+  ],
+  "whichButtonSelector": {
+    "m_FileID": 0,
+    "m_PathID": 6657201124542068893
+  },
+  "whichButtonSelected": 2,
+  "phase1_controllerGlyph": {
+    "m_FileID": 0,
+    "m_PathID": -6214179803042181544
+  }
+}

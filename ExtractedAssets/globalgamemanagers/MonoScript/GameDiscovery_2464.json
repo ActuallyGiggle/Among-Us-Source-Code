@@ -1,0 +1,25 @@
+{
+  "m_Name": "GameDiscovery",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 224,
+    "bytes[1]": 111,
+    "bytes[2]": 235,
+    "bytes[3]": 38,
+    "bytes[4]": 90,
+    "bytes[5]": 125,
+    "bytes[6]": 36,
+    "bytes[7]": 125,
+    "bytes[8]": 235,
+    "bytes[9]": 19,
+    "bytes[10]": 152,
+    "bytes[11]": 236,
+    "bytes[12]": 146,
+    "bytes[13]": 80,
+    "bytes[14]": 55,
+    "bytes[15]": 32
+  },
+  "m_ClassName": "GameDiscovery",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}
